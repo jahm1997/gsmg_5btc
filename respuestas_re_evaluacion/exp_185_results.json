@@ -1,0 +1,11 @@
+{
+  "exp_id": 185,
+  "script": "experimento_185_fefefe_42_toe_salph + subpaso_51",
+  "total_candidatos": 32,
+  "total_evaluaciones": 192,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

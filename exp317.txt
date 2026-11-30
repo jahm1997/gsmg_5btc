@@ -1,0 +1,78 @@
+=== A. ETIQUETAS ===
+ etiquetas totales: 62  distintas: 19
+  {'path': 12, 'div': 9, 'img': 9, 'span': 6, 'meta': 4, 'p': 4, 'section': 3, 'a': 3, 'h1': 2, 'html': 1, 'head': 1, 'title': 1, 'link': 1, 'style': 1, 'body': 1, 'main': 1, 'svg': 1, 'canvas': 1, 'script': 1}
+ atributos class: 36  clases distintas usadas en HTML: 29
+ ids: ['stage', 'particle-field', 'matrix-rain', 'final-title']
+ data-*: [('data-text', 'A fully automated crypto trading bot'), ('data-command', 'WARNING: carrier anomaly '), ('data-command', 'Trace program: running ')]
+ aria-hidden="true": 10
+ img src: Counter({'/img/logo_GSMG.png': 8, '/img/logo_GSMG_restored.png': 1})
+ hrefs: ['/img/favicon.png', '/register', '/help-center', '/puzzle']
+ comentarios HTML: []
+
+=== B. COLORES ===
+ hex distintos: 28
+   #fff     x11
+   #4cff70  x6
+   #030509  x3
+   #020306  x2
+   #8ab4ff  x2
+   #020403  x2
+   #355da5  x1
+   #79a7e6  x1
+   #05070b  x1
+   #111     x1
+   #99c7ff  x1
+   #8ec5ff  x1
+   #fefefe  x1
+   #426fca  x1
+   #ac1837  x1
+   #2b4889  x1
+   #d7e7ff  x1
+   #d9ffe0  x1
+   #eaffed  x1
+   #e9f0ff  x1
+   #7084a8  x1
+   #9ca9bd  x1
+   #dfeaff  x1
+   #59667c  x1
+   #253149  x1
+   #78a9ff  x1
+   #5d91ef  x1
+   #effff2  x1
+ #fefefe aparece 1 vez/veces; selector: .burst-flash
+ blancos puros (#fff/#ffffff) en el CSS: 11
+
+=== C. NUMEROS DEL SCRIPT ===
+ wait(): [1441, 1441, 3400, 50, 2442, 5000]  suma 13774
+ setTimeout: ['4100']
+ bucles (<N): ['110', '80']
+ glyphs: len 82 | "01"x 28 | cola GSMG.IO5BTCPUZZLECHALLENGE 26
+ tiempos CSS (s): 42 valores; suma 442.55
+ rotateY 22700deg = 63.0556 vueltas
+
+=== D. finalGrid vs tablero Genesis ===
+ filas: 14  bits iguales: 196 /196
+ celda #FEFEFE en el Genesis: (7, 4) -> el autor la imprime como 0
+ amarillas (Y) impresas como: {'0'} | azules (B): {'1'}
+ indice de F en la cadena finalGrid.join("\n"): 204 (char '0') | finalGrid[7][8]
+
+=== E. "101010" alrededor de la celda F, con control ===
+  filas          pos F=102  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.03
+  columnas       pos F= 63  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.07
+  serpentin      pos F=107  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.03
+  serp_col       pos F= 63  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  espiral_h      pos F=177  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  espiral_ah     pos F=163  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  filas_inv      pos F= 93  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.03
+  columnas_inv   pos F=132  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.07
+  serpentin_inv  pos F= 88  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.03
+  serp_col_inv   pos F=132  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  espiral_h_inv  pos F= 18  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  espiral_ah_inv pos F= 32  ventana 101010 que contiene F: False | tasa base (cualquier celda) 0.12
+  recta d=( 0, 1): 1110000000  contiene-101010: False
+  recta d=( 1, 0): 11011011001  contiene-101010: False
+  recta d=( 1, 1): 0101010010  contiene-101010: True
+  recta d=( 1,-1): 0010101111  contiene-101010: True
+ recorridos con 101010 sobre F: 0 de 12 (esperado por azar 1.0)
+ rectas con 101010 sobre F: 2 de 4
+ si F valiera 1 en vez de 0: recorridos con 101010 sobre F = 0 de 12

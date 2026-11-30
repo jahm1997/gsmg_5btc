@@ -1,0 +1,6 @@
+piezas 58 -> candidatos 754
+controles reales: 3/3
+descifrados 18096 | padding-ok 83 (esp ~71)
+control visto: True
+ACIERTOS REALES: 0
+3.8s

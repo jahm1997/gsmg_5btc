@@ -1,0 +1,23 @@
+==============================================================================
+faed · BARRIDO EXHAUSTIVO con el tablero del autor
+==============================================================================
+  570 símbolos · escapes ('g', 'i') (medidos) · 7 letras reparten 8 dígitos
+  asignaciones a recorrer: 80,640
+
+  MEJOR REAL : puntuación 2   (9s)
+  longitud del texto llano: 436 letras
+  texto (primeros 120): 'BUARLAARBFCRUCOOLFURFBARRTRIHEUARLPBUAFGLFRUZAOUOCUOVFASIBYBESUCSUEAYUFICAUTLAALUBCUFTFRCASBUUBFXUOKAABGOFLUAKACOOAYGFAE'
+
+==============================================================================
+EL NULO — la misma búsqueda sobre 12 barajados de faed
+==============================================================================
+  barajado 1: puntuación 2  'KORZNDURT.WBNUOFOPRBHDFU.AFUOOUUOEKYONRUDFFLBRBOWHFOOFFBFRRB'
+  barajado 2: puntuación 2  'CWFIBVBFBVBCHKRHYADDRRRFYBACKBOB.LHOODCBKDHHI.DDOCBADCDFBFBR'
+  barajado 3: puntuación 2  'B.AABWXHBM.WUOBIOFVEUOCYFUUUUCYTFATBYRFACTAUURTTVUHRHR.JXOZL'
+
+  barajados: media 2.00 · sd 0.00 · máximo 2
+  real     : 2
+  ¿cuántos barajados igualan o superan al real? 12 de 12
+
+  >>> el real NO supera a los barajados. Con 436 letras, si hubiera
+      inglés se vería. No lo hay bajo este tablero.

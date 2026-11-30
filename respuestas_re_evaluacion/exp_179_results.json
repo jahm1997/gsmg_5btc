@@ -1,0 +1,11 @@
+{
+  "exp_id": 179,
+  "script": "experimento_179_rabbits_nest_salph + subpaso_21",
+  "total_candidatos": 49,
+  "total_evaluaciones": 294,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

@@ -1,0 +1,16 @@
+{
+  "paso": "4.70",
+  "descripcion": "Criptoan\u00e1lisis de Ecuaci\u00f3n Dual 67 - 3 = 64 (Yin 91-24-3=64, Yang 86-19-3=64), Bloques 64B y Acoplamientos",
+  "total_candidatos_base": 1456,
+  "total_evaluaciones_openssl": 43680,
+  "total_evaluaciones_secp": 1907,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 2.3
+}

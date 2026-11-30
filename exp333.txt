@@ -1,0 +1,6 @@
+alfabetos 4 · piezas 68 -> candidatos 884
+controles reales: 3/3
+descifrados 21216 | padding-ok 84 (esp ~83)
+control visto: True
+ACIERTOS REALES: 0
+2.5s

@@ -1,0 +1,48 @@
+==============================================================================================
+=== [0] POSITIVE & COUNTERFACTUAL ABLATION CONTROLS (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447
+  [CTRL 2 PASS] Verified bash sha256sum('\n'+'  -'), PBKDF2(10000, hashlib eq, WIF), Raw -K/-iv (salt*2, 0*16, md5), and xxd raw32.
+  [ABL PASS] 7/7 real Phase2/3.2 pipeline ablations fail; MC Null (200x3x4=2400 evals): valid_pkcs7=10 (exp 9.4), false_hits=0.
+
+==============================================================================================
+=== [1] EXACT STRUCTURE OF DECRYPTED `ct_phase32.txt` & `ct_p32_trailing.txt` ===
+==============================================================================================
+  ct_phase32.txt: decoded=2448B | salt=eefc4c5befc1656a | PKCS#7 pad=10x0xa | pt=2422B
+  [0:447]     (447B) Architect Intro + '\r\n\r\n' -> exact `racha_imprimible == 447`
+                     tail[405:447] = b'c position. One for one, four for one.\r\n\r\n'
+  [447:1986] (1539B) EBCDIC cp1141/cp273 mojibake -> 'vtkvplmepphluwahtzmjpfipuxohaptu...agdahnqnfsaomzaeeawelkslhqlwigij'
+  [1986:2422] (436B) Trailing Section (VIC149 + Chess Riddle + ct_p32_trailing):
+    [1986:1990] (  4B) sep1         = b'\r\n\r\n'
+    [1990:2139] (149B) VIC149       = b'15165943121972409169171213758951813141543131412428154191312181219433121171617137149110916631213131281491109166131412199114371612126021664313711154112'
+    [2139:2143] (  4B) sep2         = b'\r\n\r\n'
+    [2143:2288] (145B) chess_riddle = b'Raising the stakes without extra chances of winning. A fubcd-king & oracle-queen, thingky mvps, on a sad board but as wide as the first one seen.'
+    [2288:2292] (  4B) sep3         = b'\r\n\r\n'
+    [2292:2422] (130B) p32_trailing = b'U2FsdGVkX1+0Wl49gnWTyiimluu7V3+vl7st0gUt9sWDzNLxDmlPMsDSiuW2a46z\r\ngKlIi8aaqY5gpJPPEzW1n9n3/26qs4zstWtPKF8Zs/BTNN4IiEh4qu18mdC0NAv4'
+  Line endings: pt32 uses Windows CRLF (`\r\n`, 7 occurrences in [1986:2422], 0 trailing newline);
+  embedded Base64 is wrapped 64+'\r\n'+64 (vs 64+abba2('enter'='\n')+64 in sopa_salphaseion_cruda.txt).
+  Exact match: b''.join(pt32[2292:2422].split()) == ct_p32_trailing.txt (128B -> 96B, salt=b45a5e3d827593ca).
+
+==============================================================================================
+=== [2] GENERATING 2019 LINUX BASH / OPENSSL QUIRK POOLS ===
+==============================================================================================
+  Built Tier-1=19677, Tier-2=61360, Pair(K,IV)=1250
+
+==============================================================================================
+=== [3] MULTI-KDF & LINUX PIPELINE EVALUATION ACROSS 3 TARGET CIPHERTEXTS ===
+==============================================================================================
+  Tier-1 Core (PBKDF2-10000/2048/1000/1 + CFB/CTR + Oracle): 19677
+  Tier-2 Full (EVP + PBKDF2-1 + Raw -K/-iv): 61360
+  [Fast Pass (12w)] EVP + PBKDF2(1) + Raw -K/-iv + CFB/CTR done in 6471.46s | evals=4,774,869
+  [Core gsmg_oracle (12w)] 118,062 evals done in 19.94s
+  [Parallel PBKDF2 (12w)] iters=(10000, 2048, 1000) x ('sha256', 'md5', 'sha512') done in 189.24s
+
+  --- SUMMARY ---
+  Total AES Decrypts Evaluated: 5,955,489 in 6711.41s
+  PKCS#7 Valid Padding Events (stochastic ~1/256): 21,475
+  Real Hits (SECP256K1 / ASCII / WIF / EBCDIC / Salted__): 0
+  Low-Entropy Alerts: 0 | Direct SECP256K1 Buffer Hits: 0
+
+==============================================================================================
+EXP 595B COMPLETED in 6714.05s | Tier1=19677 | Tier2=61360 | Evals=5,955,489 | PKCS7_OK=21,475 | Real_Hits=0 | Direct_SECP=0
+==============================================================================================

@@ -1,0 +1,18 @@
+==============================================================================
+CONTROLES
+==============================================================================
+  [OK] fase 2    ['ENT=4.91', 'DIST=70', 'RACHA=648']
+  [OK] fase 3    ['ENT=6.06', 'DIST=74', 'RACHA=4090']
+  [OK] fase 3.2  ['ENT=5.78', 'DIST=93', 'RACHA=447']
+
+  fuentes: {'maestro': 161, 'maestro_esp': 168, 'dbbi': 91, 'faed': 588, 'url': 24, 'cosmic_b64': 1792, 'ciaobellao': 10, 'monologo': 1539}
+  juegos de indices: 10  (taunt=[25, 39, 27, 8], acumuladas=[25, 64, 91, 99])
+  candidatos extraidos: 459
+
+==============================================================================
+BARRIDO
+==============================================================================
+  descifrados: 11016 | padding-ok: 56 (esperados ~43)
+  control visto: True
+  ACIERTOS REALES: 0
+  2.3s

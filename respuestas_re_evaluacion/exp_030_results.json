@@ -1,0 +1,10 @@
+{
+  "exp_id": 30,
+  "script_original": "experimento_30_chain_salph_inner.py",
+  "total_candidatos": 118,
+  "total_evaluaciones": 2124,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

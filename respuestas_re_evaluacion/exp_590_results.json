@@ -1,0 +1,11 @@
+{
+  "exp_id": 590,
+  "script": "test_exp590a_vic149_checkerboard_z10_derangement_on_m91_and_dbbi.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

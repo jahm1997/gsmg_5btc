@@ -1,0 +1,11 @@
+{
+  "exp_id": 455,
+  "script": "experimento_455_test_exp455_full_corpus_cosmic",
+  "total_candidatos": 9,
+  "total_evaluaciones": 54,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

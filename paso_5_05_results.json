@@ -1,0 +1,45 @@
+{
+  "paso": "5.05",
+  "descripcion": "Fusion de los 63 ceros de cfob-faed con agda, relleno de 3 ceros 'gbb' (suma 11), biparticion comp_cdi_20 (110) y comp_nocdi_40 (238=14x17)",
+  "total_candidatos_base": 753,
+  "total_evaluaciones_openssl": 8016,
+  "total_evaluaciones_secp": 1230,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "relleno_ceros": {
+    "posiciones_o_agda": [
+      6,
+      31,
+      51
+    ],
+    "triada_relleno": "gbb",
+    "valores_relleno": [
+      7,
+      2,
+      2
+    ],
+    "suma_relleno": 11,
+    "simetria_yang": "Coincide con [7, 2, 2] de 'GOO' en GOODESK+HANDY"
+  },
+  "biparticion_agda_zeros": {
+    "comp_cdi_20": "afbghhffhghffheebhba",
+    "suma_comp_cdi": 110,
+    "agda_cdi_20": "dicciccccicdcdcdiddd",
+    "suma_agda_cdi": 91,
+    "comp_nocdi_40": "baeefffeeggaeghfghegfhggggehehhgbegfbhhh",
+    "suma_comp_nocdi": 238,
+    "agda_nocdi_40": "agafaaheegghgbbhgbehfabfhhbbagbabbgbeaee",
+    "suma_agda_nocdi": 173,
+    "diferencia_40": 65,
+    "suma_total_63": 359,
+    "primo_72": 359,
+    "ceros_diff_mod26": 9
+  },
+  "tiempo_segundos": 0.75
+}

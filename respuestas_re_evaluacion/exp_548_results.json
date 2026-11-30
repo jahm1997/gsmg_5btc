@@ -1,0 +1,11 @@
+{
+  "exp_id": 548,
+  "script": "test_exp548_dbbi_period13_sc_and_pairs42_autopsy.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

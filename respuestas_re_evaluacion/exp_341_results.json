@@ -1,0 +1,11 @@
+{
+  "exp_id": 341,
+  "script": "experimento_341_desplegado_dbbi_m91_63tokens",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

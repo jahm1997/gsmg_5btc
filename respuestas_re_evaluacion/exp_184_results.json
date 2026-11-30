@@ -1,0 +1,11 @@
+{
+  "exp_id": 184,
+  "script": "experimento_184_finalgrid_inverso_salph + subpaso_43",
+  "total_candidatos": 40,
+  "total_evaluaciones": 240,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

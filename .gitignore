@@ -1,0 +1,50 @@
+# ==============================================================================
+# .gitignore para gsmg_5btc (jahm1997)
+# Protege privacidad, evita doxxing y excluye archivos pesados / temporales
+# ==============================================================================
+
+# Byte-compiled / optimized / DLL files de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Archivos y carpetas de video personal y frames
+video-referencia/
+*.mp4
+*.wav
+*.avi
+*.mkv
+
+# Repositorio clonado anidado (evita conflictos de submódulo en Git)
+gsmg_repo/
+
+# Copias de seguridad y archivos temporales locales
+*.bak*
+*.tmp
+*.temp
+*.log
+*~
+
+# Entornos virtuales
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Carpetas de editores e IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scripts de inspección y escaneo temporal
+scratch/inspect_matches.py
+scratch/security_scanner.py
+scratch/security_scan_results.json
+scratch/check_sensitive.py
+scratch/sanitize_repository.py

@@ -1,0 +1,11 @@
+{
+  "exp_id": 519,
+  "script": "test_exp519_yinyang_all_fronts.py",
+  "total_candidatos": 126,
+  "total_evaluaciones": 756,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

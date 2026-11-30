@@ -1,0 +1,19 @@
+{
+  "exp_id": 16,
+  "script_original": "experimento_16_cierre_yinyang_cosmic.py",
+  "total_candidatos": 184184,
+  "total_evaluaciones": 3315312,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [
+    {
+      "candado": "ct_cosmic",
+      "candidato": "100 610876654997879 lastwordsbeforearchichoice 142",
+      "variante": "sha256_hex",
+      "md": "sha256",
+      "racha": 25,
+      "texto": ""
+    }
+  ],
+  "padding_validos": [],
+  "anomalias": []
+}

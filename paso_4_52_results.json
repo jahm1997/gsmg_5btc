@@ -1,0 +1,16 @@
+{
+  "paso": "4.52",
+  "descripcion": "Criptoan\u00e1lisis de los Valores Intr\u00ednsecos de los 4 Pilares (dbbi 15 Blue/9 Yellow, Phase 2 matrixsumlist)",
+  "total_candidatos_base": 4707,
+  "total_evaluaciones_openssl": 47070,
+  "total_evaluaciones_secp": 9418,
+  "secp_hits_directos": 0,
+  "hits_cosmic": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_cosmic": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "tiempo_segundos": 19.49
+}

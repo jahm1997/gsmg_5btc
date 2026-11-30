@@ -1,0 +1,11 @@
+{
+  "exp_id": 186,
+  "script": "experimento_186_developers_gsmg_ports + puertos_red + subpaso_52",
+  "total_candidatos": 79,
+  "total_evaluaciones": 474,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

@@ -1,0 +1,11 @@
+{
+  "exp_id": 215,
+  "script": "experimento_215_cfob_inverso_y_fase1",
+  "total_candidatos": 24,
+  "total_evaluaciones": 144,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

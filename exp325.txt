@@ -1,0 +1,16 @@
+CONTROLES
+==============================================================================
+  [OK] fase 2    ['ENT=4.91', 'DIST=70', 'RACHA=648']
+  [OK] fase 3    ['ENT=6.06', 'DIST=74', 'RACHA=4090']
+  [OK] fase 3.2  ['ENT=5.78', 'DIST=93', 'RACHA=447']
+
+  sistemas color->numero: 14 | piezas: 160 | candidatos: 1600
+  (los RGB van incluidos solo para dejar constancia; la rama esta muerta por Paint)
+
+==============================================================================
+BARRIDO
+==============================================================================
+  descifrados: 38400 | padding-ok: 172 (esperados ~150)
+  control visto: True
+  ACIERTOS REALES: 0
+  5.1s

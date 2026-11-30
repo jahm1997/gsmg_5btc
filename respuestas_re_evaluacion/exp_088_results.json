@@ -1,0 +1,10 @@
+{
+  "exp_id": 88,
+  "script_original": "experimento_88_mecanismo3_xor_hmac_inversiones.py",
+  "total_candidatos": 1296,
+  "total_evaluaciones": 23328,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

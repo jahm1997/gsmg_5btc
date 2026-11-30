@@ -1,0 +1,11 @@
+{
+  "exp_id": 555,
+  "script": "test_exp555_dbbi_aligned_42pairs_7x7_matrix_and_char_by_char.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

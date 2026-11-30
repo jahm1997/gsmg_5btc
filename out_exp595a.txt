@@ -1,0 +1,125 @@
+================================================================================================
+=== [0] POSITIVE & ABLATION CONTROLS (/strict-compliance) ===
+================================================================================================
+  [CTRL 1 PASS] ct_phase2=648B | ct_phase3=4090B | ct_phase32=2422B (447 + 1539 + 436)
+  [CTRL 2 PASS] Soup=1075B | dbbi(91) sum_19=422 sum_08=331 | faed(570) sum_19=3079 sum_08=2509
+  [CTRL 3 PASS] GENESIS_14X14 MSL=31d exact | 192b CCW spiral='gsmg.io/theseedisplanted' | #FEFEFE=(7,4)@sp163 | B=15 Y=9 K=86 W=85
+  [CTRL 4 PASS] Synthetic Coord/Conv2D/Cumulative controls + 1-element & AES ablations exact
+  [ABL 1 PASS] MC 500x QG nulls: p32_447=-7.566±0.342 | p2=-7.571±0.378 | p3_faed=-8.590±0.101 | c33_ut91 match=11.59/91 (max=23)
+
+================================================================================================
+=== [1] DEVELOPER AUDIT: GENESIS_14X14, MATRIXSUMLIST & PHASE 2 / 3 / 3.2 PAYLOADS ===
+================================================================================================
+  GENESIS_14X14: 14x14=196 cells | sum(ones)=101 (86 K + 15 B) | zeros=95 (85 W + 9 Y + 1 F)
+    row_sums (14): [6, 10, 8, 7, 6, 6, 5, 4, 9, 9, 7, 8, 7, 9] -> 610876654997879
+    col_sums (14): [8, 10, 8, 10, 8, 7, 3, 6, 7, 5, 9, 6, 6, 8] -> 8108108736759668
+    matrixsumlist: 6108766549978798108108736759668 (31 digits) | T_13 = 14*13/2 = 91 = len(dbbi)
+    192-step spiral: bytes 0..23 = 'gsmg.io/theseedisplanted' | unused tail 192..195 = [((6, 6), 0), ((7, 6), 0), ((7, 7), 0), ((6, 7), 0)]
+    Y/B 1-idx primes (0): [] (sum=0)
+    Y/B 0-idx primes (11): [(7, 'B'), (23, 'B'), (31, 'B'), (47, 'B'), (71, 'Y'), (79, 'Y'), (103, 'B'), (127, 'B'), (151, 'Y'), (167, 'Y'), (191, 'Y')] (sum=997)
+  Phase Payloads & Key Inequalities:
+    p2 (648B): lines=7, nws=521, words=122 | len(faed)=570 < 648
+    p3 (4090B): prose=726B, b64=3364B (nws=3264), lines=59 | sum(faed_19)=3079 <= 3264 <= 4090
+    p32 (2422B): preamble=447B (CRLF->LF=443B, nws=365B) | trail=436B | sum(dbbi_19)=422 <= 436 <= 447
+    soup (1075B): dbbi=91 (sum_19=422, sum_08=331), faed=570 (sum_19=3079, sum_08=2509)
+
+================================================================================================
+=== [2A] COORDINATE & CONV2D ARRAYS OVER `GENESIS_14X14` (14x14=196), `T_13=91` & `theseedisplanted` ===
+================================================================================================
+  [Forward Coords] Evaluated 16244 coordinate/spiral streams (incl. all 36 9x9 subgrids).
+    MC null byte entropy: d90=3.418±0.083 | f285=4.994±0.080
+    Top 5 ASCII byte extractions:
+      pr=100.0% run=5 | dbbi_pair0_sub9(0,3):G:msb@1 -> b'~BX;6'
+      pr=100.0% run=5 | dbbi_pair0_sub9(1,0):G:msb@1 -> b'}CV;6'
+      pr=100.0% run=5 | dbbi_pair0_sub9(1,0):G:lsb@2 -> b'_a5n6'
+      pr=100.0% run=5 | dbbi_pair0_sub9(5,3):G:lsb@3 -> b'p#iA '
+      pr=100.0% run=4 | dbbi_pair0_sub9(2,2):G:lsb@6 -> b'/p%@'
+    Top 5 lowest-entropy byte extractions (<6.8 bits):
+      H=2.4017 len=35 | faed_pair0:YB:msb@1 -> 0000080048001002840010010000c4000c00000805000001
+      H=2.4017 len=35 | faed_pair0:YB:lsb@1 -> 0000100012000840210008800000230030000010a0000080
+      H=2.4017 len=35 | faed_pair0_sub9(0,0):YB:msb@1 -> 0000080048001002840010010000c4000c00000805000001
+      H=2.4017 len=35 | faed_pair0_sub9(0,0):YB:lsb@1 -> 0000100012000840210008800000230030000010a0000080
+      H=2.4373 len=35 | faed_pair0_sub9(2,2):YB:msb@1 -> 0000080000001002050010090000c4000e00000805000001
+    Top 5 text/spiral extractions by QG:
+      QG=-5.391 | dbbi_pair1:seed24 -> 'eisissetsetedeeseededesnedsessassdeenasstses'
+      QG=-5.521 | c70_14x5_r_d1:G:ita2@3 -> 'U?GS T AI?D??'
+      QG=-5.521 | c70_14x5_rm14_d1:G:ita2@3 -> 'U?GS T AI?D??'
+      QG=-5.669 | dbbi_rev_pair1_sw:seed24 -> 's/eeteessseeesseasesodiedieedstss/idepeee'
+      QG=-5.717 | dbbi_rev_pair1:seed24 -> 'eseitsiaeaesisaesenesdedeesseeteeseesasie'
+
+  [Converse Test] Conv2D sums, #FEFEFE distances & run-lengths on GENESIS_14X14 vs dbbi(91)/faed(570):
+    dbbi (91, 1..9) hist: {k: d1.count(k) for k in 1..9} = {1: 3, 2: 25, 3: 8, 4: 4, 5: 18, 6: 10, 7: 10, 8: 8, 9: 5}
+    faed (570,1..9) hist: {k: f1.count(k) for k in 1..9} = {1: 54, 2: 49, 3: 52, 4: 49, 5: 69, 6: 57, 7: 107, 8: 58, 9: 75}
+    G:3x3_valid_12x12      min=1 max=8 hist={1: 2, 2: 10, 3: 28, 4: 31, 5: 39, 6: 25, 7: 7, 8: 2}
+    G:3x3_zero_14x14       min=1 max=8 hist={1: 3, 2: 18, 3: 46, 4: 51, 5: 43, 6: 26, 7: 7, 8: 2}
+    G:3x3_wrap_14x14       min=1 max=8 hist={1: 2, 2: 10, 3: 31, 4: 43, 5: 56, 6: 40, 7: 10, 8: 4}
+    G:3x3_edge_14x14       min=1 max=9 hist={1: 2, 2: 11, 3: 34, 4: 40, 5: 53, 6: 38, 7: 15, 8: 2, 9: 1}
+    G:moore8_zero_14x14    min=1 max=8 hist={1: 7, 2: 35, 3: 47, 4: 56, 5: 37, 6: 10, 7: 3, 8: 1}
+    G:2x3_valid_13x12      min=0 max=6 hist={0: 2, 1: 15, 2: 35, 3: 47, 4: 43, 5: 13, 6: 1}
+    G:3x2_valid_12x13      min=0 max=6 hist={0: 1, 1: 15, 2: 39, 3: 42, 4: 47, 5: 11, 6: 1}
+    G:8x2_valid_7x13       min=3 max=12 hist={3: 2, 4: 4, 5: 9, 6: 13, 7: 15, 8: 16, 9: 11, 10: 15, 11: 5, 12: 1}
+    G:2x8_valid_13x7       min=2 max=12 hist={2: 1, 3: 1, 4: 3, 5: 7, 6: 9, 7: 23, 8: 19, 9: 15, 10: 6, 11: 4, 12: 3}
+    Run-lengths of GENESIS_14X14 paths:
+      RL row           : count= 94, min=1, max=7, head_match_dbbi=9/min(91,94) | first15=[2, 2, 1, 1, 2, 1, 1, 2, 2, 4, 2, 3, 1, 1, 1]
+      RL col           : count=100, min=1, max=7, head_match_dbbi=12/min(91,100) | first15=[1, 2, 2, 3, 1, 3, 3, 4, 2, 1, 1, 7, 1, 2, 2]
+      RL spiral_ccw196 : count=109, min=1, max=6, head_match_dbbi=12/min(91,109) | first15=[1, 2, 2, 3, 1, 3, 2, 2, 1, 2, 1, 2, 1, 1, 1]
+      RL spiral_ccw192 : count=109, min=1, max=5, head_match_dbbi=12/min(91,109) | first15=[1, 2, 2, 3, 1, 3, 2, 2, 1, 2, 1, 2, 1, 1, 1]
+      RL spiral_cw196  : count=107, min=1, max=5, head_match_dbbi=15/min(91,107) | first15=[2, 2, 1, 1, 2, 1, 1, 2, 2, 3, 1, 1, 2, 3, 2]
+    Evaluated 6648 length-91 Conv2D/distance slices vs dbbi (MC random match mean=11.59, max=23):
+      exact=21/91 | greedy_bij=24/91 | L1= 74 | G:3x3_zero_14x14:13x7@1,4:mod9_19:rev  | head12=[3, 3, 4, 4, 5, 5, 6, 5, 5, 5, 6, 6]
+      exact=21/91 | greedy_bij=23/91 | L1= 44 | dist_manhattan_fe:spCCW_head91:mod9_08:rev | head12=[0, 1, 2, 3, 4, 5, 4, 3, 2, 1, 0, 8]
+      exact=21/91 | greedy_bij=23/91 | L1= 44 | dist_manhattan_fe:spCCW_head91:mod9_19:rev | head12=[1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 9]
+      exact=20/91 | greedy_bij=27/91 | L1= 44 | dist_manhattan_fe:7x13@3,0:mod9_08:rev | head12=[1, 0, 8, 7, 6, 5, 4, 3, 2, 3, 4, 5]
+      exact=20/91 | greedy_bij=27/91 | L1= 44 | dist_manhattan_fe:7x13@3,0:mod9_19:rev | head12=[2, 1, 9, 8, 7, 6, 5, 4, 3, 4, 5, 6]
+      exact=20/91 | greedy_bij=25/91 | L1= 46 | dist_manhattan_fe:7x13@3,0:raw:rev     | head12=[10, 9, 8, 7, 6, 5, 4, 3, 2, 3, 4, 5]
+      exact=20/91 | greedy_bij=25/91 | L1= 66 | G:3x3_wrap_14x14:7x13@4,0:mod9_19:rev  | head12=[5, 5, 6, 7, 5, 4, 3, 4, 6, 7, 9, 9]
+      exact=20/91 | greedy_bij=25/91 | L1= 68 | G:3x3_reflect_14x14:7x13@4,0:mod9_19:rev | head12=[5, 5, 6, 7, 5, 4, 3, 4, 6, 7, 9, 9]
+
+================================================================================================
+=== [2B] CUMULATIVE STEP & DIRECT INDEXING INTO PHASE 2 / 3 / 3.2 & SOUP PAYLOADS ===
+================================================================================================
+  Evaluated 2897 cumulative stepping extractions across 17 phase payloads.
+  Top 10 cumulative extractions by MC-calibrated Z-score:
+    z=+18.45 | QG=-6.731 | cum:p3_4090:dbbi_rev_08:fwd:st1:pre:w0         | 'hifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eel'
+    z=+18.45 | QG=-6.731 | cum:p3_4090:dbbi_rev_08:fwd:st1:pre:w1         | 'hifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eel'
+    z=+18.45 | QG=-6.731 | cum:p3_prose726:dbbi_rev_08:fwd:st1:pre:w0     | 'hifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eel'
+    z=+18.45 | QG=-6.731 | cum:p3_prose726:dbbi_rev_08:fwd:st1:pre:w1     | 'hifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eel'
+    z=+18.37 | QG=-6.739 | cum:p3_prose726:dbbi_91:bwd:st725:post:w0      | 'i ah s62te ehned,ore lcoanthhiceina h.\rtenao   n eooni btdviw eot'
+    z=+18.37 | QG=-6.739 | cum:p3_prose726:dbbi_91:bwd:st725:post:w1      | 'i ah s62te ehned,ore lcoanthhiceina h.\rtenao   n eooni btdviw eot'
+    z=+18.29 | QG=-6.747 | cum:p3_4090:dbbi_rev_08:fwd:st1:post:w0        | 'ifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eeln'
+    z=+18.29 | QG=-6.747 | cum:p3_4090:dbbi_rev_08:fwd:st1:post:w1        | 'ifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eeln'
+    z=+18.29 | QG=-6.747 | cum:p3_prose726:dbbi_rev_08:fwd:st1:post:w0    | 'ifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eeln'
+    z=+18.29 | QG=-6.747 | cum:p3_prose726:dbbi_rev_08:fwd:st1:post:w1    | 'ifferngs ia cliti e o reoif t.. ss. ete1e  lthhaunacses umay)eeln'
+  Evaluated 98 direct/mask/multi-digit/2D-grid extractions.
+  Top 8 direct/mask extractions by QG:
+    QG=-6.167 | mask570:arch_head570:odd_acegi         | 'oulifetsfareanraunbalacedeuatininernthprogrmngfthsuzleyouareeevnt'
+    QG=-6.189 | mask570:p3_prose570:odd_acegi          | 'ha if eeinginiwn. Whatinstad o casaiyoethin secoudb ours? Thefo, '
+    QG=-6.347 | mask570:p2_head570:odd_acegi           | 'heiron aof tekmes tryig toprotct hecrn digiapoerswih are sti inse'
+    QG=-6.405 | mask570:p2_head570:primes_bceg         | "eiron 2mof ekmerstig rotct cedigalpoeh re till nsevereage ueemke'"
+    QG=-6.533 | mask570:p2_head570:vowels_aei          | 'heonatk ryitoprhecrn giorswihar s ive ne  t eke osrtyhg,nrute,ini'
+    QG=-6.534 | mask570:p3_prose570:primes_bceg        | 'a if e ringniwng.Wtind o caisthi esec ors?Thereo, if s he...o het'
+    QG=-6.564 | mask570:arch_head570:comp_adfhi        | 'yorisesmoemideofnalndequoherettohepraiothisuzzeaeetyfaolywhicdesp'
+    QG=-6.598 | mask570:p3_prose570:comp_adfhi         | 'Whtthmeovia s ro ha steafusalty omengl ouldbe u fro,t ... is urs.'
+  Structural alerts (Hex / Base64 / >=2 English words): 1284
+    [B64_CHARS] cum:p32_447:dbbi_08:fwd:st0:pre:w0           -> 'IebtiorYuhamuetthhtecoeoemirasonyillletndmowiltoctlhiyimytoinyaozissreev'
+    [B64_CHARS] cum:p32_447:dbbi_08:fwd:st0:pre:w1           -> 'IebtiorYuhamuetthhtecoeoemirasonyillletndmowiltoctlhiyimytoinyaozissreev'
+    [B64_CHARS] cum:p32_447:dbbi_rev_08:fwd:st0:pre:w0       -> 'IbbtfuanensdhtcessruoiosseanevobyarserrsnndnmunoCoryhorqutmopeetayaotratlseva'
+    [B64_CHARS] cum:p32_447:dbbi_rev_08:fwd:st0:pre:w1       -> 'IbbtfuanensdhtcessruoiosseanevobyarserrsnndnmunoCoryhorqutmopeetayaotratlseva'
+    [B64_CHARS] cum:p32_447:dbbi_tokBE:fwd:st0:post:w1       -> 'uyroiaayooniahauirayoueonyiutnyyrolpnrtsaudrcaodau'
+    [B64_CHARS] cum:p32_447:dbbi_tokBE:fwd:st0:pre:w1        -> 'Iuyroiaayooniahauirayoueonyiutnyyrolpnrtsaudrcaoda'
+    [B64_CHARS] cum:p32_447_lf:dbbi_08:fwd:st0:pre:w0        -> 'IebtiorYuhamuetthhtecoeoemirasonyillletndmowiltoctlhiyimytoinyaozissreev'
+    [B64_CHARS] cum:p32_447_lf:dbbi_08:fwd:st0:pre:w1        -> 'IebtiorYuhamuetthhtecoeoemirasonyillletndmowiltoctlhiyimytoinyaozissreev'
+    [B64_CHARS] cum:p32_447_lf:dbbi_rev_08:fwd:st0:pre:w0    -> 'IbbtfuanensdhtcessruoiosseanevobyarserrsnndnmunoCoryhorqutmopeetayaotratlseva'
+    [B64_CHARS] cum:p32_447_lf:dbbi_rev_08:fwd:st0:pre:w1    -> 'IbbtfuanensdhtcessruoiosseanevobyarserrsnndnmunoCoryhorqutmopeetayaotratlseva'
+    [B64_CHARS] cum:p32_447_aln:dbbi_19:fwd:st-1:post:w1     -> 'bewroaesoadopoluroosyibynmnslrtnsmminllytntemsitrarelilvneWeyeioatsiiernroIiiyuv'
+    [B64_CHARS] cum:p32_447_aln:dbbi_19:fwd:st0:post:w1      -> 'enayuvmtnnaurctrcnunorlhEesyusadoeylcyeoqmhmotnymyeisreatrauosgubitcofoefnvtnoYe'
+
+================================================================================================
+=== [3] CRYPTOGRAPHIC ORACLE (`gsmg_oracle.py`) & SECP256K1 SUMMARY ===
+================================================================================================
+  Unique passphrases: 21824 | Targets=['ct_salphaseion.txt', 'ct_p32_trailing.txt', 'ct_cosmic.txt'] x (sha256, md5) -> 130944 AES evals
+  Oracle completed in 324.72s | AES Hits=0 | SECP256K1 Hits=0
+
+================================================================================================
+EXP 595A FINISHED in 1150.88s | Passphrases=21824 | Evals=130944 (324.72s) | AES_Hits=0 | SECP_Hits=0
+================================================================================================

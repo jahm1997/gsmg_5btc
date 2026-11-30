@@ -1,0 +1,18 @@
+{
+  "paso": "4.38",
+  "descripcion": "Criptoan\u00e1lisis del Taijitu de G\u00e9nesis, Teorema M\u00f3dulo 4 y Acoplamiento Transpuesto",
+  "total_candidatos_base": 22866,
+  "total_evaluaciones_openssl": 228660,
+  "total_evaluaciones_secp": 914836,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 1,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [
+    "FUBCDORALETHINRZFFOIEXAXPB"
+  ],
+  "tiempo_segundos": 291.02
+}

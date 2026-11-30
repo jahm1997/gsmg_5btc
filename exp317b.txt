@@ -1,0 +1,7 @@
+F (7, 4) {'fila': 1, 'col': 3, 'diag': 7, 'anti': 6}
+candidatas (blancas+F): 86
+ con AMBAS diagonales alternadas >=6 : 1 [(7, 4)]
+ con >=2 de las 4 lineas alternadas>=6: 2 [(7, 4), (12, 2)]
+ con alguna linea alternada >=6       : 20
+ suma de tramos de F: 17 | rango de F por suma entre candidatas: 3 de 86
+azar: P(marca al azar en blanca con ambas diagonales >=6) = 0.0037  (1 entre 274)

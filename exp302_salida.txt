@@ -1,0 +1,50 @@
+C1 — control: agda y cfob decodifican bien. Metodo verificado.
+
+==============================================================================
+EL ESPACIO
+==============================================================================
+  1-based ('first', su respuesta verificada)    24 posiciones primas -> 2^24 = 16,777,216
+  0-based ('zero')                              24 posiciones primas -> 2^24 = 16,777,216
+
+==============================================================================
+BARRIDO EXHAUSTIVO SOBRE LOS SUBCONJUNTOS DE POSICIONES PRIMAS
+==============================================================================
+
+  dbbi · reemplazo · primos 1-based · 2^24 ...
+    candidatos : 16,777,216  (66s)
+    FP esperados: 7.26e-10
+    mejor ratio : 81.6%  (mascara 0x5fab17, 15 ceros)
+    mejor bytes : b"\x1f}H.igIz%8\xee5['P5N\xa4\x1f\xd50@A.\xa5H\\k\\fO\x818P6#Hu"
+    ACIERTOS    : 0
+
+  dbbi · insercion · primos 1-based · 2^24 ...
+    candidatos : 16,777,216  (140s)
+    FP esperados: 1.38e-11
+    mejor ratio : 76.2%  (mascara 0x8e2a9, 9 ceros)
+    mejor bytes : b"\x07[g];M\x1bDxw]v\x11\x85\xf9\x9eK# \xd6\xc3|3MO$\xee\tl#?a'U))}8oL1u"
+    ACIERTOS    : 0
+
+  dbbi · reemplazo · primos 0-based · 2^24 ...
+    candidatos : 16,777,216  (44s)
+    FP esperados: 7.26e-10
+    mejor ratio : 78.9%  (mascara 0x52d29, 9 ceros)
+    mejor bytes : b'!\x0f\xd5\xdf^w\xdbs\xce7-\xab\xe2k9e.5\\cC30_?/heoMI5@@\x81l1u'
+    ACIERTOS    : 0
+
+  dbbi · insercion · primos 0-based · 2^24 ...
+    candidatos : 16,777,216  (104s)
+    FP esperados: 1.89e-12
+    mejor ratio : 75.0%  (mascara 0xfd718b, 15 ceros)
+    mejor bytes : b'uB^6Qs!K<#=:\x07]sh&G@\xfdr\xeb\xc5 06T>W%\xaaRF[\x01\x03r]\xc55\xdf[\x83\xb1'
+    ACIERTOS    : 0
+
+==============================================================================
+RESUMEN
+==============================================================================
+  base   modo           candidatos   mejor  aciertos
+  1-based reemplazo      16,777,216  81.6%         0
+  1-based insercion      16,777,216  76.2%         0
+  0-based reemplazo      16,777,216  78.9%         0
+  0-based insercion      16,777,216  75.0%         0
+
+  TOTAL: 67,108,864 candidatos

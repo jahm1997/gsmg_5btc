@@ -1,0 +1,10 @@
+{
+  "exp_id": 145,
+  "script_original": "experimento_145_firsthint_lastcmd_xor_anstoo + hint_plus_answers",
+  "total_candidatos": 528,
+  "total_evaluaciones": 9504,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

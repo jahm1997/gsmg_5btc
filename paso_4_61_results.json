@@ -1,0 +1,16 @@
+{
+  "paso": "4.61",
+  "descripcion": "Criptoan\u00e1lisis de Polaridad Confluente Yin-Yang: Interacci\u00f3n Dual Ciclo 0 vs Ciclo 1, M\u00e1scara abba1 y Apertura de Candados",
+  "total_candidatos_base": 1074,
+  "total_evaluaciones_openssl": 32220,
+  "total_evaluaciones_secp": 1211,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 4.59
+}

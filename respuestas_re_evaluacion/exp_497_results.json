@@ -1,0 +1,11 @@
+{
+  "exp_id": 497,
+  "script": "experimento_497_exp497_7x10_70_y_c_del_o_83",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

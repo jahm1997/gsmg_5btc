@@ -1,0 +1,13 @@
+=== A. ¿es el tablero una ENTROPIA BIP39 valida EN OFFSET 0? ===
+(prueba SIN parametros libres: el checksum cuadra o no cuadra)
+  OK 196rev ENT=160 -> act fantasy right speak current island pitch essence heavy guard obscure shift visual regret outdoor
+  validos en offset 0: 1 de 12   (esperados por azar ~0.2)
+  -> el tablero NO es una frase semilla.
+
+=== B. barrido de las lecturas BIP39 (yellow=2041, blue=195) ===
+  piezas 41 -> candidatos 533
+  controles reales: 3/3
+  descifrados 12792 | padding-ok 51 (esp ~50)
+  control visto: True
+  ACIERTOS REALES: 0
+  2.3s

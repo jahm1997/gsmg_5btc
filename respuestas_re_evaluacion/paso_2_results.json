@@ -1,0 +1,18 @@
+{
+  "paso": "2.1_y_2.2",
+  "descripcion": "Bipartici\u00f3n de faed (104 primos) por matrixsumlist y an\u00e1lisis de bases",
+  "sub_a_len": 48,
+  "sub_b_len": 56,
+  "bits_base9": {
+    "sub_a": 149,
+    "sub_b": 177,
+    "total_104": 326
+  },
+  "hex_base10": {
+    "sub_a": "1bbb2f8b1290ce9c83fe3d65f520755989aa8109",
+    "sub_b": "0256bcd706db26d8a22aa4a32434ad34877cf4a00e8d7813",
+    "total_104": "7089a8ee5b71ca15d60573d7e86a52079e3da4a1e5dc98dc64f0b1eb253615ffd7120f0f22f076e72d0321"
+  },
+  "hits_secp": [],
+  "hits_aes": []
+}

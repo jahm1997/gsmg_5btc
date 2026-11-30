@@ -1,0 +1,2071 @@
+{
+  "paso": "4.51",
+  "descripcion": "Criptoan\u00e1lisis de Ensamblaje C\u00f3smico (ct_cosmic.txt) sobre los 4 Pilares",
+  "total_candidatos_base": 1791,
+  "total_evaluaciones_openssl": 17910,
+  "total_evaluaciones_secp": 10740,
+  "secp_hits_directos": 0,
+  "hits_cosmic": 80,
+  "hits_salphaseion": 73,
+  "hits_p32": 75,
+  "detalle_secp_hits": [],
+  "detalle_hits_cosmic": [
+    {
+      "lock": "cosmic",
+      "cand": "f73d92-104-ciaobellao-salvation",
+      "pw_bytes_hex": "6637336439322d3130342d6369616f62",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "053cb145dd875024c3c6468e36e73450ee952eb7bfceedc6b2b198f7366d30031e51757cca0607fe9d72469a858236912807028f49519b71308fd8db380880b2"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang_yellowblueprimes_matrixsumlist",
+      "pw_bytes_hex": "18aec7c2d73f33a6387be0e1e471b548",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "30e0fe23feced02bcffd01a510cc973b1457511b817d627b90ab97259353848dc88b0aa4a661c794953e00fa738fd2a8a1ce7b7affaba74c05edb1d61f683cb7"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang\nciaobellao\nmatrixsumlist\nf73d92",
+      "pw_bytes_hex": "37333339343335356433333862636664",
+      "md": "md5",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "d882072bcb7a11f9cb256475f7ef27675f4e415930b76b0b1af0d3131f35239d0ad38bdedfbca28b9dec339e7177968d0789c5d5414f4b71432c8288ae6e1f1e"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ourfirsthintisyourlastcommandyinyangmatrixsumlistyellowbluep",
+      "pw_bytes_hex": "6f7572666972737468696e746973796f",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "b6f5a2bb6bfba67be64407b4ee7ba7fa315fffc19aea94e4befe5c7c7f84216cf317374f2beeeaa9149d7b573d7db6471b6d3274eb52f8e771816cc1a85de147"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao-yellowblueprimes-matrixsumlist-yinyang",
+      "pw_bytes_hex": "35333438376432333766623363323538",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "dd8bbdbf7786aff2878fe29e85fa61b670a47bd6958e67cbdb3a234b9c93e451005fbba03445a8eea6a8fb84ad8a3f865abb31859915c981f23296b0e85f47b3"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "salvation:ciaobellao:matrixsumlist:yellowblueprimes",
+      "pw_bytes_hex": "32373334333234313135656165363937",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "87363678b76b3edd1a3477b129a0d2171a45620496eab4a1a26c52c6ecba432356f1b59a1c580778649cf0b91893614204860d91f8d958dd68560c0009989e5b"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyanglastwordsbeforearchichoicematrixsumlist2357",
+      "pw_bytes_hex": "79696e79616e676c617374776f726473",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "4adcc8750ddd6f000b97161e66d56f019f1456861112d0de3ffbc3bfc995059f65468aa4a39b630bc5476ab5abb5afd0ba62451d4e93752731bc4d7e5ee14a2c"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao enter yinyang enter yellowblueprimes enter matrix",
+      "pw_bytes_hex": "39303364643832343832393232633531",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "3a3fc8a8435e1807de6104617488e7e380c9f0689c5ab55828cf820ee51887739cea4880cf1d44918fd2b2b7d929b4628c5546d869404d8f57dcf4c437361623"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist yellowblueprimes yinyang",
+      "pw_bytes_hex": "37613730383233613965633434636665",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "9e5db90baf20bf90c8eb6644d9dc95dc3f6276a13a015e5fdd013728e971d701a8b95353cb44f0844d3bc97604f71786efe2da8b48a5a8ac16a56830c1e1ab3a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "f73d92_104_lastwordsbeforearchichoice_yinyang",
+      "pw_bytes_hex": "2d890c06d3b72637149877c6ae4edf6b",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "01dbff2cb6d519029e860542ec786575052153444630ad8f4ba9e5c56ced3f0784e37a6d873e764fbd118a2493d3a7d10dc7fc48c34bee2bfe6ea0fbd55a9087"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "f73d92 matrixsumlist lastwordsbeforearchichoice 42",
+      "pw_bytes_hex": "63326432663631343037336164323762",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "60ed3e74867bb5b03d7474d79dd7a15031eb728caadce38e627280c3313dc0e4ef2ac54ff377eeba9138051559c7443c1cf492a78bb83fb7f777d6e1dc199106"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "thispasswordyellowblueprimesyinyangmatrixsumlistciaobellao",
+      "pw_bytes_hex": "f88b17630c742d941bbaec24ed94c306",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "a4914a1c85f182c071182675ae781a1eebd4cb4138b3b795d4c4b6f235f55ebbf946f92c0cd1fa2e65912feb8496b7d97efc7be194db98c98854b9aa6c53f9d0"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes_104_lastwordsbeforearchichoice_yinyang",
+      "pw_bytes_hex": "8082239341aab0c0250c0df820f55ab5",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "9f85d4fc269fe9e2f4f9a25457bc43257a633e264ff52d1e1bc6f26534d3c5f9b96b06e2a3698cd17453a1b6472a5d878ae4c3c5aabd2ad5e07fc7aec357d514"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyangyellowblueprimesmatrixsumlistciaobellaoourfirsthintis",
+      "pw_bytes_hex": "ad941486c60566c5ce5b4c40103de473",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "9789d6c5756f42b2542a0643dc3991a359b5abde86599f710c4e09753d22da4001a140daeef81f4721e011211a25e702710c32eb1eee9917fcb53f3d4d432a9f"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "enteryellowblueprimesmatrixsumlistyinyangciaobellao",
+      "pw_bytes_hex": "33453438353335433344463731433545",
+      "md": "sha256",
+      "racha": 12,
+      "pt_len": 1327,
+      "pt_preview": "e99e4af9aa15add8a99fd729ba91dd0e9a0bb289ea575703ae6d1a5a214d3099187c31c55d61d0e5d6d3d3db8eb173102dc9271cbcdb873ecfffec5425d97ae2"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang,yellowblueprimes,matrixsumlist,ciaobellao",
+      "pw_bytes_hex": "65623065386361386633376639353732",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "9259875feb144b6d39f3079f7a1de197a822c2032b699374eca507d9d6fd48b629588ad360ea5e12addb529067ca86aec5529598d7325c492255b9e313838df2"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang-ciaobellao-104-2357",
+      "pw_bytes_hex": "10902abc95f926fdd75d95669031fdd5",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "72730175a7bfb3f458480b0c923c202594ede8fe7914e4246a1040d55085c2d78055185275068eee9d524f9938c490e08063ca5962c3871c8fea9d63e048ef38"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellaoyellowblueprimes",
+      "pw_bytes_hex": "954fcba925840f0b108d6f5a9850d2d6",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "a6175b1dc984ef8ca9920f517ae3749cf37db34217ab207e03bf456b0a54fee93c1ca12724af2dedaeebf3170dc13ee5218142666108f3ef714a4260eb050f63"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ourfirsthintisyourlastcommand:ciaobellaomatrixsumlistyellowb",
+      "pw_bytes_hex": "33333365313838616635353836326338",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "884333fddd45d6ac9d013fc77ed3f0e4a8aad8860b33903bda33ffea5fc5dcc5345975c7ae50272d8fc30155c2a8c070ed9cfdec77e06fbc13d673fe7ac2762a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist yinyang ciaobellao",
+      "pw_bytes_hex": "45303843303946434345364643383431",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "bacb953b522be6f267dea23308b4a3ccd4f7191cb4a4e1c03b0368e1bfd3352946377b237649a7758adbe5857bb0ac2d93384bea3f894ce2b3879062a4eddf66"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist\nciaobellao\nyinyang",
+      "pw_bytes_hex": "6d617472697873756d6c6973740a6369",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "5fa53d724965baa2a1d2918895e0ab5db9b0e00f2a971deb1be3d32ae834958af5752787ec2a77ea86051c7246485723964926153a05f6bccc3726722f5dc06f"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YINYANG\nENTER\nYELLOWBLUEPRIMES\nENTER\nMATRIXSUMLIST\nENTER\nCIA",
+      "pw_bytes_hex": "33643836346137613939333430306664",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "7011779228de335bed66cb7174036ce5d08dc5bf24361469074c8eb9cf406b414f62d9f7645ad08a9268918517bedc334284f7e28d244c343e5adb2ab1867fad"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "f73d92 matrixsumlist lastwordsbeforearchichoice yinyang",
+      "pw_bytes_hex": "663733643932206d617472697873756d",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "cfa0302262d7310d557cc107c9e9da61d85a7fb02ea6183a3e8b2dc2583c3cd0973ac582cb24c347f7c9dfb434a2131210d0820a40333e7f036a4774dad5d76a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist yinyang yellowblueprimes ciaobellao anstoo",
+      "pw_bytes_hex": "34653339653064393065373866366663",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "b0dca1f385ff6ff1a231b22c82c6b294d96de5c5ba77a468c7338b5fe3045715ba67bf00937b1c11f58a697932f92bdc19395c6456478b72ae9f4cd7a5508128"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang-lastwordsbeforearchichoice-matrixsumlist-f73d92",
+      "pw_bytes_hex": "64323063366134613063623433376232",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 1327,
+      "pt_preview": "9acf7c5419d79ec60c9f636ae90cd9c7ca7aaf220147cce5bd695f0f9ba0ce19cdcaa194cb2eeb0d5673c11db7d560a1a385c3d24bc08f307cb78d86ee8ae32f"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes:104:lastwordsbeforearchichoice:salvation",
+      "pw_bytes_hex": "b6032dacbf9aa03b6d8169e95f64671a",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "764cf72b568eac3bcd7b1e7e132674d68ed5be54a3c56b5901de7eb84be1ef99da9b5b4c3ca4e9936d58db437d6c0d9d3b6940ba6eb20fd1f90fdb00f4122b82"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimesyinyangmatrixsumlistciaobellao",
+      "pw_bytes_hex": "7ac81ca9b294b3454497660ea24a3a49",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "f653d0a9b7efab9d2546e558ab705d494ffe605721ddc99b38062510ab76716bd732fadb54bf33b75f410b3a95a0a2b005a851809a3310fe02225924f07af527"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YELLOWBLUEPRIMES\nENTER\nMATRIXSUMLIST\nENTER\nYINYANG\nENTER\nCIA",
+      "pw_bytes_hex": "35623562333563396562373165663565",
+      "md": "md5",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "87c8b5b35b4caab268a24f0dbbd8e169f0720cea62bb9e6475a6cd00efb76735912ca0c293d36ec97f81ba3d1debfa0c9e2ee3cbdea82336665562b2704bc383"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "42 lastwordsbeforearchichoice matrixsumlist 2357",
+      "pw_bytes_hex": "33313942443346434334373442454143",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "fc32de8484a0d15d3b5dc493e562a2f3531d26bb55be10be84d0048718538cbb4b7cb2c76767f157f4f69559faa2b43ae478430002f3f3483a43c12911da94d6"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "MATRIXSUMLIST\nENTER\nYINYANG\nENTER\nYELLOWBLUEPRIMES\nENTER\nCIA",
+      "pw_bytes_hex": "37323031313466613766613264386433",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "f6e76e8e3ff68e08334b8235eb97cb980aa278e0d485360b37f617c972dd0daab3201de11756a50b60a0aaab6101534d958c78557169e86b56d03881db7f90f6"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao enter yellowblueprimes enter yinyang enter matrix",
+      "pw_bytes_hex": "39414441324139413041363643434639",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "79a039a69b213c701ed6b05559f5efb2544bd2a619c3e19e8b4fb4aae2194c4fd932b2d0b058e88fe51d85cd542654139ab7c4042d41c17f95c2063a563b5da1"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlistenteryinyangenteryellowblueprimesenterciaobella",
+      "pw_bytes_hex": "65393066643337313535373037356263",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "c149506841890446cb8fac6791746a8571ec8c791cc60a90aa6a2b1e749eff314193e83f94bc76aa0f15d3af913a4dff4656c66875ceb0b6d1901a17a1926151"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "2357:matrixsumlist:lastwordsbeforearchichoice:yinyang",
+      "pw_bytes_hex": "38396165653033623165353763396436",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "a6099a071b533fd55c4c8678149ff1b8db49b6101251cae148cee43ee719bc1cc6a6332be8f61af313f2a8aa5757f996231222f573fa2f4444c32b8663cde407"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang-matrixsumlist-ciaobellao",
+      "pw_bytes_hex": "9d7e41d6a8c4f6ebc9bf20cfe85978ca",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "98919a7289a7d2541beb988427489cc45c9333fc7576d4460ed4d327dd5dc0dbadf24bb252ede967e26159314d686c635604468e7be1e9fce0c50bd514e0ce17"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "MATRIXSUMLIST-CIAOBELLAO-YINYANG-YELLOWBLUEPRIMES",
+      "pw_bytes_hex": "62643964666334373033653538666363",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "c9e2e228f4ac06415c084f4ffed2fd8c7d5c90a4d177ae43682015890946b46559d07e24273e953b7e5a79881a419f2addc099b5bf12b2a22a56551866cd49d0"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "anstoo:ciaobellaomatrixsumlistyinyangyellowblueprimes",
+      "pw_bytes_hex": "37384646354133414141383041454544",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "74ac0c9115f1722c8cbc5ad2e12190b26a6c85a44b83547ad3d2e19a7e94145dc73ce9f20dfefbf50f3569cc5de6621a2c8d78c6f05c0480fa096ff1409c7dbc"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist_yellowblueprimes_yinyang",
+      "pw_bytes_hex": "61646261386561323537656236623834",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "39d67f0a4d219594bead86b5dbf36276cbd506316804135b6edd87ce529de434fe192b50343c1d6aee09d94f9c22581b0ee58f68eef1ee0ae655d267b6bd1973"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes\nmatrixsumlist\nyinyang\nciaobellao",
+      "pw_bytes_hex": "30306465306665303036313262363364",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "c1947e7b0c91bb4e4631ae4268fd9e9e27bbbe335437e85996090393dc30efa7b035d39c431dc7345eb3450dbec759d4351c2a0e6492704cbdb25a5258a2d1b2"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang yellowblueprimes ciaobellao matrixsumlist enter",
+      "pw_bytes_hex": "33316130666465343836616632613833",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "b65afc36b71ac551f747f254b318553a83ccd23ba1aabbcdfc91b64f6ea4c900c69d517e5a4d20509fe57f02fd35f1c8d04c7715184e41062a21d2a83c50f7a8"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist\nyinyang\nyellowblueprimes\nciaobellao",
+      "pw_bytes_hex": "6d617472697873756d6c6973740a7969",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "0c5a281b37f713edab2b500695868d3257b3908f7f46f9844078503c489f461ece2d9ec9135e8c36380d3f83c2d3b34ddfc07ca27e0431c17887eeb8d30f455d"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "salvation_lastwordsbeforearchichoice_matrixsumlist_yellowblu",
+      "pw_bytes_hex": "73616c766174696f6e5f6c617374776f",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "3525ad559cee3e5316b297bf4e9a13d6feaeaae35fb027f10caf86c02021578ed97faca73ddab7c27a6b95b7149c2622815b0ee904b4561fde76a0bfb04cf53f"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YELLOWBLUEPRIMES\r\nYINYANG\r\nMATRIXSUMLIST\r\nCIAOBELLAO",
+      "pw_bytes_hex": "37313431443844343032463030363539",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "465afdba75c191773b7673ca30cd68cb088b7f78c99271805867103702df13f04de380463f12f25342bdc21e6838063aea1aa7459daf281cdc7d591862fc1077"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao-yinyang-matrixsumlist",
+      "pw_bytes_hex": "86c17bf24b1c2da836d9eafb4399c981",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "2d590d58d365fd64fa175d2a70835934aa008ae43e086d166a7facf0a580675512a7cc4e86ded5b48541865dc635172c0cc3923c765334f048478831d7f2a8de"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YELLOWBLUEPRIMES,CIAOBELLAO,MATRIXSUMLIST,YINYANG",
+      "pw_bytes_hex": "44e6ad3e4e06b5c47688396a5c4080e3",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "2b23dfae9abe4dc596603221f674f4b1418968877e24c8b966a319d86fc2fa69ec12beb07724b23b1e66fc7b1d5efcdafc89e2c16dce0455527c5a21f78f039d"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "MATRIXSUMLIST_YELLOWBLUEPRIMES_CIAOBELLAO_YINYANG",
+      "pw_bytes_hex": "65366163613338303263303832326465",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 1327,
+      "pt_preview": "871e56a89465170785560f11c6edbbe195e0905c240a5e9b7418c3d322bd9172b8dfdce0cfb9abc02aef89b3500509143de901a9dca1fe612f1ba1bdbecf7bba"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "f73d92-matrixsumlist-ciaobellao-42",
+      "pw_bytes_hex": "6637336439322d6d617472697873756d",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "728894f61e4fcfdf15af96d5b68f542f89b625d13b6909b7d3e738c463e72655c5fe4cbf1992f2beaf3c1d7dcb54e28ed39ec516f492040473209481c7a3ee54"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyangciaobellaomatrixsumlistf73d92",
+      "pw_bytes_hex": "30633338313930326439616237626565",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "9b8739fc17dacd8e58e91629df660b485b84e768b554009e70231ce890f6b0443a1dbfa704ec5fb746652517e183be90f660863373c3a71b0bcd5e25e2364637"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "42\nciaobellao\n104\nyellowblueprimes",
+      "pw_bytes_hex": "37633135663133646634346338326632",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "7a73f35ffeaddbac0bfbf9aedca7bc839970ac09fa4c7a82cb7a4bee0cfb898a7a6b8997b0d2fb042fea8b5ada74fe1c7cf313d1f5677a2afb67b888961ee62e"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist\nciaobellao\nyellowblueprimes\nyinyang",
+      "pw_bytes_hex": "33323233613236386564623637663432",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "18f684edfbbb065f2ad5dc771eea96a98570667ff5a16fc21602554d46ba35721ffb81ef6cc57e76d773b0a30ff3e71391875f7731a9fb4626ef9822cfd2e3e7"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist yellowblueprimes ciaobellao yinyang enter",
+      "pw_bytes_hex": "a28d5527436fb7725e9eec54cf34619b",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "6965cc95cfd6c2716f8b7f481503b57fc85381563a48868429bf7a659197a7ebf29382d21cc37e182225a952f0d5733ecfb7350097bb423be7574a2aee660af7"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "f73d92\nmatrixsumlist\nlastwordsbeforearchichoice\n42",
+      "pw_bytes_hex": "7ed68c5a52bdda1d175836e89cc6c20c",
+      "md": "md5",
+      "racha": 11,
+      "pt_len": 1327,
+      "pt_preview": "75b91a48589bc03a87612bd44b66ad7c6dcbc101071024f7891113b27a08b64580a3056b76b076e0997d9a24fbd817c6dd43675471637d6e7d522154f7805b03"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang\r\nciaobellao\r\nmatrixsumlist\r\n2357",
+      "pw_bytes_hex": "717d7ac35a3f8ad87120e5e472660a36",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "f1ba5551a35bce3b9280e824a93d8c9335062db1be6f2b82b8f07266c06f9598d8a8091b5be565194496bc2915cd451090363641115dd60422f0bd47a2115105"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "2357_104_ciaobellao_yinyang",
+      "pw_bytes_hex": "5b7309dece8863ce0114875b584d30b7",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "33dacccd04aec3f063f023c71a773e5a8f6f64e8cf8094b59313936535fe66ecb3839d9481937a556d854f8459067655673a641c37a53aa6285516918320401d"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes6108766549978798108108736759668matrixsumlist",
+      "pw_bytes_hex": "bc3cdceb1f44ce34897c6f7715c6ceb6",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "c277f598b46412ca653f7dbf8b99b9bf3f23c80f0f55dd3d7fdaf0151575fa71cc695b52ec002498bd028d5b17bbf335f0d27a1491c4c0e34ba94e55e21a6500"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YELLOWBLUEPRIMES\r\nMATRIXSUMLIST\r\nCIAOBELLAO\r\nYINYANG",
+      "pw_bytes_hex": "61373538346233303762313136393162",
+      "md": "sha256",
+      "racha": 10,
+      "pt_len": 1327,
+      "pt_preview": "ef74b71d2f49da897e96dbb5d194509bc45994659361b4e585f2700222f93865d9b7a27bfe6e362f84ac9c26b924d2a455c2a6536017e242b130f4426d50fe5a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YINYANG\r\nCIAOBELLAO\r\nYELLOWBLUEPRIMES\r\nMATRIXSUMLIST",
+      "pw_bytes_hex": "efdf04cd514e20ae4ea0b1bc023d4382",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "522c40be46eedc34f411d6f558af4d5ffd8ae0c8abb400ab9668243ac3cd09cc2da2b1294458cd0c4d75e50885dac330e5cc84289cca4662f38bb08925640433"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang\nciaobellao\n104\n2357",
+      "pw_bytes_hex": "37433146333337333946393535323441",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "8ce4d647804fbfd813e19643d2aef24ff0ce11088e4d3c6732e8533c2ffcfe3c2eff2ddffe239475dfb6857833927b30af7fb61885333fdaf41c044e4ada2875"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yinyang\nciaobellao\n104\n2357",
+      "pw_bytes_hex": "35336461653633303139356132313039",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "ee0f2501dddeccdb490bdf2490ed389c3077d3384ce7b30bb155ade1140a65a85cf1e60daf8740a40c964ed858c5e5f9147a1d1e07a270ef70c77c3f82209906"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist\r\nyinyang\r\nyellowblueprimes\r\nciaobellao",
+      "pw_bytes_hex": "38366632383937303834646134353461",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "ed26cbaad2d0a7211064009dd9a7e7a36bbaa867fcf69122aafdf386d9ff1479f1fbb18767d65fbde1b9ebc99509483b1176a0df40e0a3a2fa122546a3c9f6d6"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes\nenter\nciaobellao\nenter\nmatrixsumlist\nenter\n",
+      "pw_bytes_hex": "bebc03ea26f6e054acba4143bdedfbf5",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "af1ae59693ef65ee50cbf558ec0f23f17cdcf9a80a5a41a3df72ac8861e074886a8442fbb4159b6d6311facf51a80923e0ec0290535793c1c87dd448c76d9446"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "YELLOWBLUEPRIMES,YINYANG,MATRIXSUMLIST,CIAOBELLAO",
+      "pw_bytes_hex": "34643635643535383532666535663365",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "676349293ac72416f6cfba8c2f219eb3d2c5b5bf01186d23a44a29138b237a74b930a1520c137eeac29a72ae20155e4cda2c6463231fbaa4d91156c6606fc6b6"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ourfirsthintisyourlastcommand ciaobellao yinyang yellowbluep",
+      "pw_bytes_hex": "61303663343161346331353735386166",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "be41290221e022d57d5d5ea7d707e164c7c968689735a55e2003d97cf7038528847db30c437518051dc5598076486fd6a4dbe8c4d9c00b58b8f089f934c217fa"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "enter:matrixsumlistyinyangyellowblueprimesciaobellao",
+      "pw_bytes_hex": "656e7465723a6d617472697873756d6c",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "850b2b7b2bbea4d5e5519ed0d5ae800c11b3211c1e7a5e03df88f2f21e515d48fbee385b666d1ed943a4e504fd35df092d991fbfa0d20772da0b7f23dec5d713"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "salvation\r\nciaobellao\r\n104\r\n2357",
+      "pw_bytes_hex": "73616c766174696f6e0d0a6369616f62",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 1327,
+      "pt_preview": "e082d929a2f3788103cffab4a299d5d0921e9023a1c057915d0e9afe14b81d1e9feeccaaafb145ce4f154be3b98ee3bb19c39d675644c743b1439bb350514b08"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes_yinyang_ciaobellao",
+      "pw_bytes_hex": "31423539353335373741433930303436",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "cfa0877dc74862a749ada08f019c5f06b15d48a171cd5ebc27d5592b5000f77b4011d5538e94dcb6b8e80f1245d615d4e334ac6012832b2dd2b0339e279d046d"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "2357_matrixsumlist_lastwordsbeforearchichoice_42",
+      "pw_bytes_hex": "0bb82d5bd9400fb2e5562bf403416e08",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "a23fdfe9a3f5e8addc84e8138ab041f96799aa7fd5add1523359d929e0983016d69ea06d60b80e7a3ae1d702a7e7f1f48484f64b1fb4ab0bef42c0486d4f778c"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes_matrixsumlist_ciaobellao_salvation",
+      "pw_bytes_hex": "37383331306530366530366161323861",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "c24836b37091afd8167560f2ccdd0b902e5ad3ab885e4be867cca03af96838768178a0bcc1df285f550aad46161c09911f2981689141c60c79464851b46fe602"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "enteryinyangmatrixsumlistciaobellaoyellowblueprimes",
+      "pw_bytes_hex": "63633166663031386638633530346635",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "c12ff97daab3f39f36c8e24835ecb8af5db51b0399d1aaf842c4aa22dc8fc0766633bf9198d68e669f079b6020c977f23fd6fc7b0f5ca336ca91b7eaf9c9dc13"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "salvation-lastwordsbeforearchichoice-104-2357",
+      "pw_bytes_hex": "31334446413332354530373635443531",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "9d2a9a13cf4e1370d980a643b53a25b97ffa73072ed9616d48cebf670ca363f601eb9973ba427e328cc0ecb6e43ad11850ebaee26606e432b7b53921c18f4779"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "MATRIXSUMLIST-YELLOWBLUEPRIMES-CIAOBELLAO-YINYANG",
+      "pw_bytes_hex": "61383233306337363634376538613966",
+      "md": "md5",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "f6e735baac284710efc3c9c8771e9786d188f582abbcac3e53e470e0930342665c8455b073ef384b0bcd76708db0f3ed4998cc061802715c697a04db1b5ae36a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ourfirsthintisyourlastcommandmatrixsumlistciaobellaoyellowbl",
+      "pw_bytes_hex": "39623936373961346334343834306265",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "ef20039e1e0c98028e0000af430be6383d8e94fbcedf61f0ac47a3ce618f546441306cf408dbf6243fcf91d3afb0ce3669efeac831b60cfb6c284ea65eb38396"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "matrixsumlist,yellowblueprimes,ciaobellao,yinyang",
+      "pw_bytes_hex": "38323865623338613330613962653364",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 1327,
+      "pt_preview": "deb048afd1ecbe405b865d56cc4315d33aeed872bed7cc2a0eda089bbfd918b23b0ff63e198558cf2300189785989bbc873a02304c80f5a47798bf663309d2ca"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao:yellowblueprimes:matrixsumlist:yinyang",
+      "pw_bytes_hex": "39636461653234663937396538663364",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "28ac019579292f76a69ae641b8dc0383e6d6563f4c40c0ae3aac2ae71fd3f4ed290b9736b064801610a4fbce4d47cc02cc28d338e84cf9e3dffd8f4836eb2f35"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao\nenter\nyinyang\nenter\nyellowblueprimes\nenter\nmatrix",
+      "pw_bytes_hex": "6369616f62656c6c616f0a656e746572",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "7d0f9f8720b0ba0519065daed76f2269a3569408d64a6933c9ce52958f2b7decd689f142ac8d0c5197fc6eea0209b880d15b1812212126929788a45fc5717c93"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "2357\r\n104\r\nciaobellao\r\n42",
+      "pw_bytes_hex": "323335370d0a3130340d0a6369616f62",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "8b73c6d9b01326ee1f0362b9aa86c2badf5a3a51336dc26254a07ab729707fa22bdea198c11ea3eee0503de4d266e7c805d5fc9a95f6d1b9c61727941b5a8c18"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ciaobellao,matrixsumlist,yellowblueprimes,yinyang",
+      "pw_bytes_hex": "30316238626437646436626136663932",
+      "md": "md5",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "64ee708dbcc94bdffe234e7f5033a8a14e55a7f061a6aa36bab40ded726df767b216eb86044bb49f53ee871412abeb94010157a980be1f60982aa50fa472fbbf"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "yellowblueprimes matrixsumlist yinyang ciaobellao anstoo",
+      "pw_bytes_hex": "35383065643634386633623161366461",
+      "md": "sha256",
+      "racha": 8,
+      "pt_len": 1327,
+      "pt_preview": "308710e3ac1386353da7c2665226521ba6d810c9e7bb03851cc107877768e5d2496c9868bb9f7bcba294f1264becce8edca3af37cdba921dbd34ad7f066befb6"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "thispasswordyellowblueprimesciaobellaomatrixsumlistyinyang",
+      "pw_bytes_hex": "64386336326234313531653332336335",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 1327,
+      "pt_preview": "ddf1d59a36ade8b2a1545e2dc737094238e5d95929fb4cef816215fb73286a930023c1a9268779e0999e3c6c7f2c3e7702f8a75a295eedf86e0c5a6cffcada7f"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "ourfirsthintisyourlastcommand ciaobellao matrixsumlist yinya",
+      "pw_bytes_hex": "32383065313364353131333439386237",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 1327,
+      "pt_preview": "67a3825bf6d9cd8304888d37b0048f3358f3c95b59dfb5e7be9e4e352a9c96d97a271c1570938f94c8c2842e31521a04e4c493b62c1475aba6364b5d2573ad8a"
+    },
+    {
+      "lock": "cosmic",
+      "cand": "42 ciaobellao matrixsumlist yellowblueprimes",
+      "pw_bytes_hex": "cd9e4d35c80c4df4e76265e241f0175a",
+      "md": "sha256",
+      "racha": 9,
+      "pt_len": 1327,
+      "pt_preview": "0efd49e213e81619429a6f386297b50dbce82fcd32a0a07c0524e824865fdfd359de6ba1dfe5ba9d16d9c05898520790e3abcf67431bdcad4e135fab8dfac72f"
+    }
+  ],
+  "detalle_hits_salphaseion": [
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92\n104\nlastwordsbeforearchichoice\nyinyang",
+      "pw_bytes_hex": "416f28a4ffffad7b55e52c25c4380f1e",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "c6f389dc3acfa113056053bf0c7fd0fd33621175e9ed474ba7deb3374ba75a86e6302c6f9ddfcf8e0f7e0a4b8307dc75ee65c714eaef597812c845b6c89bc91e"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ciaobellao\nmatrixsumlist\nyellowblueprimes",
+      "pw_bytes_hex": "04eec3b9794df897fc841d144b3bf20b",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "759736996aa8a470ce634cc6b7a508a7eed4d46d042c5c36fbc22ec17f6072215078cf98c8273d6e1dc327e65a9087dfd1549b46635fa91be0dd9f008559b7e2"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang-yellowblueprimes-ciaobellao-matrixsumlist",
+      "pw_bytes_hex": "79696e79616e672d79656c6c6f77626c",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "fc183a1198fb5446e839935dcd02237aac21b75bc35a226067133ffc4d6c9cdaf656c6157060b997dd9225d43aa7c8f6483cb6f10988c632f9a9aacd0f2ec716"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang:ciaobellao:matrixsumlist:yellowblueprimes",
+      "pw_bytes_hex": "49effda0ae70c3eed75d0c789f8dd4db",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "d1e854c6ec3bb57d692a5b665ccc005ecf03bde2af59131c57bed639320dd0f8866e6a31fb84824a25b7649e438b1ab3b4356be88371e37e3530d5b685dad2e4"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92matrixsumlistlastwordsbeforearchichoiceyinyang",
+      "pw_bytes_hex": "65383534363662326564326533336363",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "0d9e326113116caa9cd891cf65ff151b36002ce12df95844ea8104c3205068de55243457dcadb3cda3933591c213a0f687b08de36c8fcc663bf36cf92f1f3293"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang\r\nlastwordsbeforearchichoice\r\nmatrixsumlist\r\nf73d92",
+      "pw_bytes_hex": "44393439433834434644323139423842",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "b7ccd4ec0ce963a29b57b55ff26311e7eae0ce58b92b14c4adc2305c8fef9608ef5b4adf9ef6a7daeab8117afa5b8ba98a435ca4fc8b4f5e7064262b0b0ba350"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyangciaobellaomatrixsumlistyellowblueprimesourfirsthintis",
+      "pw_bytes_hex": "63333166363062616532346139653732",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "86a23ff9d5f10756693c360dd07ae959b6bb2197236e297a2c7fbe9a68660b6d483cd36578186726f070c043fa60f3a722936f5efe676fe575e075bf24197ab5"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YINYANG:MATRIXSUMLIST:CIAOBELLAO:YELLOWBLUEPRIMES",
+      "pw_bytes_hex": "acf8ad39fc61f0325670ceb29eab2c10",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "441775be5b9c541507405e19f2bc9d674aee7dba14a5c4b875de35eec46503a9505ca7a411de68ec5dbe295d2013890619c548a33c5b1adf1a889afd516b0aef"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlistyinyangyellowblueprimesciaobellao",
+      "pw_bytes_hex": "6d617472697873756d6c69737479696e",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "1efc2544093545f47f5bec5e6f70b4beed687605ce2f03ebc47ee8a0e67209de85fd464f8e575c38307aeb9f85ca6647fc9af3b6cf805b9e8308e7cc970d8834"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang matrixsumlist yellowblueprimes",
+      "pw_bytes_hex": "42303339313639354642303143463132",
+      "md": "sha256",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "801f00cc6358876d76cb8ca2c88d6a11eb951851fd8c00f0b52140c98329f00b21238b5f80567801ff5b070348e871328b0452978456c3868a3d06f85902d9ad"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YINYANG-CIAOBELLAO-MATRIXSUMLIST-YELLOWBLUEPRIMES",
+      "pw_bytes_hex": "39643936643535326436313163653231",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "f6edb06f9cfe503501be37d5de007744e398b27b9958234f994c7d29adab5c808f20da6ea332c72b5ecca928d7310fc8810850d0762bf7b0c0668c1394cb598f"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ciaobellao\nyellowblueprimes\nmatrixsumlist",
+      "pw_bytes_hex": "38333739323336613165353265393431",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "763d762874cc451b22f3d47ef3e1823fa7db892018a109073f6cd9bffcfff3bd2339fdcc81c617b551cd451ba49d2f2e4f6a06eb509b1ebcb547cfc553b67c41"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes\nyinyang\nciaobellao",
+      "pw_bytes_hex": "79656c6c6f77626c75657072696d6573",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "8832ee6425811fc96675601c15439834d74c6e721110cf5e2361e05978e38e6cb727c2ab3fdee668ab0d27d422a8d5906ba72a3c6da46076e12c8d6341df7069"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YINYANG\r\nENTER\r\nYELLOWBLUEPRIMES\r\nENTER\r\nMATRIXSUMLIST\r\nENTE",
+      "pw_bytes_hex": "59494e59414e470d0a454e5445520d0a",
+      "md": "sha256",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "29fc5011f94544fbd45913f7f341a5a10816b6979fb12dde82bf6cc5713ca1b7317016187ca5906e05ebfa0b760033f9c0bdc39f1fa5cef045f8e035a2ac5f99"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist\nciaobellao\nyellowblueprimes",
+      "pw_bytes_hex": "6d617472697873756d6c6973740a6369",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "927a9d3cc4d13c5026fce617269a81d62781949d8650dd64ebd3905cdbd62efb5bd7cd102d088b3963bf296e820950edbf6b5a166a81c9f12852c3c0435b2377"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92\nmatrixsumlist\nciaobellao\nyinyang",
+      "pw_bytes_hex": "6637336439320a6d617472697873756d",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "d2138e92e8e548b0f5830e7bc41d9120fa204fd6328a9a9b391563dc4809c1e457eac056db6206d2bf19bc737cf415d8881e86a4878dc8dc664d31b8579fe4d9"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "salvation\r\nlastwordsbeforearchichoice\r\n104\r\n2357",
+      "pw_bytes_hex": "73616c766174696f6e0d0a6c61737477",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "e1301cda93bf8635c7b11a1c4af8dc32dfa4ca4e43646a707bf7d39dd5a3ea757cc09e22cf3fe3dac61e7555e39dd27f68463d00d959b3923ac0e403c4e9327f"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes\r\nciaobellao",
+      "pw_bytes_hex": "63343232613136633232636632313563",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "b758f689c90335a8c5eedb6b5691ac40a69e2370cab6298b2a138f1a10c51ed428095e0b8dd38febb0723e2db61e75b90dc67516c4c75024b141a655a6968165"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "MATRIXSUMLIST\r\nENTER\r\nCIAOBELLAO\r\nENTER\r\nYINYANG\r\nENTER\r\nYEL",
+      "pw_bytes_hex": "62623936636231363539353239633661",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "640bf7a9086a76f290bd15eba10ad9ae3450e747a4106f6d9765b244e736b1efb9737a8b54be010ba56151c57c429851434e4939162f6af970d14eab42ff72d0"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ciaobellaoyellowblueprimesyinyang",
+      "pw_bytes_hex": "7aab03707b3a501299cdae8ca89a0333",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "624f55685a8ac769ef6eb6f5a30b7a1e62ffb16ae5217a0189e4e865686cba681be365d0994e8033668830601e7416582a11595e3a287ec9c92611700b201d30"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ourfirsthintisyourlastcommand:matrixsumlistyellowblueprimesy",
+      "pw_bytes_hex": "13758a39e2675c9ab476fecaf01cf9da",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "c63a985ab72c91d65ac928dea763935157c14dbea9449b7e8f3e463db6c25830dc1da75c7da24cdb886ec65178a6da73b3a6c964e4f0cab4bb4deef135d3b808"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist-ciaobellao-yinyang",
+      "pw_bytes_hex": "6d617472697873756d6c6973742d6369",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "3edc7211473fc1aae28d300347891fadd2426c88095e6c95293ab653601fc5ad7f4b13eca86ac50d1e7b3d711023b07caa57c9c66848dec70ea4bca9ed2543ef"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92matrixsumlistlastwordsbeforearchichoicesalvation",
+      "pw_bytes_hex": "39324637354242454143423941313646",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "3661b5951d16bcba15d55c873c9be3180adbe29a5a7e4a855c5d1ef2951cb68d58c2e243afad0c3a905a838a5dd34bbafc7ed72b7c0e58cb429e61305f9c28d8"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlistciaobellao",
+      "pw_bytes_hex": "35643863383732353130386361356431",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "38b600df3f4ab6e2b7d9e4231a438277471191e58cffbbe3c29dda6ebeeb4463e35e09e8337ded941a1bdbc74c32f71e27856ff68dd6174f4176d822c358f246"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "CIAOBELLAO\nYELLOWBLUEPRIMES\nMATRIXSUMLIST\nYINYANG",
+      "pw_bytes_hex": "36643432363461666565643466363139",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "1bdde0bcb287ccfb70a25d148434e079ef64014ade7d39bd608951671c6ae14ed7a2fa477b3398297aa430ffb449cdb4f3641e4404be3107058ce1a32a6fd240"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ourfirsthintisyourlastcommandciaobellaomatrixsumlistyellowbl",
+      "pw_bytes_hex": "39356239666430316363336632323661",
+      "md": "md5",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "b4a9dba1a4d25b5eff7033e3f04fbb1117c44e6cb052e29bd64dde22e4f4752cb322ea1312f89ddfc56e620ff7deee006082988293ab4d4bf878c227a389e21b"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlistyellowblueprimesciaobellaoyinyangthispassword",
+      "pw_bytes_hex": "6d617472697873756d6c69737479656c",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "530360ccdf16a154f6f1877368ab58da359b7c2d810ef80fa88d9646705a4d87360bfeba59b5da731d10ed9fbdb72f8c68c804cd58e1fa995f5abb803aba8001"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YINYANG\nMATRIXSUMLIST\nCIAOBELLAO\nYELLOWBLUEPRIMES",
+      "pw_bytes_hex": "59494e59414e470a4d41545249585355",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 79,
+      "pt_preview": "b7c5602d21339480bc921304e0350ea28a8cb9bd227902683928d477d43d9c5bcee9851c14c5d42b09dfb783b02e84427668709a838c7e42542138522d8f68b3"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlistyinyangyellowblueprimesciaobellaoourfirsthintis",
+      "pw_bytes_hex": "34326132646666636232333631313763",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8d178f11fb3cfe37cf17428ffa640ae9a5f4df63adbd5c753ee556b943003730244905033d2703b5ce3122055362d7889c8bddbc93d4b2ae2987eb20a2dacb47"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "enter matrixsumlist yellowblueprimes ciaobellao yinyang",
+      "pw_bytes_hex": "5a9de0ab84712f5890bd61836e7d8266",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "5223a32ca1cd34b0ab0ec503813b44c8600c15a6467a061e7eaefd7f69836faa797c30a57c1b8a674212c8d887bc53525ea72abdfbf561ca0162206438682cf0"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "enter yellowblueprimes matrixsumlist yinyang ciaobellao",
+      "pw_bytes_hex": "32333764656239653761356635646538",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "174ae7f98a755dd5c6f6c1e4fd317af5785795b4b14869689936fc9df1a8a27f4c63d0d30ee42395ce6c450c972270bae47a5c0b6e1152b4e74c0e66ad461599"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "salvation:lastwordsbeforearchichoice:matrixsumlist:f73d92",
+      "pw_bytes_hex": "62613264376235336633343430663539",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "34704e9accef6e7d1d41433148e65e01dad39221731b1cb9e63fc166abbc6f4c561f935cd8f3dcbd7cccad188bbbb94a0bba6e2d01860c12d04ce3162793af1c"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "theoryofeverything",
+      "pw_bytes_hex": "63376434376266306536643161366231",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "dfb39c0f9f51c668b56605d2508c1145d1c2e2c04956baf71d71ca58dad4433a51b45450f596727e0d70582d8d6e3bd56cebbbb017f3e79231b3897200447dc3"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "MATRIXSUMLISTENTERCIAOBELLAOENTERYINYANGENTERYELLOWBLUEPRIME",
+      "pw_bytes_hex": "32666633393030653631643738653665",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "55ba544c07fda973eeaaaf71ebc8ec3fe25f3dd82cb8ec19e419736a805d6ffe39bcc1a7a08c1f51a67b0c9ebae0894c36b5ab6d93741649dead7859ebf16b74"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YELLOWBLUEPRIMES\r\nCIAOBELLAO\r\nMATRIXSUMLIST\r\nYINYANG",
+      "pw_bytes_hex": "70cc51beb453a5a399e9e94c2623b245",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8b91789f4c62e60d382d1d9b19c88580b044184afd0b77f342a20f819bd73b994fff86b0c8ced670b5270bd33978bcb1a5930b38289db3e3f2d3578a6f485ad7"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "anstoo yinyang ciaobellao matrixsumlist yellowblueprimes",
+      "pw_bytes_hex": "38623735363464316337313865343537",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "84f0d723417a25c963222b467b3812e6c9a5bef3a9a39f003b16c4837d8c78701b73efc4480f98bff35cdbda7125c6c53bc4cf83cb6c47aaf1b967ab050e6be1"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92\r\n104\r\nlastwordsbeforearchichoice\r\nsalvation",
+      "pw_bytes_hex": "30336561376433633161373633396131",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "f6cdf56cc9cb2242955ee1f9b5b1e9826005bc86e9550852170dedfaab7175604ea7b6c37a73f209be3bb9ac4a06615d3b7e0a84e896f093764339f3e43a511d"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "2357 matrixsumlist lastwordsbeforearchichoice salvation",
+      "pw_bytes_hex": "37faa478eb80102b48b00a834203cf5d",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "0195f48f694f374253a6dcabd681ae8e5f3b5bfd9ad996f26089aa1925bde19900c8d9142cfb1b507bf88b0b31d318de674ce820d1e548df4e708d4323a871bc"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang\r\nlastwordsbeforearchichoice\r\n104\r\nyellowblueprimes",
+      "pw_bytes_hex": "39443831373334433746373436363442",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "7a86a31f4774b39c1e1cf5c0d45f54ff83ec73b3565368bd7e92c4812da10d6d9ee66860afb99189d2c216026cd58725947fc32a2fa9550112058d3e6e821a38"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "MATRIXSUMLIST,CIAOBELLAO,YINYANG,YELLOWBLUEPRIMES",
+      "pw_bytes_hex": "4d415452495853554d4c4953542c4349",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "495402e6b7bfbe6a8d65a35a1ab3a258be28f6b7c7b8f86f8f21243be1f67e2d5d9062ef25035f371a7d9c02db1773e028c6fd761e4f818a3128d123483c804e"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes\n104\nlastwordsbeforearchichoice\nyinyang",
+      "pw_bytes_hex": "143a1922868008e7db848b96ae11bce7",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "ea99db596bed136a4799747eecdcf05fc7d7fd86f815a5096b47118e7a5b441f84111d18e83e5b0d0eaadaa53237b9673856e1468b344637b59363a4a4ae378e"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "f73d92matrixsumlistciaobellaoyinyang",
+      "pw_bytes_hex": "38323839363435384639314444463538",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "551b8e5cbce2ef3c60888db29e5c5aff0e3a942dc0c07fa964728f4296910af73821052b863da0dc2ad1ff38327858be405e1cc78244363dc960368afee2fb97"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "enter matrixsumlist yinyang ciaobellao yellowblueprimes",
+      "pw_bytes_hex": "37636561643561306139326337333134",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "82e4f3e34bfdaa3447f80054ca254a32f0adfe7453c491db59798fd1d52b2ff72f25c6eb449e15c2746a583636f187790c7e67d6adda24af592720ffef834cbf"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "YELLOWBLUEPRIMES\nYINYANG\nMATRIXSUMLIST\nCIAOBELLAO",
+      "pw_bytes_hex": "88708c6a2c5f8df6c583bd0a202d4d2f",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "9c622450c13b8a431f281dac971a310402f20b15bcf670386357a92725a5cf331ab07c8331392b98c437092e7eab784f54698506ccaece4dd4af5d0984932743"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ourfirsthintisyourlastcommandmatrixsumlistciaobellaoyinyangy",
+      "pw_bytes_hex": "af082ed4e1ae0b40482ee2467d520fab",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "4755a0e27e9eccdbe11ff7ff56f0f25c8d62216a9070003143f0c86128543a61fc99cb70832e5f2d2b211fb2177f6bee11a91469920d55530b5ebed68576aec5"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist ciaobellao yinyang yellowblueprimes anstoo",
+      "pw_bytes_hex": "33413531303638323430384632344631",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 79,
+      "pt_preview": "674d08d5ec247e46b790fb183e3eacc44eab68d9b94b3c69715d715b9e98048ab79fe09fa124e739cfa831d5400cb2dfd16e522c2ddd9f6ad455e7dfdeb4ef48"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes yinyang matrixsumlist ciaobellao anstoo",
+      "pw_bytes_hex": "63313333366434653366663965306537",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "e08952081b64a8beddb16f321ca883b52414e4f3844a303148692e9e2ac585fa08c4c5a8ba3bbbab56cec4e7569aaeb8948d8ff08b406ba0bf8e82f0e8c0bb20"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist\r\nciaobellao",
+      "pw_bytes_hex": "66306235396338346237356237386331",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "c61e543d6fa24b123a4bfc20f7c0af11e6f0f21c28699b146894ad124eccaf1bfee1e13eae8621176b88df6b9e501b1b1970d410790b5fca0f8c901ae2de2650"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes ciaobellao yinyang matrixsumlist anstoo",
+      "pw_bytes_hex": "36424144363541333845353543433242",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "6f14aa4f91027c17b3faa72277b47e60997166d1abc5d63df3c6a3aa8ec67cffd922dd6dd62916df7c94312a3f992ce5ac9265b57bc9d560494ee2285ecaf0af"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes\r\nmatrixsumlist\r\nyinyang\r\nciaobellao",
+      "pw_bytes_hex": "64663336613633663336396534623331",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8c4abe3ba9ab6c7078d8860b6a9d9a5a281cfc9d871dc1af44e320ef1c1cfef2ffffa805ada52b8f6319e6253c98302e6fbc642df78cd2193e2fed5bd3bdc59e"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "MATRIXSUMLIST\nYINYANG\nYELLOWBLUEPRIMES\nCIAOBELLAO",
+      "pw_bytes_hex": "5dd75cdf040d162088b17d5e9070a153",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "98482ab2927e92414d4c22e99e39d457b3bfd665e92c8af61bae37fd6388ddd0e157db42edb10f715d343ec1e90dd69c52059ca86e4fd93e8e3330c13cea9cfe"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ciaobellao_yinyang_yellowblueprimes",
+      "pw_bytes_hex": "34326562643761636234633164646134",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "c3ba4a37453948c6321cbc685ed9d4a2ce253f6e5cdf5a70ded6dad123f1136a84c1a7c9e9251a58a6ebdd254a419af1ede793846b4dfa892e58d312b93fda0c"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "42_ciaobellao_104_yellowblueprimes",
+      "pw_bytes_hex": "34325f6369616f62656c6c616f5f3130",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "a0457112b263ff6a62ea1a7b82a6b7eb98dd426df8076353da17b1d2927d85e284ada61cd834fb908e5095dfa20c17a16b632c6a7315e7ed6e0bf7f30bf560bc"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "anstoo yinyang matrixsumlist ciaobellao yellowblueprimes",
+      "pw_bytes_hex": "616e73746f6f2079696e79616e67206d",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "be96997d6fb9fa5ae7f325b8d426e46cd22e3e4b9ab1dab75e06d875478e4acad1036145c2f100e81f3daa1188c5c10449490137801da1b076dc1f16e82b9ead"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang:yellowblueprimes:ciaobellao:matrixsumlist",
+      "pw_bytes_hex": "32383862656564306465333433656635",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "069cc4cfa19c090c7f04c71ee3b2d6441ec94d0e694e0224ea39598e72fd3ac6d154dade8ac55fe1464f8db4182cbd689731b36312063099d41219852f914f6a"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes-yinyang-matrixsumlist",
+      "pw_bytes_hex": "31666465393237363132333464613039",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "14fe0874ee43cbac3014954a13f3ea4ea131f38737d983c6edd213c7b8b54f3faeeebb91e3fe46bd65e48a1d8b09495171d391076aeb5af87586bf035072819f"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "42\nciaobellao\nmatrixsumlist\nyellowblueprimes",
+      "pw_bytes_hex": "34320a6369616f62656c6c616f0a6d61",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "b056b53fd35bb70aee31bbca424d412e0cef92017b18e84ba298be43adf45c1ababbde644835ed79d81c21e173a5a8790ffcdef44cc60ba0041e3bf9d4d4a1bb"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "salvationciaobellaomatrixsumlistf73d92",
+      "pw_bytes_hex": "87b745ea567aa63d297e858133314ec2",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "cbc272d8e464745cfa8e00e046be818c3984fcf3d7a20817fa2bf9a1423a295a23a2d3df6fc972d575c3c10f52175df44037daf16b7cdb4fcd9f140a24d3e112"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "salvationciaobellaomatrixsumlistf73d92",
+      "pw_bytes_hex": "38376237343565613536376161363364",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "9e0d2c6643c004473763256fbc97436cf06f020665a7f0f083f89c6372282d080984ec4a047d23eb12df19f0896d72f616f8d84f1faabea40e01eb9fe2e3ab25"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "2357:104:ciaobellao:yinyang",
+      "pw_bytes_hex": "62656532336534626332383462663864",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 79,
+      "pt_preview": "5cb3a84f14368a89ae8e74fdc5920068339c760a0a5137433313a6ad9a7e4de020cbdd95ac1b197d5f9996b13a80846482e447dc1ba34a47a921bd4700f7e9bc"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "CIAOBELLAO\r\nMATRIXSUMLIST\r\nYINYANG\r\nYELLOWBLUEPRIMES",
+      "pw_bytes_hex": "65613730346330633161393539643035",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8895753258be6c2fa0e4b6430871e246a35c63604d1c84c0388cb629d36604f482db6aa0460eb04db908722261cbdcb8dfefb2706bc9b5ab758239a2b9641852"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yellowblueprimes-ciaobellao-matrixsumlist",
+      "pw_bytes_hex": "39616533346339303364393130353964",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "98b6c56d04c3d5b05d115681ac7b631cf53fda5a7d8bf275875c00c0fb625576631b2cf16ba0496f50c028585c1bf3ded36cff9f6b38c7205d44081a6b859b01"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist ciaobellao yellowblueprimes",
+      "pw_bytes_hex": "56b4c584afc745257270c0f49b286083",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "ae1b92770f4454296494680f32aad5c4c480227ca8d8011efcb19cd16d0977c73c247c579927e70bc4cc06a191c7485e91ecce26feaae973cdd2ec9a97431208"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ourfirsthintisyourlastcommand yinyang matrixsumlist ciaobell",
+      "pw_bytes_hex": "6f7572666972737468696e746973796f",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "eb3777ba0cfe5b8144c223c3b832fcbdd3aba83bc88142b4a7f61e64db793b269ddf963ae1f355d2cf13cb7c522afb0bf2e689bf42789e987eaa7a3338152548"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist_ciaobellao_yellowblueprimes_yinyang",
+      "pw_bytes_hex": "34303266353536646161643966656464",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "b7eabdd7df7c6126bd6ad6e1b43c948f1f62322f57150418ced796750658e61d4626a620d959cd158d7ee501335cc2c7afcdb7df008392b1668ca823f614e2c7"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "MATRIXSUMLIST\r\nENTER\r\nYELLOWBLUEPRIMES\r\nENTER\r\nYINYANG\r\nENTE",
+      "pw_bytes_hex": "4d415452495853554d4c4953540d0a45",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "d2c261002ded0e16d9fb344c31b4ad833f215cc91664d7301a0133346f32d8a4ce948cc5452d5c7d839c43a941046454193d533088486e3f851fa0f79471944a"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "ciaobellao\r\nenter\r\nyinyang\r\nenter\r\nmatrixsumlist\r\nenter\r\nyel",
+      "pw_bytes_hex": "09b29a712ff40f226559d5f32a4cd200",
+      "md": "md5",
+      "racha": 8,
+      "pt_len": 79,
+      "pt_preview": "2e27d42c2e6ba54cc982fddc9ba89044f618d5e214dd20373727af132f0ca300b8dd20e13322381b808f31bc0133517645b2db60322f87f8315c8f19337c80f0"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "enteryinyangmatrixsumlistciaobellaoyellowblueprimes",
+      "pw_bytes_hex": "656e74657279696e79616e676d617472",
+      "md": "md5",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "c5cb67b9affebc95fde8033de1c0ecb8757f983f1d00a54ce1ae23878d0b8f7d077297bb5fafec4d6d8b2938df9b137042ba133459bc44da7ffc0aa090db85d4"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "matrixsumlist\nyellowblueprimes\nyinyang\nciaobellao",
+      "pw_bytes_hex": "34343932636132383834383936626134",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "d77400fd424aa10bbd221da1f9af8e63d16e407c015382942fa6832dba5aa96458ca1f2b053c95ea4849fdfffe85385afa02d4e3ac834a332513a67b491416cf"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "2357\r\nmatrixsumlist\r\nlastwordsbeforearchichoice\r\nyinyang",
+      "pw_bytes_hex": "323335370d0a6d617472697873756d6c",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "6afc92122684b3441636e39bd94265b836cc1e3ad1362dbae45e0831716c7a62be87910f667b24dfa8342a47a7d52f5064611f1920c0f489ff75a5344a72843b"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "anstooyinyangmatrixsumlistyellowblueprimesciaobellao",
+      "pw_bytes_hex": "30363263643762346339343831613364",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "118e911cc55a75d29b9dc1913b992051cbac2d72d2294beea38f6d26267ca023ed24ef9e575073a817a4405595efafae203884d9fd55689adab964151f4c5d6d"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "yinyang enter yellowblueprimes enter ciaobellao enter matrix",
+      "pw_bytes_hex": "66373636653134646232383961653239",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "ce4c650d82ad4741b815d644b1d1f96e47fe674245b8249297d9032f752cf5b329ed4bf30bc28a1265258c186af985fe20476dcb2cc3990695e479c6efa93343"
+    },
+    {
+      "lock": "salphaseion",
+      "cand": "42 ciaobellao matrixsumlist yellowblueprimes",
+      "pw_bytes_hex": "3432206369616f62656c6c616f206d61",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "a1c3fc2b6f17e3d2e26f14a35e0ed4a4115b8530ce267cc8ade257a95ee40f621ac2a387fa820a7bf1c7cb5b547ac0fbd37d3dc0f077e108d6b8fa74bee373bc"
+    }
+  ],
+  "detalle_hits_p32": [
+    {
+      "lock": "p32_trailing",
+      "cand": "MATRIXSUMLIST,YELLOWBLUEPRIMES,CIAOBELLAO,YINYANG",
+      "pw_bytes_hex": "38323838663333613561613730386632",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "a252030dd5e52308707f1ecda7dcd7d0d024b501134fc4c1cd697e23ebaaf2ff6322a81a6f1c67a57891538627b044b6cbf9696669866f2e9e8bec065b8c5ebb"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "enterciaobellaoyellowblueprimesyinyangmatrixsumlist",
+      "pw_bytes_hex": "62306465653732346134326464393537",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "e526d09c977188ca4e7463eef549ed9a772797bd7df57a019afae47cd4ed35a2db00f7194f41fe43f973cd640e8e28c64c1a6dc3ab259d4e14f00f1f34ed8d44"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao\r\nmatrixsumlist\r\nyellowblueprimes\r\nyinyang",
+      "pw_bytes_hex": "31376531373739376561366237323438",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "951fc920fd1789aa523e6890b6b1e9ac4716a7ab4bfa60cea9dc3358ec9cb6a2674672aade3ce085a9c74036f336d78b32f07997729218b638d8be15bf4b1863"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "enter yellowblueprimes yinyang matrixsumlist ciaobellao",
+      "pw_bytes_hex": "33306465623730333132313236333139",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "2198e6f2abb82f44cd9eb03443ccfa7e9a28f53bcc5fdbdb962a9efbb339588ddaf4b61cd79dc128cc2d0d479d9076e938dae3dd40b6e8ab45f31030d10c72d5"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "YINYANG\r\nYELLOWBLUEPRIMES\r\nCIAOBELLAO\r\nMATRIXSUMLIST",
+      "pw_bytes_hex": "61656264366532643431313331613438",
+      "md": "sha256",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "57c15a26b59c2bfc34f6394e066047d8ba6571e16f70ce8dd387b2c574ba82ae2913b38398e74884d661cfccc27ad6cf098d64fcb23810b1a2cd42b727d20fed"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimesmatrixsumlistciaobellaoyinyangthispassword",
+      "pw_bytes_hex": "79656c6c6f77626c75657072696d6573",
+      "md": "md5",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "65b1047e4c00a2ac89eba3a601edb608ea77be00fe20194441bf131c8edc035b08472ee39df7ff69a580837b56ac58c3cdd07419f48ed2f60450a36bdf72d197"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "42\r\nlastwordsbeforearchichoice\r\n104\r\nf73d92",
+      "pw_bytes_hex": "35376439313165373736353039333264",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "45e982152f3cc684c3d23898f3505d0a498bee8feb05d56dd85b111294caca748fff4e0c880d096140db733c0e03efc927f5c1118f7459a29251c93c6968a17a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "f73d92-matrixsumlist-lastwordsbeforearchichoice-salvation",
+      "pw_bytes_hex": "30613732366166303931316561663131",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "47a4775c4f4d6cbe2b05629f4894046cf2deebb593c5ea9898add121ae608cbc345ef50f016ba35ad0c6b435d0b6968d95ee33af53721fd6276ed4a4072d1b45"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "8238ffb80d00c943731ffcbf199810312ea13e9a2cca990c4bdb842c2489",
+      "pw_bytes_hex": "31414132443232324145323034393536",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "816e5b8f615831f68d50c4d5b08f43fe78d892969a9157e6b925fd716feb09a95e15a4f987712b3a0fa26e0dd78025c5f3625b1a06d22b1001054bd6d6b88a5b"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyangmatrixsumlistyellowblueprimesciaobellaoourfirsthintis",
+      "pw_bytes_hex": "38373766613335376463383833306233",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "cec40276873722f3978ca5d77e23359b922630aa8933ab5b39b354ab1b2e33e60e6c53dcbe7f953e8104e2055df9de9d4779b25c68629ce6e792da0df35ecb54"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "f73d92_104_lastwordsbeforearchichoice_yinyang",
+      "pw_bytes_hex": "2d890c06d3b72637149877c6ae4edf6b",
+      "md": "sha256",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "905278ba63cce6d4320c3406267088aa02653090d6e344dda69e8b7cfa99ad3b81cd638afee9103a1beaae47fab32eb78adbb388cb4a121d2ddca0d4c8e806d5"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist\nenter\nciaobellao\nenter\nyellowblueprimes\nenter\n",
+      "pw_bytes_hex": "39376531643534323937366465623933",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "ddd4e3fe741228f093515f362cfa2aedcf145f80626845d55310e86a0ea03b6bdb583c4741fea69c8ea0595e5adf5039e2704cdde42ea99b61631e4aa2cacec6"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellaoenteryellowblueprimesentermatrixsumlistenteryinyan",
+      "pw_bytes_hex": "34653135643537306166653865373665",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 79,
+      "pt_preview": "0ac16e91c25f87e64e24f2dcb63bbd15744067b26eae0889db2a8a9d850b6b1ffa3445f25483926210fefb9e4d814b39042612e8fc89ce9c5fd3aef503342f0a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "2357\r\n104\r\nciaobellao\r\nsalvation",
+      "pw_bytes_hex": "65626538616465313762663237326237",
+      "md": "sha256",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "89611d3d64fae44ddc73e73b747b94d33c9738326d5edeeea848258c24d5b7e4a3bce0806797771a866d75d4232de40c797dd372e8b2ecef1a219cbb9c56686b"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist yellowblueprimes yinyang ciaobellao",
+      "pw_bytes_hex": "c37ee5a21480cc69c70691526f3ff933",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "35ccbaad052dc02b92423a04627b7725e7c90bf1915de8a5cef694bed24632c51e0b736e70db2d09727ae138eca15cfcd98c6239f7d7c354df7ba1f1015aec6c"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist enter yellowblueprimes enter yinyang enter cia",
+      "pw_bytes_hex": "30343735376339396639303330343135",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "64519709eeea0957d3fe8d730086ebbcafb804c82e8d030fdb48a9122eadb075179e26705c44698c5d60b5c43296dab5e5da3775e893b0bf8129c6e2db18b1f8"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyangciaobellao104f73d92",
+      "pw_bytes_hex": "61383535386132633837323634656435",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "d077a778321a1a3e8b32307fdd209a8849c9aa012d81122501ca9b7ad9c46d8f6be946291262390fe40855a6848fa17e276f027c03200bcb47ec8d6e3f379507"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist-yinyang-ciaobellao-yellowblueprimes",
+      "pw_bytes_hex": "6d617472697873756d6c6973742d7969",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "9b67218bdff8342b2707ed44fc21c472e16f5b1985f9079f2fe6713f6b0cd95f2f06efcacad31485fd658205e339564c83dd04a75739ee1f21a087f88ca6cd5c"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "2357-matrixsumlist-lastwordsbeforearchichoice-42",
+      "pw_bytes_hex": "323335372d6d617472697873756d6c69",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "639fe7fed1eb0022462dc45c878953baefff78fded43fab3a2570066f1c82801075e3a535a01aecc830ded78426df5eaac33ec20117533c537f28ddb9ec80f9a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ourfirsthintisyourlastcommandyellowblueprimesciaobellaoyinya",
+      "pw_bytes_hex": "c1bd83a7e2fe57b0a3d29c309562845e",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "eb69b8fddfcd029d9d0f46e4cae97d78eb19ea509bcef84b5687f487b35f23b6bf8aab4504d224db9b3fe96969155035ffec362e18e2e441da22d74cbd7b3f30"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyang_yellowblueprimes_ciaobellao_matrixsumlist",
+      "pw_bytes_hex": "79696e79616e675f79656c6c6f77626c",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "7dfe1863f8665392b57b03d0f2288e8f3ea488f686912d4f3726bc90cb49412cbcaa852863897b4f326aa2d825794fbed3ce01c67566df14428aee9923ad3893"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimesenteryinyangenterciaobellaoentermatrixsumlis",
+      "pw_bytes_hex": "34323938393239346538393537306131",
+      "md": "sha256",
+      "racha": 7,
+      "pt_len": 79,
+      "pt_preview": "2fcc8cd620bf1db5aa6606a655e6eb2eed4b82cbf6a64e8ed746ff3af060e047d443f5502777535b4031012e981bd47608081e5882b287105ed3537679a87d50"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes yinyang matrixsumlist ciaobellao enter",
+      "pw_bytes_hex": "79656c6c6f77626c75657072696d6573",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "d3c8f6bff9414c794922f0383aadfe5b51ff5926c643f85c0463eb4dc8d53d3b536acd66b2dc0bb6cae1501e0b19d486ea0327adefd06423cb2cbbb2d6faf113"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "f73d92\r\n104\r\nciaobellao\r\nsalvation",
+      "pw_bytes_hex": "6637336439320d0a3130340d0a636961",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "c933f8dcdbc1b77c9144e6ec4c96d0bb0ed9ea8fa057ecbbb121773187ee65f722287f3bbc52dbb3ad82aa166118efab33440fcc2d2fcf6ddc398bb6bd8b4446"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ourfirsthintisyourlastcommandciaobellaoyellowblueprimesmatri",
+      "pw_bytes_hex": "66616363393837623837386237316565",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "c0737d38cb4ddf504799d7cf492236cbec97a62593870d728a2de5a4995216443405c2f1ba99d8540ec95bc490d994f3318ade94923bc798bae0540b08d1fd9b"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist yellowblueprimes ciaobellao yinyang",
+      "pw_bytes_hex": "62306462393134323662393039313461",
+      "md": "md5",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "03401c6be4cfb11144e4a683a4962c1d6932d1c5edd97ae20736abdbfd5e4ef0eb50f84552c626778bfe04a270ee1ef4999432fb8e6bcd4f197b9367f4f0163c"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes 104 ciaobellao 42",
+      "pw_bytes_hex": "61643565303738373866613531363564",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "3480753d7cad831c06616f04853d7ee13dcd2db92400d5f79e321dd99c59d572c5c5b647b311053fd8b01b29f20f2787eaa76ee76bfc9d0b7d181bf72f89f445"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "thispassword:matrixsumlistciaobellaoyinyangyellowblueprimes",
+      "pw_bytes_hex": "c76cec440c862f54e0a1df820678f969",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "488d3457920210ec4dca4b8c6d3643f00719882b0ceeabfb23e31af53cb6dc2cde802330dea8809de6fd477234fd2a26eda614d732659a02c2d58083a44ca6ac"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "42:lastwordsbeforearchichoice:matrixsumlist:2357",
+      "pw_bytes_hex": "37646165646530653563663761303164",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "0cdd39cf49cad4251d283d603d828f908b98bfc6a095e3bb16d0923fdc1529a4a40734dcccc80f1bb1dfe2af4b7de65855113604bb4dac636f22c521364b873a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist yinyang yellowblueprimes ciaobellao ourfirsthi",
+      "pw_bytes_hex": "46413438353444424539354532363244",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "101049b8179144004254be54f3303571f9e6a431170992c3a65462ed987fbe3762dfe861bbe32978130368c10ce4dde10f29e74e33c32f81dd1044c495c23b77"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlistciaobellao",
+      "pw_bytes_hex": "35643863383732353130386361356431",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "d747edf909b63a81b73884e5f2d9545a51660b06f7ae26750be0f588179d3fe6623f9c5fb1d9f3d2044c4aba272a00c5886e43f4ba14b2ef80b5ecaaab451f2b"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist,yellowblueprimes,yinyang,ciaobellao",
+      "pw_bytes_hex": "62383833303464353932343233663232",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "cccb9137a85d965c74636bcf5ad84330e81cd46e32ccf924664037a45ec8a5597b227867f14a260935f121de7ba8d034de823d22dad47d7910ff259ad566dd5e"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimesyinyangmatrixsumlistciaobellao",
+      "pw_bytes_hex": "37414338314341394232393442333435",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "789b9b001a0997f6abfe8358a08e0176dfcc91aa4aab2f9c6a2d0af5225ae78f1a116b8ae37d76901dc8dc67247e8dfb14b5da2c6f8a8deed6cc8a2c6583a15c"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes 104 ciaobellao yinyang",
+      "pw_bytes_hex": "31636564323731663662336433656666",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "bed121aaf0a6326f87e6e218ea02ed3b8652465d5566c45c6722e850f2ee6c0ecd66fb92e98b798859b4cfb10f8369901de9c4a381c83061fd2e37f04c123c22"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "536a24c822256bf4f1b1e30f2f975d70a7e86d9b336e761f67e14b7746f1",
+      "pw_bytes_hex": "31373935623566326435363437333662",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8bfb2b6d2107ad97034d8454c34e5fd8e7b8527ce1371c602f28a85822f543bea0f056140c7d5be5e9fc860502dc496e4b72cbedd5371f7f40299f94e350bb8d"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao yellowblueprimes yinyang matrixsumlist anstoo",
+      "pw_bytes_hex": "33656335383630383263353939343864",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "cb97c7b25190c51d4702f98d469e935a90d5e4517ccc5b254ee476d5a2fbc079bb2df98412efaa0346747a0c3394942327aa5ae621548f04921469a4fb0ee74a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "42-lastwordsbeforearchichoice-104-f73d92",
+      "pw_bytes_hex": "63363434373333343236346363353965",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "2823d376323d52146b0ad210aac77dbd90ab5d12c26922ea0c9fc273cbbd54856079b7f26ea0c8094e25991ae8fc7fa6c81188e3f304d36c81b465f3a552145b"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao_yinyang",
+      "pw_bytes_hex": "fd4bf856761bb3d0957955eb54c3c7ff",
+      "md": "sha256",
+      "racha": 2,
+      "pt_len": 79,
+      "pt_preview": "fac55ee3cefac19d811c155fdab84fe330d60d1335954541e0f352bf3ad06fef6f9519093eef29a55692598959f778a32a9694d8c82a83f7cd615599f3e22206"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlistyellowblueprimesyinyangciaobellaoanstoo",
+      "pw_bytes_hex": "62306233396330363938326639356461",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "a18681f0950785fe58beca7cd8ce2cdf3a6a67c08d33c938380e9552dab7bc316db1c0d1e3523ff7a8c7d07c3d68b3addb91ea6a816cb31a49e6f96e94fe7800"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "thispassword:matrixsumlistyinyangyellowblueprimesciaobellao",
+      "pw_bytes_hex": "1f3e062e35efa39790cf7628cd2d910b",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "597b240afc7791c380840e6cd03eb662dc155f0e0b8c2346a3999aad304cb91b149f0c5c8cc992356afcc3cfd868b902c73d527375745dad307221cf21b605c3"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyang ciaobellao yellowblueprimes",
+      "pw_bytes_hex": "36343139666166323434333535313764",
+      "md": "md5",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "0af165889483b9aa9ff18e3d6a210576968969a8fd2435364335a9f911766149e3605541b02692cfb1660353d722ab1faa981e871d687f0f7b13e89cee44f010"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyangmatrixsumlistciaobellaoyellowblueprimesenter",
+      "pw_bytes_hex": "63643631353531656439633333303964",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "a2e56f148808cf1578f522583e1e046e6959761149ed60bd0dd0b36fcefc1687534934e62e4da8a3172d29e1bf80f86276c9bbc0198cf9fdc455947a29d88a6f"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellaomatrixsumlistyinyangyellowblueprimes",
+      "pw_bytes_hex": "34463133413832423732463642363937",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "b2924434c0537324ad33a9f37740405fee589f62ef2dbfcb5c97df327a393f5083dcb458ff9156f9d2270537ce083539719b92bfd8e44e45ea31d2c0ee5f1c0e"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes\r\nenter\r\nciaobellao\r\nenter\r\nyinyang\r\nenter\r\n",
+      "pw_bytes_hex": "32433436424434383238363236353932",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "f722ff8f49e30ccecc75a30ab1a637872d568b8a7a846a99c831a4749feeedef55f6086d3c738245f28134489c3c975876760034353ab776103b99a202d1c843"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyang matrixsumlist yellowblueprimes ciaobellao anstoo",
+      "pw_bytes_hex": "c0f7fae000e20143f0e8d9c90e8f1bea",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "a7835374d57b8e2903d849d18255873d729307c95f0e254a7aa86311b18573862e95f5c002df404c23908e26c33c277c07dfd2844400b3e9910541ef091f88b5"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "enter:yinyangmatrixsumlistciaobellaoyellowblueprimes",
+      "pw_bytes_hex": "86304c584b3fa360729257eb25baa2f1",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "a04e890bf324582fc3248bdd0b6e9c8b7b8399e6a052e25b064fdd752fb5c1cf739e173af24d81a4f511fea4d40a7558282397801ca6f271d5bd894f0350e8d6"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "enter:yinyangmatrixsumlistciaobellaoyellowblueprimes",
+      "pw_bytes_hex": "656e7465723a79696e79616e676d6174",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "c4b91fd1a181c916539f5ecc020d632c6893fcb84f37c46e9e340a3117da18a9109079f8e5dcc304c3146324f515872f6fd7705d9f08f4ebd6a99803cd775c25"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao yinyang matrixsumlist yellowblueprimes ourfirsthi",
+      "pw_bytes_hex": "30393330383663346139623464303066",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "07ead219f316539a0776161fcf067a86103978ef7da91f8fbe0a5a9d5ba8abfb297980b0a7af18edd13f477c795cbfc3fed8c7f7a951c64dbebb8ffb25bf8c5a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "salvationlastwordsbeforearchichoicematrixsumlist2357",
+      "pw_bytes_hex": "73616c766174696f6e6c617374776f72",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "cb92248a1d7e6cba7d0cf59500fd0871d3bd2f7d09b8186e688bdb45ea0435dfab8931e9c7281c68bc7fc3a2ef61fa9492caf69e0a29d08bf431e94c04d0ede8"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "YINYANG\nCIAOBELLAO\nYELLOWBLUEPRIMES\nMATRIXSUMLIST",
+      "pw_bytes_hex": "b5898b94e47b824c3049719b642a9577",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "1fbe65e7e21a96711567dc71cd39997f677a8b1fcf43fac64740170522a098d6c63222512e92dfe12669dc9c93b709acf1767db0a4c2fe381cdf559218b10cb7"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "MATRIXSUMLIST-CIAOBELLAO-YELLOWBLUEPRIMES-YINYANG",
+      "pw_bytes_hex": "4d415452495853554d4c4953542d4349",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "8b1400f602f995fa9ddb49f8368e6671f5ecbc7efea430f3b26cc9545343c61ad93816755b008d19d269550296960454b3ebd2599159cdf542216ed963ea82a5"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist yellowblueprimes ciaobellao yinyang thispasswo",
+      "pw_bytes_hex": "63323331336362393734336330616238",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "21caa2d665340d65298c878cec03d07e08385da9c8416b8c5e6d8f64603dc1ec54db839341e70e904abb4098978f447600d7311e25faf8c55e25409f1079cd39"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "anstoo yinyang yellowblueprimes ciaobellao matrixsumlist",
+      "pw_bytes_hex": "230624f881a66523557278ecf7cbadef",
+      "md": "sha256",
+      "racha": 10,
+      "pt_len": 79,
+      "pt_preview": "28777cee6b741e5a245db4cf20cc5a95b1dce13debd55b37f36431b71b16f7fd7280edaf177eb7824e3f40e359d5c2d32048754c3d3e3d776566f06ee3504f8c"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "enter ciaobellao yinyang matrixsumlist yellowblueprimes",
+      "pw_bytes_hex": "37353131323963343366303835373134",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "26db85cd1dc256a2f39a33bec2ad46be3cfa059bd7c88ffd03a6a06cedccbe2b258f8d146b2735f3b722d06893e2c412b8c2791d24b6e2c0f8d3d915ede9ac9d"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao enter yinyang enter matrixsumlist enter yellowblu",
+      "pw_bytes_hex": "6369616f62656c6c616f20656e746572",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "b24797ec937e75c9bfd5bed865ac4fb05148ce429ff1d9c4cc67082473f8d8435f421e71736eb6e21686f6822c1c1c507408506e56c34b203fb27b7c28a054b7"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ourfirsthintisyourlastcommandmatrixsumlistciaobellaoyinyangy",
+      "pw_bytes_hex": "63663134313632623639653963313535",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "f7b4c0d635ad427fd81cd9ea9375951622501be47a6c2215321d43915d8c1f11ab78e9d591de3bacb6048ce31b403de65c2b056fcba7b5c43375abaa03b10d91"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "CIAOBELLAO\r\nENTER\r\nMATRIXSUMLIST\r\nENTER\r\nYINYANG\r\nENTER\r\nYEL",
+      "pw_bytes_hex": "66363530396164333766663833633261",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "d19a29cc2f3a5a3efc044633306ff4220ec50149555d71fd02e2044e267f47f1f270cad9225caa88aff43033250339758d43a797db166956c8dd1e6fddf1398d"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "f73d92:matrixsumlist:ciaobellao:42",
+      "pw_bytes_hex": "62626130666237323532343164613839",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "a513ee549abe35b3f1240eb9214ab339e486b1f963460923e0e44ad91911e6287698828d624d322d503f89d602ad95b5ff245c419e86a5d9d4d31c80213638e9"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimesmatrixsumlistyinyangciaobellaoanstoo",
+      "pw_bytes_hex": "38643230386530383666303734633636",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "505c284e4899461e6893f12b271fa264c67b95397f77d534faea2ddfe638c3730a90f666677fe87aa9f4839819b50caca8df3288b006d791551fb90b34c43ba8"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes matrixsumlist lastwordsbeforearchichoice yi",
+      "pw_bytes_hex": "39643433343332343437623564383665",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "98679e93d008f68a4fd51118772ed51eede97b4ee8033e0f5a9c483a54f8058ded883c6bcb8346f1dbb56dddb3d0f78559b6ee9078334155a2f9edac8bb029e5"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyang\nmatrixsumlist\nciaobellao",
+      "pw_bytes_hex": "36623635393635333035616266363061",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "9c22386f588ea97b373ac679729a4eea148be298dfc66546bde51b2f9da9b2cd35c0d88c3b28e57186e9bf9ba9403088bd5d68a999cd98885ff17756eca22f13"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "2357\nmatrixsumlist\nciaobellao\nsalvation",
+      "pw_bytes_hex": "63616437613239643934303638323536",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "fedf1dc06793948fe85d56a8d1c08623161a99ad8ac1126593c2c27ef1acde828813cb69fe4a48808a79b32e9a082f4f7b609c1859b015ae332325e1f56f1e31"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "salvation_ciaobellao_matrixsumlist_2357",
+      "pw_bytes_hex": "73616c766174696f6e5f6369616f6265",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "9ebc6f63402bf43e78a07acb1ee884dbc6b750e6590da61bbe685251a08fe7e9fe4b3aca4d654763cffaa938142c2454fd51e37643c222d6c37118af83786d2f"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "CIAOBELLAO ENTER MATRIXSUMLIST ENTER YELLOWBLUEPRIMES ENTER ",
+      "pw_bytes_hex": "39353338396535653631643337613763",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "33a49c5c7b7c79d6f9667ce9c6343eb8a1d2c112e7680ce6ed396823878a0b2f7087748b53b8380057a13b6d74f35916428701a608621dfefa7553e6e3f014ec"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "ciaobellao\r\nyellowblueprimes",
+      "pw_bytes_hex": "62633834623161326230306339303736",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "4b27a4738449c63f7fb2ceca595ff979bf168502a44baa77aa23bc9e8dd6076a09510bbf12f8ad2f820e706badf31e356e9993abaffc9b32245a876902bff9de"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "2357-104-ciaobellao-42",
+      "pw_bytes_hex": "45424534423832353739384641323131",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "9099c72aa8e15ddcb1bc3259fa5132140ab071bfe4a0e201c32777760d987bf39d3e9c4e062c6e197fb91cd8953a9e7dd78682df565b3bc36fa0d3c5b0c3a771"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "CIAOBELLAO\r\nYELLOWBLUEPRIMES\r\nMATRIXSUMLIST\r\nYINYANG",
+      "pw_bytes_hex": "36383664313336633138616336306135",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "0113dd4673978f72dc4e0e63c4b9f8a91bf54cf3b3093e6c0f12209a9c6149c7024f2a114f58d21ac217680ac88751023a4502eb3a8e1594686335e1d4cdff3f"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist_yellowblueprimes_ciaobellao",
+      "pw_bytes_hex": "44453434353945453033323641433030",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "4d840986d2c24bbf3e6496c6f2a6262706f746f9154706a08128279d3eac1865333fac8931297591d037a4e9931a09fe681b680d181dd460aab9d30782a1fc6a"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "salvation:ciaobellao:matrixsumlist:2357",
+      "pw_bytes_hex": "8abd849dd56bb2465f890f2b4dea3b58",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "8badafe18419928b6be1553845518b808d43679f51557ded481a83943a8a1a1f7db0f73787dcb64daf0f6bef8f920de911528c5b309b8597b7d7bf2b76f96b0f"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "matrixsumlist,yellowblueprimes,ciaobellao,yinyang",
+      "pw_bytes_hex": "42d951b292e8a32bfa8e27e4148f2c18",
+      "md": "md5",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "c06923c71b4def7a23c1490a5ae0222759cb3101b05536da15ec5d63ac2e2f1b1f22aa5bf014697605b672750332da8d32aca1d6ec39777053c744a35c8d7235"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "YINYANG\r\nENTER\r\nCIAOBELLAO\r\nENTER\r\nMATRIXSUMLIST\r\nENTER\r\nYEL",
+      "pw_bytes_hex": "42334344433641394337444234323346",
+      "md": "sha256",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "99e05785b5b981f554e10539c74ba13811e0f0f7078c551fe7ca6cdd935445cda977b7bbad87f6ede2f76481e5facb227bfe6652729718bb4ae5de38d85924df"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "f73d92\r\nmatrixsumlist\r\nciaobellao\r\n42",
+      "pw_bytes_hex": "6637336439320d0a6d61747269787375",
+      "md": "md5",
+      "racha": 6,
+      "pt_len": 79,
+      "pt_preview": "7b77906fe4f082b73fa7002f98ee480148ef7474cf2e937c7245ddc3f9711fd949d3111cf6a0e39e2ffb0e3a0f35f3efed7cf28800f36982b9277126252a3594"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yellowblueprimes matrixsumlist ciaobellao yinyang 42",
+      "pw_bytes_hex": "32386239663339316336396561323262",
+      "md": "md5",
+      "racha": 3,
+      "pt_len": 79,
+      "pt_preview": "d32d1feec3105f80f43cbde962df59e5df9936cab6e38d7f293ef892ae6bf7110cb33b2aa5e5f5cd691a79bafce554bc6e01375832aecf2697d0b1b95b206115"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "CIAOBELLAO\nYINYANG\nMATRIXSUMLIST\nYELLOWBLUEPRIMES",
+      "pw_bytes_hex": "37344536443933383242323239413646",
+      "md": "sha256",
+      "racha": 5,
+      "pt_len": 79,
+      "pt_preview": "f9522ccdde4b2989e5a038d3e302d0413b2a6a48fd86a1fff3837f6e4cc2b612d853b78a93d17366661ebd8facb10c43398a944f0852a184e8e825d96780ae3d"
+    },
+    {
+      "lock": "p32_trailing",
+      "cand": "yinyang:ciaobellao:yellowblueprimes:matrixsumlist",
+      "pw_bytes_hex": "79696e79616e673a6369616f62656c6c",
+      "md": "sha256",
+      "racha": 4,
+      "pt_len": 79,
+      "pt_preview": "d94b5f0003610e1690a3517f39687559f86837d42f584464e1260179b6cf3f473e6289b99a286294b5767bb0f6f5240db31b58957a7a545dfd6f5d23a4c52f2a"
+    }
+  ],
+  "tiempo_segundos": 20.47
+}

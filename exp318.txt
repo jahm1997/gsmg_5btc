@@ -1,0 +1,23 @@
+=== A. el FEFEFE contra la ley (r-c) = 3 (mod 4) ===
+ FEFEFE en (7, 4)  r-c = 3  -> (r-c) mod 4 = 3
+ las 24 de color cumplen la ley: 24 /24
+ reparto de las 24 por diagonal r-c: {-13: 1, -9: 1, -5: 7, -1: 3, 3: 8, 7: 2, 11: 2}
+ diagonal del FEFEFE (r-c=3) tiene 8 celdas de color <- la mas poblada
+ casillas que cumplen la ley: 49/196 | blancas que la cumplen: 19/86 (22.1%)
+ -> que el FEFEFE caiga en la ley NO es raro: pasa en 22% de las blancas
+
+=== B/C. indexado por diagonales ===
+  diag_rc          idx 0b=134 1b=135                    | 101010 sobre F: True  (tasa base 0.04)
+  antidiag_rc      idx 0b= 73 1b= 74                    | 101010 sobre F: True  (tasa base 0.25)
+  zigzag_jpeg      idx 0b= 70 1b= 71                    | 101010 sobre F: True  (tasa base 0.34)
+  zigzag_rc        idx 0b=134 1b=135                    | 101010 sobre F: True  (tasa base 0.18)
+  diag_rc_inv      idx 0b= 61 1b= 62                    | 101010 sobre F: True  (tasa base 0.04)
+  antidiag_rc_inv  idx 0b=122 1b=123                    | 101010 sobre F: True  (tasa base 0.25)
+  zigzag_jpeg_inv  idx 0b=125 1b=126                    | 101010 sobre F: True  (tasa base 0.34)
+  zigzag_rc_inv    idx 0b= 61 1b= 62                    | 101010 sobre F: True  (tasa base 0.18)
+
+=== D. control: destaca el FEFEFE entre las 86 blancas? ===
+  zigzag_jpeg    blancas con 101010 encima: 27 de 86 | el FEFEFE entre ellas: True
+  diag_rc        blancas con 101010 encima:  3 de 86 | el FEFEFE entre ellas: True
+  antidiag_rc    blancas con 101010 encima: 20 de 86 | el FEFEFE entre ellas: True
+  blancas que caen en 102/103/104 en alguno de los 8 recorridos: 5 de 86

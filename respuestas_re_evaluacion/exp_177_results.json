@@ -1,0 +1,11 @@
+{
+  "exp_id": 177,
+  "script": "experimento_177_last_words_archi + subpaso_12",
+  "total_candidatos": 46,
+  "total_evaluaciones": 276,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

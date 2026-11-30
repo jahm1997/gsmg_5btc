@@ -1,0 +1,95 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACION (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2 racha=648 | ct_phase3 racha=4090 (preimagen 7-partes verificada) | ct_phase32 racha=447 | Phase0=89727c598b... | Phase1=5ac4078374...
+  [CTRL 2 PASS] Sopa=1075B: AGDA->'lastwordsbeforearchichoice', CFOB->'thispassword', abba1->'matrixsumlist', abba2->'enter', tags=('shabef', 'ourfirsthintisyourlastcommand', 'shabefanstoo'), H1[:-1]+'z'+H2 == ct_salphaseion.txt (96B, salt=3ab585348552415d)
+  [ABL 1 PASS] Falsabilidad `shabef` verificada (8/8 variaciones sin SHA-before/hex-lower/KDF-sha256 fallan); mutacion 1-char AGDA rompe 26/26 -> 13/26 imprimibles; abba2 -> b'\xe5nter'
+  [ABL 2 PASS] Baseline nulo (200x shuffles): L=91 XOR ratio mean=0.538 max=0.538 run_max=10 VIC_QG mean=-8.249 max=-7.294 | L=570 XOR ratio mean=0.609 max=0.609 run_max=18 VIC_QG mean=-8.265 max=-8.010
+
+==============================================================================================
+=== [1] ANALISIS FORENSE DE ETIQUETAS LITERALES (`shabef` / `shabefanstoo`) EN LA SOPA ===
+==============================================================================================
+  Longitud total sopa_salphaseion_cruda.txt = 1075 chars (5 segmentos separados por 4 'z'):
+    [   0..  91] dbbi  (91 chars, a..i)
+    [  91.. 195] abba1 (104 bits a/b -> 13B 'matrixsumlist')
+    [ 195.. 765] faed  (570 chars, a..i) | [765]='z'
+    [ 766.. 829] AGDA  (63 chars, a..i/o -> 26B 'lastwordsbeforearchichoice') | [829]='z'
+    [ 830.. 859] CFOB  (29 chars, a..i/o -> 12B 'thispassword') | [859]='z'
+    [ 860.. 866] P3[0:6]   = 'shabef' (6 chars: sha + bef [b=2,e=5,f=6 -> sha256])
+    [ 866.. 895] P3[6:35]  = 'ourfirsthintisyourlastcommand' (29 chars = len(CFOB)!)
+    [ 895.. 958] P3[35:98] = H1[:-1] (63 chars B64) | [ 958]='z' (char #64 de H1 Y 4to separador!)
+    [ 959.. 999] P4[0:40]  = abba2 (40 bits a/b -> 5B 'enter')
+    [ 999..1063] P4[40:104]= H2 (64 chars B64)
+    [1063..1075] P4[104:]  = 'shabefanstoo' (12 chars = 'shabef' + 'anstoo' = SHA before answer too!)
+
+  Simetrias e invariantes estructurales detectados:
+    - Frontera 'our'/'four': P3[:35] = 'shabe' + 'f' + 'ourfirsthintisyourlastcommand' (6+29=35 = 5x7)
+    - Longitud exacta de encuadre sin B64: 'shabef'(6) + 'ourfirsthintisyourlastcommand'(29) + 'enter'(5) + 'shabefanstoo'(12) = 52 chars = len(M52)!
+    - Suma de los 6 tokens nombrados (sin 'shabef'):
+      len('matrixsumlist'+'lastwordsbeforearchichoice'+'thispassword'+'ourfirsthintisyourlastcommand'+'enter'+'anstoo') = 91 == len(dbbi) == len(M91) == 91!
+    - Escala SHA-256 hex (64 chars): 2x64=128 >= 91 (dbbi) | 9x64=576 >= 570 (faed, exceso=6 == len('shabef')!)
+    - Ley 'SHA before' en todas las fases previas:
+      Phase 1: sha256(PHASE1_ANS).hex = 5ac407837447fba24ba2802e4d1e9aecb4580aa29fef1088cc387c180b746f75
+      Phase 2: sha256('causality').hex = eb3efb5151e6255994711fe8f2264427ceeebf88109e1d7fad5b0a8b6d07e5bf -> abre ct_phase2
+      Phase 3: sha256(7_partes).hex    = 1a57c572caf3cf722e41f5f9cf99ffacff06728a43032dd44c481c77d2ec30d5 -> abre ct_phase3
+      Phase32: sha256(PHASE32_ANS).hex = 250f37726d6862939f723edc4f993fde9d33c6004aab4f2203d9ee489d61ce4c -> abre ct_phase32
+      URL SPh: sha256(PHASE0_TEXT).hex = 89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32 -> gsmg.io/<hash>
+
+==============================================================================================
+=== [2A/2B] CATALOGO Y OPERADOR `shabef` + `shabefanstoo` SOBRE PARES Y CADENAS ===
+==============================================================================================
+  Tokens canonicos: 49 | Pares (hint, ans): 855 | Cadenas multi-token: 17
+  Candidatos acumulados tras [2B]: str=9264, bytes=637
+
+==============================================================================================
+=== [2C] DESBLOQUEO DE `dbbi` (91) Y `faed` (570) CON KEYSTREAMS SHA-256 HEX/DEC ===
+==============================================================================================
+  Keystreams evaluados: 62 | Byte XOR=620 Sub/Add=1612 | VIC ops=1984 | Mod26 ops=744
+  Top 5 Byte XOR (vs nulo L=91 max=0.538, L=570 max=0.609):
+    100.0% run=570 alpha=461 [faed(ltr):xor:dec:cyc_msl_dec               ] -> b'QRUQP^UUT_WZWRQQ^WPSPVTVPVPPPVTSUZTVX]TTQ\\WP'
+    100.0% run=570 alpha=459 [faed(ltr):xor:dec:pair_msl+msl_dec          ] -> b'WQQRTTQQWPTVSXW[\\VVTYTSRS]T_UWSSTY^XTTVRVQSR'
+    100.0% run=570 alpha=458 [faed(ltr):xor:dec:cyc_matrixsumlist         ] -> b'WQQRTTQQWPTVSXW[\\VVTYTSRS]T_UWSSTY^XTTVRVQSR'
+    100.0% run=570 alpha=458 [faed(ltr):xor:dec:pair_thispw+enter         ] -> b'SS]UWPR]U_[ZSSSY\\TTUUTWUUVUQSWPZWPQRTSURR[TT'
+    100.0% run=570 alpha=454 [faed(ltr):xor:dec:chain9_soupB              ] -> b'WQQRTTQQWPTVSXW[\\VVTYTSRS]T_UWSSTY^XTTVRVQSR'
+  Top 5 Byte Sub/RevSub/Add (no-triviales):
+    100.0% run=570 alpha= 0 [faed(ltr):sub:dec:chain9_soupA              ] -> b'511.441110,.-(-5466,)432/+4/313149.(,42261/2'
+    100.0% run=570 alpha= 0 [faed(ltr):sub:dec:chain9_soupA_off6         ] -> b'2-2.03.,/3/13**8831*1,031317-+21546)/11415-2'
+    100.0% run=570 alpha= 0 [faed(ltr):sub:dec:chain9_soupB              ] -> b'511.441110,.-(-5466,)432/+4/313149.(,42261/2'
+    100.0% run=570 alpha= 0 [faed(ltr):sub:dec:chain9_phases             ] -> b'2(-.141,263)--*60100/.11,1..6+6.662/*1+74813'
+    100.0% run=570 alpha= 0 [faed(ltr):sub:dec:cyc_matrixsumlist         ] -> b'511.441110,.-(-5466,)432/+4/313149.(,42261/2'
+  Top 6 VIC Straddling Checkerboard (dbbi/faed +/- keystream) [nulo max L91=-7.294, L570=-8.010]:
+    QG= -7.448 [dbbi(08):sub9p1:dec:cyc_flower                ] -> 'AEZLRGRNRGBHAARERODCODBAUBOARRBIWAEDACBNSAUAKCDTAUSKYWORAD'
+    QG= -7.450 [dbbi(19):rev10:hex10:cyc_anstoo               ] -> 'RAUDRAIAYBORCCFBRFDFBCTOODEFWJACUPRADAAAODADADDAOOOKUORAFD'
+    QG= -7.457 [dbbi(19):sub9p1:dec:iter_thispassword         ] -> 'AHABACT.OLAROABDUIADDOABBCOBBUBSCOZUTECBRA.TBDBOVRBNODGIUU'
+    QG= -7.491 [dbbi(19):sub10:dec:iter_matrixsumlist         ] -> 'BURBABRMOC.BJOHCOARRAROOPRWURDBOBOOFXRAFFXBDDHAHAPO.BODOFR'
+    QG= -7.499 [dbbi(08):sub10:dec:cyc_msl_dec                ] -> 'DRTQGUBODBRCRVOTDFYPOFURBARBORAXEACHCDXCUCTOOCADRAIFGRDABU'
+    QG= -7.506 [dbbi(19):add10:dec:pair_thispw+shabefanstoo   ] -> 'AMFUBADPFB.FACCRRAAUCCARERABUTRBQOBFHAV.DYADDKFABDDERB.RFT'
+  Top 4 Mod26:
+    QG= -8.204 [dbbi(08):add26:iter_msl_dec                   ] -> 'ebdoptetifgmhmumpcseltrgluveplnrdflsqjqhhirfoipfibppoomnnp'
+    QG= -8.350 [dbbi(19):add26:cyc_fourfirsthint              ] -> 'pimmemnuhdcktlmmdgpjukxngmpslghunosrrvhhluvqijphupolloikok'
+    QG= -8.373 [dbbi(08):add26:cyc_phase0                     ] -> 'lkikirgqknkqtcuwijletkonpngjntbjbhkjuuphropcfipeibgiompbck'
+    QG= -8.384 [dbbi(08):add26:pair_lastwords+ciaobellao      ] -> 'kibrftirdhkfvmqidinqfnpdqvomtpgolhqppvliiolleonhjjoguriopr'
+  BigInt(b10/b9)->Hex->ASCII hits (ratio>=0.80 o run>=10): 23
+     58.3% run=12 [dbbi(19):add9:dec:pair_thispw+enter:b9      ] -> b'\x11\xfa\xfe\xa0\xa8D[eU7>e%UhU]\xd9\xe4pR\x8b\xf2\xe7\x07\n\xedN~X+\x00\xd5|[9'
+     58.3% run=12 [dbbi(19):add9:dec:pair_thispw+msl_dec:b9    ] -> b'\x11\xfa\xfe\xa0\xa8D[eU7>e%UhU]\xd9\xe4pR\x8b\xf2\xe7\x07\n\xedN~X$\xcfY\x88dZ'
+     55.6% run=12 [dbbi(19):add9:dec:pair_thispw+shabefanstoo:b9] -> b'\x11\xfa\xfe\xa0\xa8D[eU7>e%UhU]\xd9\xe4pR\x8b\xf2\xe7\x07\n\xedN~X*\xd8P\xb2\x90='
+     55.6% run=12 [dbbi(19):add9:dec:pair_thispw+anstoo:b9     ] -> b'\x11\xfa\xfe\xa0\xa8D[eU7>e%UhU]\xd9\xe4pR\x8b\xf2\xe7\x07\n\xedN~X,\x15\xd51\xd9Q'
+     55.6% run=12 [dbbi(19):add9:dec:pair_thispw+ciaobellao:b9 ] -> b'\x11\xfa\xfe\xa0\xa8D[eU7>e%UhU]\xd9\xe4pR\x8b\xf2\xe7\x07\n\xedN~X!\xcd\x1aa%\xb8'
+  Nibble mod16->Hex->Bytes hits (ratio>=0.72 o run>=8): 37
+     62.2% run= 8 [dbbi(08):add16:pair_msl+anstoo              ] -> b"\x18lsG\x98=\xaa\x8e\xeekF;\xef'\x94v\x07Jy\xf8>\x9d[\xf8=\xcb\xaf!\x04V{\x1c5%iTg0_R\x0bR-\xfb"
+     57.8% run=10 [dbbi(19):add16:cyc_anstoo                   ] -> b'c\x08+[W=\xbc\xd5\xc7.b9\xb7WK\x04\x83%\xfb\xc8.Z\xb3\xb5\xcd\x0b\x8c\x1b\xb3\x14%%F6zexA`c\x1cc>\x0c'
+     57.8% run=10 [dbbi(19):add16:pair_ourfirsthint+anstoo     ] -> b'$d\xf8\xe8 j\xb8\xca\x0bO+\xee\x047\x85~\x91\xeeaN!\xd3\xaev\xec\xb3\x93\rg\x129^F6zexA`c\x1cc>\x0c'
+     57.8% run= 9 [dbbi(19):add16:pair_msl+anstoo              ] -> b')}\x84X\xa9N\xbb\x9f\xff|WL\xf08\xa5\x87\x18[\x8a\tO\xael\tN\xdc\xb02\x15g\x8c-F6zexA`c\x1cc>\x0c'
+     55.6% run= 8 [dbbi(08):xor16:cyc_jacque                   ] -> b'\x14\x17"eO|\x03\x14\x9e3v\xad\t\xfd[\xca\x8cW\xb1A=\xfaNqr\x9c\xbcy\x88C\xe8Y1ISS.@w\x86\xc9\xf4*\x98'
+
+==============================================================================================
+=== [3] EVALUACION EN ORACULO AES (`gsmg_oracle.py`) Y SECP256K1 ===
+==============================================================================================
+  Strings base: 9854 | Byte buffers: 970 | Primary: 49
+  Passphrases unicas en oraculo: 10763
+  Evaluaciones AES totales: 64578 (3 CTs x 2 KDFs sha256/md5)
+  Oraculo completado en 70.53s | AES Hits=0 | SECP256K1 Hits=0
+
+==============================================================================================
+EXP 588B FINALIZADO en 119.71s | Passphrases=10763 | Evals=64578 (70.53s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

@@ -1,0 +1,11 @@
+{
+  "exp_id": 605,
+  "script": "exp605_dbbi_particion_51_40_y_48bits.py",
+  "total_candidatos": 8,
+  "total_evaluaciones": 48,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

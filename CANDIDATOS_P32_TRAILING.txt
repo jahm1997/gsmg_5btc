@@ -1,0 +1,201 @@
+LISTADO EXACTO DE LO QUE SE BARRIO CONTRA ct_p32_trailing  ·  2026-11-10
+==============================================================================
+
+OBJETIVO: salt b45a5e3d827593ca | 80 B cifrado | plano 64..79 B
+
+ORACULO (4 criterios, control positivo pasando):
+  A  padding==16 Y plano de 64 B Y las dos mitades son claves secp256k1 validas (0<k<n)
+  B  plano de 64 caracteres hexadecimales
+  C  WIF: base58 + 0x80 + marca comprimida + checksum sha256d
+  D  todo ASCII imprimible
+
+FORMAS aplicadas a CADA candidato (4):
+  1. cruda (los bytes del texto tal cual)
+  2. hex(sha256(texto))      <- la ley del autor
+  3. sha256(texto) en binario
+  4. hex(sha256(hex(sha256(texto))))  <- doble
+
+KDF: OpenSSL EVP con md5 y con sha256  (2)
+
+==============================================================================
+TANDA 1 · candidatos derivados de la Fase 3.2
+==============================================================================
+    1. 14
+    2. 1414
+    3. 141516594312197240916917121375895181314154313141242815419131218121943312117161713714911091663121313128149110916613141219
+    4. 14FUBCDORA.LETHINGKYMVPS.JQZXW
+    5. 14HALFANDBETTERHALF
+    6. 14INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE
+    7. 14incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive
+    8. 14sadboard
+    9. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   10. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   11. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   12. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   13. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   14. 151659431219724091691712137589518131415431314124281541913121812194331211716171371491109166312131312814911091661314121991
+   15. FUBCDORA.LETHINGKYMVPS.JQZXW
+   16. FUBCDORA.LETHINGKYMVPS.JQZXW14
+   17. FUBCDORA.LETHINGKYMVPS.JQZXWHALFANDBETTERHALF
+   18. FUBCDORA.LETHINGKYMVPS.JQZXWINCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE
+   19. FUBCDORA.LETHINGKYMVPS.JQZXWincaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive
+   20. FUBCDORA.LETHINGKYMVPS.JQZXWsadboard
+   21. FUBCDORALETHINGKYMVPSJQZXW
+   22. HALF AND BETTER HALF
+   23. HALFANDBETTERHALF
+   24. HALFANDBETTERHALF14
+   25. HALFANDBETTERHALF1516594312197240916917121375895181314154313141242815419131218121943312117161713714911091663121313128149
+   26. HALFANDBETTERHALFFUBCDORA.LETHINGKYMVPS.JQZXW
+   27. HALFANDBETTERHALFsadboard
+   28. IN CASE YOU MANAGE TO CRACK THIS THE PRIVATE KEYS BELONG TO HALF AND BETTER HALF AND THEY ALSO NEED FUNDS TO LIVE
+   29. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE
+   30. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE14
+   31. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE15165943121972409169171213758
+   32. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVEFUBCDORA.LETHINGKYMVPS.JQZXW
+   33. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVEsadboard
+   34. ONEFORONEFOURFORONE
+   35. Raising the stakes without extra chances of winning. A fubcd-king & oracle-queen, thingky mvps, on a sad board but as wi
+   36. SADBOARD
+   37. THEYALSONEEDFUNDSTOLIVE
+   38. fubcdking
+   39. fubcdora.lethingkymvps.jqzxw
+   40. fundstolive
+   41. halfandbetterhalf
+   42. halfandbetterhalf14
+   43. in case you manage to crack this the private keys belong to half and better half and they also need funds to live
+   44. incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive
+   45. incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive14
+   46. incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive15165943121972409169171213758
+   47. incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstoliveFUBCDORA.LETHINGKYMVPS.JQZXW
+   48. incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolivesadboard
+   49. one for one, four for one
+   50. onefirone
+   51. oneforonefourforone
+   52. oraclequeen
+   53. raising the stakes without extra chances of winning. a fubcd-king & oracle-queen, thingky mvps, on a sad board but as wi
+   54. raisingthestakeswithoutextrachancesofwinningafubcdkingoraclequeenthingkymvpsonasadboardbutaswideasthefirstoneseen
+   55. sad board
+   56. sadboard
+   57. sadboard14
+   58. sadboard1516594312197240916917121375895181314154313141242815419131218121943312117161713714911091663121313128149110916613
+   59. sadboardFUBCDORA.LETHINGKYMVPS.JQZXW
+   60. sadboardHALFANDBETTERHALF
+   61. sadboardINCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE
+   62. sadboardincaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive
+   63. sadboardsadboard
+   64. theyalsoneedfundstolive
+   65. thingkymvps
+  -> 65 candidatos x 4 formas x 2 KDF = 520 descifrados
+
+==============================================================================
+TANDA 2 · diccionario
+==============================================================================
+  BIP39 completo (2048 palabras) + todo el vocabulario del walkthrough
+  -> 4676 palabras x 4 formas x 2 KDF = 37408 descifrados
+  muestra: ['aaa', 'aaabwbzagdahnqnfsaom', 'aaaxjflrxvokligooxei', 'aab', 'aabbbaaabbabaab', 'aaqy', 'aba', 'abaa', 'abaaabbaabababbbaaba', 'abaaabbbaabaabbabaab', 'abababbabbababbabbaa', 'abandon']
+
+==============================================================================
+TANDA 3 · frases escritas en TU tablero VIC (codificadas a digitos)
+==============================================================================
+    1. INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE
+    2. HALFANDBETTERHALF
+    3. SADBOARD
+    4. ASADBOARD
+    5. ONEFORONEFOURFORONE
+    6. RAISINGTHESTAKES
+    7. RAISINGTHESTAKESWITHOUTEXTRACHANCESOFWINNING
+    8. AFUBCDKINGANDORACLEQUEEN
+    9. FUBCDKING
+   10. ORACLEQUEEN
+   11. THINGKYMVPS
+   12. ASWIDEASTHEFIRSTONESEEN
+   13. THEFIRSTONESEEN
+   14. FOURTEEN
+   15. THEPRIVATEKEYS
+   16. THEYALSONEEDFUNDSTOLIVE
+   17. FUNDSTOLIVE
+   18. WAKEUPYOU
+   19. ABEAUTIFULSTRATEGICPOSITION
+   20. IVEBEENWAITINGFORYOU
+   21. ANOTHERSYSTEMOFCONTROL
+   22. HALF
+   23. BETTERHALF
+   24. KINGQUEEN
+   25. KINGANDQUEEN
+   26. CHESS
+   27. SADBOARDBUTASWIDEASTHEFIRSTONESEEN
+   28. THESEEDISPLANTED
+   29. GSMGIO5BTCPUZZLECHALLENGE
+  -> cada una en 3 variantes (literal, minusculas, su codificacion VIC) + encadenadas con la ristra
+  -> 145 candidatos x 4 formas x 2 KDF = 1160 descifrados
+
+==============================================================================
+TANDA 4 · frases del monologo del Arquitecto
+==============================================================================
+    1. ciaobellao
+    2. ciaobella
+    3. ireallyhopeyouretheone
+    4. theone
+    5. ireallyhopeyouretheoneciaobellao
+    6. returntothesourcecodes
+    7. thefunctionoftheyouisnowtoreturntothesourcecodes
+    8. reinsertingtheprimebasics
+    9. theprimebasics
+   10. primebasics
+   11. twentythreecipherssixteenencryptionsandorsevenintertwinedpasswords
+   12. twentythree
+   13. sixteenencryptions
+   14. sevenintertwinedpasswords
+   15. sevenintertwinedpasswordstofindtheactualprivatekey
+   16. hundredfourty
+   17. 140
+   18. taketheprivatekey
+   19. taketheprivatekeyyouveearnedit
+   20. bruteforcingmightberequired
+   21. theactualprivatekey
+   22. findtheactualprivatekey
+   23. awisemanabovehintedat
+   24. whatawisemanabovehintedatisworthhundredfourtyoftheinvestment
+   25. denialisthemostpredictableofallhumanresponses
+   26. goodlucknevertheless
+   27. acataclysmicsystemcrash
+   28. killingyourwillpower
+   29. theextinctionoftheentirenessofyourself
+   30. <el monologo entero, 1539 chars>
+   31. <sus primeros 200>
+   32. <sus ultimos 200>
+  -> con mayusculas y capitalizadas + los numeros 23/16/7 = 103 candidatos
+  -> 103 x 4 formas x 2 KDF = 824 descifrados
+
+==============================================================================
+TANDA 5 · la REGLA DEL AUTOR: respuestas concatenadas
+==============================================================================
+    1. thematrixhasyou                                                (la clave Beaufort del monologo)
+    2. ebcdic1141                                                     (el codec que nombra One-for-one-four-for-one)
+    3. 1141                                                           (idem, solo el numero)
+    4. oneforonefourforone                                            (la frase literal)
+    5. beaufort                                                       (el cifrado usado)
+    6. incaseyoumanage...fundstolive                                  (el mensaje VIC completo)
+    7. fubcdoralethingkymvpsjqzxw                                     (el alfabeto del verso)
+    8. afubcdkingandoraclequeen...                                    (el verso completo)
+    9. halfandbetterhalf                                              (del mensaje VIC)
+   10. theone                                                         (del monologo)
+   11. ciaobellao                                                     (cierre del monologo)
+   12. ciaobella                                                      (variante sin la o)
+   13. returntothesourcecodes                                         (del monologo)
+   14. reinsertingtheprimebasics                                      (del monologo)
+   15. hundredfourty                                                  (del monologo)
+   16. theflowerblossoms...concretesurface                            (respuesta Fase 1)
+   17. causality                                                      (respuesta Fase 2)
+   18. jacquefrescogiveitjustonesecondheisenbergsuncertaintyprinciple (respuesta Fase 3.2 COMPLETA)
+   19. jacquefresco                                                   (pieza 1 de la 3.2)
+   20. giveitjustonesecond                                            (pieza 2)
+   21. heisenbergsuncertaintyprinciple                                (pieza 3)
+   22. sadboard                                                       (del verso)
+   23. fourteen                                                       (as wide as the first one seen)
+  -> las 23 piezas sueltas + TODOS los pares ordenados + los tripletes del nucleo
+  -> 1033 candidatos x 3 formas x 2 KDF = 6198 descifrados
+
+==============================================================================
+TOTAL DEL DIA: 37.928 + 1.160 + 824 + 6.198 = 46.110 descifrados, 0 aciertos
+==============================================================================

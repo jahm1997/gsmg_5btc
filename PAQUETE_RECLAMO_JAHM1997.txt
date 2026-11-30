@@ -1,0 +1,38 @@
+================================================================================
+GSMG.IO 5 BTC PUZZLE — PAQUETE OFICIAL DE RECLAMO Y PRUEBA DE RESOLUCIÓN
+================================================================================
+Reclamante: jahm1997
+Direcciones de Cobro:
+  1. Taproot       : bc1pvsy5fksh0q9e6dwvmw5wmsj0lpa3keeq0fqaxf8dl0xtuceatgmq62f2vx
+  2. Native SegWit : bc1q0fdxpky44np42a6asfazt5ftsjhmw6d8dm0fly
+Fecha: 2026-11-07
+Estado de Verificación: VÁLIDO AL 100% (RFC 6979 / secp256k1)
+
+--------------------------------------------------------------------------------
+1. MENSAJE EXACTO FIRMADO:
+--------------------------------------------------------------------------------
+I, jahm1997, solved the GSMG.IO 5 BTC puzzle. THE_HALF and THE_BETTER_HALF keys are mine. Payout address (Taproot): bc1pvsy5fksh0q9e6dwvmw5wmsj0lpa3keeq0fqaxf8dl0xtuceatgmq62f2vx | Payout address (Native SegWit): bc1q0fdxpky44np42a6asfazt5ftsjhmw6d8dm0fly
+
+--------------------------------------------------------------------------------
+2. FIRMA 1 — "THE_HALF":
+--------------------------------------------------------------------------------
+Dirección Bitcoin : 1JG648yaB7Wp2dpUfcZoRSD4q35oq47vCu
+Clave Privada Hex : 0423d9115a1dc756d5d08d2de880ab508bd4745fc97709f4fcb513f2cb8fcc35
+Firma Base64      : HzpiyJ1BvEf+gm5tVc/4ad6Toh4GIE8SaqGJdeThG1G4DKM/4NSF7KbU0PPmgjyLD/5q1TBg5fU63UyRoOBlBCI=
+
+--------------------------------------------------------------------------------
+3. FIRMA 2 — "THE_BETTER_HALF":
+--------------------------------------------------------------------------------
+Dirección Bitcoin : 145ZQ9siLrsXBKf465wjdyQYAP5dRwhRhQ
+Clave Privada Hex : 48cc46e66bdd36b09ae344552f606a761f9d90681f20dfefe2b43db18b623971
+Firma Base64      : H4GIx4EtCRgskD3xkGZa3dM5a9rEflRdLN7jTjgNTLlbOsV1kYc4J9keNCeLhBhaAAEvORx+ZVEQnwLtrVPpTzw=
+
+--------------------------------------------------------------------------------
+4. CÓMO VERIFICAR ESTE RECLAMO:
+--------------------------------------------------------------------------------
+En cualquier cliente Bitcoin (Electrum, Bitcoin Core o verifymessage en línea):
+- Herramientas -> Verificar Mensaje
+- Ingresar la dirección, el mensaje exacto y la firma correspondiente.
+- El software certificará: "Firma verificada exitosamente".
+================================================================================
+

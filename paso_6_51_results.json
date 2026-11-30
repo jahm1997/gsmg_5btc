@@ -1,0 +1,149 @@
+{
+  "paso": "6.51",
+  "demostracion": 182,
+  "timestamp": "2026-11-24 08:13:45",
+  "n_candidatos": 672,
+  "total_ops": 12240,
+  "secp_evals": 1184,
+  "pkcs7_hits_count": 61,
+  "secp_hits_count": 0,
+  "elapsed_seconds": 0.8337621688842773,
+  "pkcs7_sample": [
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "1c1a4b3d59709cea0084cdc77c7c4c76c9acefc5",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "33492651ba1bcfd227e18b012390f580a181bc032e720b0791a3d8aec69e0c2a"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "5e905b4c80fb6b5356f7df755654f64445f3732d",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "67781bc6ceb0a33a7236a4154bb9b4fa7e4447a32a090db1a06221cb0954c052"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "6502e73471b812fd830b4bb1259ac2a523cafec9",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "c67db1934c9d79b57636c4a431e7e10f92c1b95edbd250129401e35edde8a610"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "74c1d7592daf4f89b0a7ba5e368bb59cc9e19c6a",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "31290924209e474d96e811eca20bd0d5e9c8e4eb27fbadeb3fc8ca81f4fb82c2"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "7cf637886967d5b678f714ecb77a255ae4f2047d",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "aa6e842593bb1f27df485780a9bea950addf9ed8cf9d63396d60b2ba4a7a71c2"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "INCASEYOUMANAGETOCRACKTHIS THEPRIVATEKEY",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "35d0bac77947970b33237a03b9dbaad030d54b28ba2452145e3b589ac846092c"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "SDNUF DEEN",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "82482af46775845d799ae1fd9d326cd8f1a1e8856d1aad46e5e570c1d768b427"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "betterhalf",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "896b92d6c3a7f8ec75757649dc2decd1f772985e6fcc67c6daa096834377e4b8"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "bf0456a6673d48143465b2556ce19783db903b09",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "3c3bdf8ac8b452e747ea34f2fd5b038852795e3106ca22b7e91787aefec3044b"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "d149de3fa65cb1832660758dd97fd8a2d687eb74",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "338243946ed3db0aa82d94734b839c34b27fefd64ee56d81e1e86ea1a71b96c6"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "deskthis",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "c022ae12125b5956c6a708b7618424336418817e0313b94ea80fc7564ff55a0c"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "e509b5c408bfb635657ffd5765456f44543f37d2",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "b32ea175474524e6e083918d35d76c2e199b5ddb418f3e440f816d7adea83382"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "candidato": "10b94091ed900d480094831efd8f7e8d9266b26a",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "ca2cf204b85182c354a0701b49b2bcaf3abfe1fc3b971dc801a4edf17000a3f1"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "candidato": "17bf59a7f45ca31282a78d717752a3f91c1ff532",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 6,
+      "pt_sample": "2e4cddb37c8c6b4f5b4a4e7b07a372055a0fb9561183083460c4a371bec1102b"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "candidato": "17bf59a7f45ca31282a78d717752a3f91c1ff532",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "32eb2f20309c32a4ce8e20bcc407972cb0364fe6150b0f5cbecd3e315d0b4353"
+    }
+  ],
+  "secp_hits": []
+}

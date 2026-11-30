@@ -1,0 +1,99 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\jahm1997\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\jahm1997\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+    source_process = _winapi.OpenProcess(
+                     ^^^^^^^^^^^^^^^^^^^^
+                     ^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 87] El parámetro no es correcto
+OSError: [WinError 87] El parámetro no es correcto
+trail arithmetic: 436 - 14(\r\n) = 422 (== sum(dbbi_19)) | 436 - 7(\r) = 429 (33x13) | H(trail)=5.2988b (uniq=67), H(b64_128)=5.4575b
+  [CTRL 2 PASS] faed(570) with (g,i): fwd=436 toks (25 uniq), rev_str=436 toks (25 uniq) | dbbi(91) with (b,e): fwd=63 (19 uniq), rev_str=63 (16 uniq)
+  [CTRL 3 PASS] Synthetic 436B bijection H(B|T)=0.0000 (shuffled=3.3530) | M91 QG=-5.133 -> w7=-7.619, w13=-7.332 -> 100% restored
+  [ABL 1 PASS] 200x MC baselines: H(trail|tok)=3.9125+/-0.0358 (min=3.7720) | MI=1.3863+/-0.0358 (max=1.5268) | H(b64_128|tok)=2.8894+/-0.0899 (min=2.6508)
+    MC XOR printable=91.4%+/-1.0% (max=94.3%), QG=-8.888+/-0.144 | M91_w13_QG=-7.629 (max=-6.904) | H(arch|faed)=4.0963, H(arch|tok)=3.9276 | r19=+0.0163+/-0.2310 (max|r|=0.6766)
+
+================================================================================================
+=== [1] 1-TO-1 BIJECTIVE CROSSING: 436 TOKENS OF `faed` <-> 436 BYTES OF `p32_trail` ===
+================================================================================================
+  [1A] Mutual Information / Conditional Entropy Scan (1,744 cyclic alignments vs 200x MC H(B|T)=3.9125+/-0.0358, min_MC=3.7720):
+    Exact unrotated & line/newline-offset alignments (top 6 by lowest H(B|T)):
+      f_strrev vs fwd@rot372       | H(B)=5.2988 | H(B|T)=3.8583 (z=-1.51) | MI=1.4405b
+      f_strrev vs rev@rot302       | H(B)=5.2988 | H(B|T)=3.8736 (z=-1.09) | MI=1.4252b
+      f_fwd vs fwd@rot304          | H(B)=5.2988 | H(B|T)=3.8751 (z=-1.04) | MI=1.4237b
+      f_strrev vs rev@rot4         | H(B)=5.2988 | H(B|T)=3.8775 (z=-0.98) | MI=1.4213b
+      f_fwd vs fwd@rot372          | H(B)=5.2988 | H(B|T)=3.8792 (z=-0.93) | MI=1.4196b
+      f_fwd vs fwd@rot4            | H(B)=5.2988 | H(B|T)=3.8859 (z=-0.74) | MI=1.4129b
+    Global top 4 across ALL 436 cyclic shifts:
+      f_fwd vs fwd@rot75           | H(B)=5.2988 | H(B|T)=3.7791 (z=-3.72) | MI=1.5197b
+      f_strrev vs rev@rot143       | H(B)=5.2988 | H(B|T)=3.7931 (z=-3.33) | MI=1.5057b
+      f_strrev vs fwd@rot398       | H(B)=5.2988 | H(B|T)=3.8033 (z=-3.05) | MI=1.4955b
+      f_fwd vs fwd@rot266          | H(B)=5.2988 | H(B|T)=3.8041 (z=-3.03) | MI=1.4947b
+
+  [1B] Arithmetic Crossings (5600 streams vs MC XOR printable=91.4% max=94.3%, MC QG=-8.888 max=-8.416):
+    Top 4 by Printable ASCII Ratio:
+      pr=100.0% run=436 H=5.384 QG=-8.228 | f_tokrev:idx_alpha:rot_2:sub26         | b'\r\n1516594312197240916917121375895181314154'
+      pr=100.0% run=436 H=5.365 QG=-8.333 | f_strrev:poly11_alpha:trail_fwd:sub26  | b'\r\n\r\n15165943121972409169171213758951813141'
+      pr=100.0% run=436 H=5.363 QG=-8.342 | f_strrev_rev:poly_col_alpha:rot_75:sub26 | b'171617137149110916631213131281491109166131'
+      pr=100.0% run=436 H=5.356 QG=-8.467 | f_strrev_rev:concat19:rot_157:sub26    | b'Lzdojib nec rrscfp sfnckyn kwsqv jgumxjk l'
+    Top 4 by Quadgram Score (pr>=70%, alpha>=60):
+      QG=-8.153 pr= 88.8% H=6.228 | f_strrev:idx_freq_desc:rot_4:sub256    | b",$)4182-$0-62,1\x186\x19.6/5--,0(558\x1f1',+11\x1f.'/0"
+      QG=-8.153 pr= 90.4% H=6.200 | f_fwd:sum19_raw:rot_157:sub256         | b'L`do[ib\x1cnec\x1crrYcWp\x1fsfnckqg\x1c\\hlq\\\x1cU^[m^bd\x12l'
+      QG=-8.158 pr= 90.4% H=6.221 | f_strrev:idx_freq_desc:rot_75:sub256   | b',&)4-6/-*/06,+-!.\x1e.0/0-.,0"250\x1e9 ,(9.$/$/0'
+      QG=-8.184 pr= 72.5% H=6.590 | f_strrev_rev:concat08:rot_153:sub256   | b'\x08\n\t\x07\x10]epdlf\x1dtg^\x191rahcn\x1ct*o)21t a9\x1er\\ _*Z,a'
+    Top 3 by Lowest Shannon Entropy:
+      H=5.121 pr=100.0% QG=-8.814 | f_strrev:concat19_rpad:trail_rev:cmp_sub26 | b'rGSAtescuCyOJZZNyLKQNrMpofsstfGbKLULvnZdqs'
+      H=5.145 pr=100.0% QG=-9.087 | f_tokrev:poly_az_alpha:trail_fwd:cmp_add26 | b'Xduvvfjauhfhpajgbwfvrxgtmnurqqqvftefzpsaah'
+      H=5.145 pr=100.0% QG=-9.087 | f_tokrev:poly_az_alpha:rot_75:cmp_add26 | b'Xduvvfjauhfhpajgbwfvrxgtmnurqqqvftefzpsaah'
+
+  [1C] 128-Byte Base64 Slice (`ct_p32_trailing.txt`) vs `faed` Tokens (MC H(B64|tok)=2.8894+/-0.0899, min=2.6508):
+      f_strrev:off306_128                | H(B64|T)=2.8850 (z=-0.05) | MI=2.5725b
+      f_strrev:exact_306_372             | H(B64|T)=2.9018 (z=+0.14) | MI=2.5557b
+      f_strrev:rev_exact_306_372         | H(B64|T)=2.9077 (z=+0.20) | MI=2.5498b
+      f_tokrev:rev_exact_306_372         | H(B64|T)=2.9564 (z=+0.75) | MI=2.5011b
+      Top b64 crossing: QG=-7.916 pr= 80.5% | b64:f_fwd:off306_128:concat08:sub256 -> b'T\xf2D3aBTh\x161).Th-\xe1e\x18RStdb+lq"6U/\xdauh\xdfnq\xefdN '
+      Top b64 crossing: QG=-7.926 pr= 78.9% | b64:f_strrev:off306_128:poly11_first:sub256 -> b'\x1e\xfe\x19^D%5SC\x1b\x1c\x05L^\t\x0eY`?4c>ZJagg\x016\x13\x15W]!F_!X@_'
+      Top b64 crossing: QG=-7.961 pr= 78.1% | b64:f_strrev:head128:concat19_rpad:xor -> b'KP%#n{\x06C\x03a!$ID es24@)9csra;\x05B\x0fuD\x0e)\x10F$ \x18/'
+      Top b64 crossing: QG=-8.094 pr= 92.2% | b64:f_strrev:off306_128:poly11_alpha:xor -> b'`*jfkQ{gM? /ZE+&NG[[wvbLa\\\\\x17Y<%Tg9_a;l@a'
+    Salted__ hits=0 | Valid-Base64-decodes=0 | >=3-word ASCII hits=0
+
+================================================================================================
+=== [2] STRUCTURAL COUPLING: `p32_mid` (1,539) <-> `faed` (570) & `dbbi` (91) <-> `M91` (91) ===
+================================================================================================
+  [2A] p32_mid (1,539 = 19x81 = 57x27) <-> faed (570 = 19x30 = 57x10):
+    Row-sum Pearson r: 19-row raw=+0.0762, arch=+0.4043 (z=+1.68 vs MC max|r|=0.6766) | 57-row raw=+0.1541, arch=+0.1792
+    Tiled H(arch|faed_mod570)=4.0966 (z=+0.04 vs MC=4.0963) | H(arch|tok_mod436)=3.9050 (z=-1.83 vs MC=3.9276)
+    Evaluated 192 aligned row/col/columnar/tiled extractions. Top 5 by QG:
+      QG=-6.838 pr=100.0% | 57x27:arch:f1:rsum_sel57             | b'iaitaelaainwvwistpthnfrchnoernorpeseataircerssoe'
+      QG=-7.067 pr=100.0% | 19x81:arch:f0:rsum_sel19             | b'oemsiphahoerreoqlrs'
+      QG=-7.175 pr=100.0% | 57x27:arch:f1_rev:rsum_sel57         | b'hdpyafroulnoniesyfveityplfohrsctleenfopoyceedeoi'
+      QG=-7.213 pr=100.0% | 19x81:arch:f1:rsum_sel19             | b'tamareeaiismoelhltl'
+      QG=-7.311 pr=100.0% | 57x27:arch:f1:cum                    | b'feeoirisfiaulacioaeaeoeaghrhriureoyouhetlspsiamc'
+
+  [2B] dbbi (91) <-> M91 (91) Columnar/Rank/Index (263 permutations + exhaustive 7!=5,040):
+    H(M91)=4.0927b | H(M91|dbbi)=2.9543b (z=-0.33 vs MC 2.9790+/-0.0750, min=2.8152) | MI=1.1384b
+    Exhaustive 7! (5,040) width-7 on M91: best_dec=-6.584 perm=(0, 2, 5, 4, 1, 3, 6) -> 'iagastennenbhdcdtdeefabotlpusechornetrenid'
+    MC nulls: w13=-7.629 (max=-6.904) | sort=-7.297 (max=-6.528)
+    Top 5 FULL-91 dbbi-keyed M91 permutations by QG:
+      QG=-6.663 IC=0.05910 | split_M91:odd_acegi              | 'aumnaeorckisthepiteynlnterhandtheasoundtoliein'
+      QG=-6.734 IC=0.05910 | split_M91:comp_adfhi             | 'iaeoetoktkebelntohfadtlloedfnincsyumanagcrachi'
+      QG=-6.737 IC=0.05910 | split_M91:primes_bceg            | 'ncsyumanagcrachistheprivateysogalnbeterhafandt'
+      QG=-6.757 IC=0.05910 | split_M91:even_bdfh              | 'incseyoagtcathrvakesbelogtohafadbetalfylneedfs'
+      QG=-6.784 IC=0.05910 | split_M91:nonesc_acdfghi         | 'iaeoumaetoktstetkebelntohfandtterhldtelsoedfun'
+    Top 3 subset-mask extractions of M91 (shorter English subsequences):
+      QG=-6.023 len=44 | mask_M91:odd_acegi               | 'aumnaeorckisthepiteynlnterhandtheasoundtolie'
+      QG=-6.049 len=61 | mask_M91:primes_bceg             | 'ncsyumanagcrachistheprivateysogalnbeterhafandt'
+      QG=-6.397 len=43 | mask_M91:esc_be                  | 'ncsyangcrachihprivaeysogalbeafanhyanestolve'
+
+================================================================================================
+=== [3] FAST CRYPTOGRAPHIC ORACLE (`gsmg_oracle.py`) & SECP256K1 ===
+================================================================================================
+  Curated unique passphrases: 520 (Tier1=500, Tier2=1218) | Targets=3 x (sha256, md5) -> 3120 AES evals | SECP256K1 checks=1982
+  Oracle completed in 16.88s | AES Hits=0 | SECP256K1 Hits=0
+
+================================================================================================
+EXP 596 FINISHED in 30.27s | Passphrases=520 | Evals=3120 (16.88s) | AES_Hits=0 | SECP_Hits=0
+================================================================================================

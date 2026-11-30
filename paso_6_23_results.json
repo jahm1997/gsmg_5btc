@@ -1,0 +1,412 @@
+{
+  "paso": "6.23",
+  "demostracion": 154,
+  "fase": "Fase 6: La Resolución Final de YinYang y el Baúl de Claves Privadas",
+  "fecha": "2026-11-23 18:39:24",
+  "num_candidatos": 1010,
+  "total_openssl_ops": 12120,
+  "total_secp_ops": 1305,
+  "duracion_segundos": 3.020805597305298,
+  "ops_por_segundo": 4012.174769144898,
+  "hits_openssl_count": 44,
+  "hits_secp_count": 0,
+  "hits_openssl": [
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "\u0004�}C�\u000f&axr\r'�の�;q%5\u001d\u0016~ࢹ\u000e�,�",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���Ϳ'�C�,�jU5��-�+V6��J\u000e�P\u0000��:j��ϛFd{�\u0017A0:p�`Q\u0006"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "\u001b\u0013\u0017�\u001dL��7�/b.\u001af7�?����!1�WNm\u0001��>",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0005��\u0002m��4�d�<t�D&r�\u00158�yIwe�2��Q\f�(�j*/\u0001�hڠ)\u0000��ܟ"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": ",+�\u0002��KZ^)��|����\u0013�(x��\u0006V�N\u0003��f�",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���XF��|\u000fҌ944r��x{6\u0019��.[)ʡv�ө�����\u0015�niΚ�����0B"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "/\"K:��\u000f8��ٮ����T�R��O��ܒR}\u0012��",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\b��#,�l�����\u0007ԯ�U�.�A�M���1�L��\u001c�\rҌ\u000eIX� :\u0015��[�f"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "XZ^\u001b�O0�J\u001cm��4C�t���9+d�gCI�����",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�(�ҫDJ���\u00194C��>@�x�E��3��H��^>�Y�J�\u0003/ǃdg$���>H�4"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "c�\u0019�<�|��<=�t��z���X�m �sx�\u000e�w�",
+      "racha": 2,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\\��|g�ߵ�8���\u001c���ӨSq�\u000b\u0004�Ei�m\u0004�\u0018��+b�\u0007�1\u0000\t����A�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "fccefciifaigdibcdeeaaieeaegghdfg",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u001e#[E%楁���\u0015\u000f#�6P����9S\u0006g�ٲ[ܠ\r8ψ���d\u001as����n\u0003_�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "~\u0003\n\u0016m��s���SPm<�ͮ?\rE��c�?!�^T�u",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "Fy����>��7,�Q\bOD�6N�DQ\u001d�MI���\u00126��kw��r���\u000f9����"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "�:'\\�h[\u0004�^���%��\u001b�\u0003�\u0001q����:\f.\u0019\u0002",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "qG�\u001e��\bM\u0018�~\u00186ȼ�,\u001d�\u0018���~�1[�.21�t��\u001f\u0000{\u0000\u0004a'���߇���"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "�Y�_�(Jk��\\��\u0015Gu��[\u001d�ȡ��\u000e+Lũ",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "xx\u001f�ó�N���� \u001d\f���I���7L2;\u0004���\u0015�G���Q�Bܼ\u0016Y�yx��,"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "�\u0003�Bn�D4I+�YH�'�����؞X\u0003fv�A`�ү",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�~t���\t�{ P��`q�B�r��l��ÑwoB��3�N�l����g��\u0007-��1"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "��\u00192J�\u0005#\f�f;>0\u0013.���n��t�u\b�b\u0013\u001a�V",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���\u000f,�*m��C���'\u001cQ\u0019\u001c�\u0006\u0003����T�'\u001d�<0\u0003���H\"�h�\u001d��b\u0006"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "���\b�p'�|v�\u0003H��5�\u0000�`,�ß�?�\u001de�v",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�p9��(\u0000\u001e���\u0013A\t�>\\gyw���\u001c�?\u0015�V�\u00054\n�t��E>�'>��o\u001b�Mb�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "��M��D`�w�'�٠\n�\u001d�^�2C�$���1T\u001a�",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�q��X��\u0002��\u0012#/A����T�<�h��2F���7�@���E�\u0005.m�\u00002S�I�\n)"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "�Q�\u001f�\u001e��{\u000b��\u001d\t�fO%�xv<�\u0003%P�\u0005i�",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "x�o@+�h%�k����\u0015���\u0012e���B\u001b�\u000eWTb��\u0014\"\u0002�\u0011��\tr�U\u0011�2�d~�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "03873a7fe8a5eb955f8dbfe68f959748aff83aa1e24c7405d2fe34c709b70957",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "-�5\"�;0Y�\u001c)���\u0012�,\u000e��n�|���<>��`zi~[\u0018\u0019U����\u001e��e�\\J�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "0752f1faf690dbe1e96f671d030fa44d3ab733dd38e5bfa37ed136100ec9403f",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0010��a�����\u001d�DRŞ@\u000b\b\u0007�Ҧ�7�Y����!J\b�;�I�NJ�\u0004!�\u001e&#E\"�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "141c5fabf01ec3b9da7372b73426f974864912c69c6cca02333157dd5c90c360",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "1t��Ǌ��5\u0002MQq�4�*�n����;2�٫=\u0013��Z�ǪB��Ls\u0006��hg��F\u0003"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "4aD2TM6az6NsqNqNDY52gFWpslCJd40mPG9NlWPVgAutsEknvuPtuzXW47K01zW1",
+      "racha": 2,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�M1�r\u0016��Q\u001f�F��\u0014�r�\u001dk������\u0011\u000e�O�D��N���A�P\bʹ�\f\u000b/��"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "4d95645743f0f4c54950476102f950b1154f240e844c62e9a30963164ced93f2",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�d�+絮���P�Y1�<䏳KƦ�\u0006����\u001a\u001a�\u001a ���7- ���V�\u0014Vr�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "51e449b5d2961b946cd59c48ee1f9bf68d47fee7b49465d614152c04685e4e57",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���\u0001���l�6t�n���`�?�uC|���*Ʉͥd�\u0016�\u0015\"��\u0003[�\t�\u0012��\u000e��"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "61f2a92fecd370ffde50205672b7acfad713995d0e2401a1c06fd3330b8b1a02",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�Gz�_�{�\u0003�\u0001a\b��\f��\u0004T�\u001a�)�w#NS$�v��\u0011Rv:��r��}ޫ\u0014�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "638319f2843c827ce7c33c3d8874f3eb7a91f9f858b76d20b17378c30ecc778b",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�ps�^��\u0014ܩK#?����!��g�\u001axڭ\\�$>��s_\u001d�\u0019+��'R\u0004�^\u000f�h4"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "731b14a28e0cb0433eaddf604d3a9d0289cfb7c94a70d5e4cae9d21f27dc4364",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�Td_�D�\u0019�\u001f�,����ٱ�\t�쥲���~�CF�����\u001c;>\t�\t��\u001eg\u000e8r"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "774a48a76708333bae664d5716b3e4fb191c10b5d8076e67aa23952e19409712",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0001\u0016�qi\"2Tc�ݟs��N�0R>$�@��\u0000�y&�ϐ�417~�\u001cM�/\u001c\u001f4�\u0001��"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "7947ddf4d80dbb2024c851c4e8062f930e4207e4c03be99d75028d025aa1677e",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�?1a\b��\b2x<��]\frF(�\u000f���\u00103�\fu��z6Ӝ�Y�yt˂]�U2;\u0006Ɠ"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "8894949b66660f4286a199730d6b43fedd06ebee3f69194a13c035ebc88f0e7d",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�4�w����T�Q�\u0011aBT�{��\u00039�m.�f��\u001c\u0007�r�\u0006`���ZP�\u0001���k�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "a143724103f34fad82492e6415023ff14da0137b69db2ebe3784ee5994bd7d00",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���@ Ja��ߛ�\u000e�E�Ѵ��|&��xUa��cYY\f\u001d�=�V\u001f��?�\u0011�c�)"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "b1a024fa4b3fb94641ca62a0297218d075a7a4a1e69678b4eac4c0562b75e953",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�Ub�\u000b\b\u0011�_'\u0007����U�K�\"y,\\���\u0006�e�����=$�WG���\u0005�F�_\u001e�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "b4a7c7937dc23105a01cf9a16e363428bd2fc60d0071caaacdd53e8bb07a8924",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "Ҟh�jS�*��\r����\u000e��KԚ�Q�\\\u0011�{҇\u000bت\u001d��\u001b\u0016��B�\u001aߍ�XM2"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "bc99d310bd0148faf145bc717c2f67a3e088f75f38fc65e7a99c6381bd1abd9a",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u001b�-j��by]����\"\u0007���2��\f\u0014�\\P��ڀ\u0016�億^-\u0005\u0010�\u001f�p�=\u0003�p\u0002\u000f"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "c557afac4edf90acfe7768919a7737449d5ae45025a1f71f08c10d6d00c3e958",
+      "racha": 12,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��\u0019k�\u00103b�2q����9mY�ǵ;�{K��y���=�N\u00060R\t��.\u0002W�i\u001a�ӄ"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "e1cf56020d6641f3d837ca46775d14c3891fd9c0fafb27cc21007c624ff1fe9a",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�D�)�o'&��#\u001b���Y���KJ�X\f2E���Z\\���Xiv�f�g����n�\u0004"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "e9de11af14e6baa9c955fdbbce1a568f75d278e1ee76c80820ca5684e57e456a",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�3n|�]��,S|��Q�G�o��j\u0005.�[�`��\u00049\f�,�ժ/\u0014��\\��'X���"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "�\u0007��\u0017��\u000ez��&\\O\u001d{'�\u0012�s��Y�#>N�\u0004i�P��H\u001fj\u0004\\�g|Q����֚���N\u0002��g�.VI^",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��\u001bd���S�Z>\u0002\u0003Gq��\u001eJ�/\u0007\u0019\u0002\n�p}�)�9�ig�*.�{�\u0019��X�O��\u001e"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "ޅ[�&G\u0004\u001d�;�*�\u0017�J�\u001dUi�N����\u0005\u001a�+�*�f�!���}%v�\fO�)>\t�2&cW\u001f��\b����",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "eA�J��u;�_\u001b�<\n}\u001d2�\u000f�\r|�\u0013Z)he4.�Z�<gx3Ӏ�\u001a�\u0002ѩ\f�\u0000\u0010"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "cabifhbbbdhieeicfchcbaiabeidgigbahiidbeiihibacbihihefbbegecfdggdabefaihiiagfhbdh",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u001ar�j�s�\u0018O�H�.>�_�l�Y(�ǳ]��?�BQ����LX�\u0002�ł�����8τ"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "hidadieegecbdeadcibgiebcfchhiigbfhebfafhbhgiaiiebhbbbbihafaiaibdachcfeihgibdgibi",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "8�>\u0005\u0014\u0014��\"��i�_7fO���\u0011�*�C�\\���#D�=��ȉ���\u0014\u0002��dp�\u0003�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "cafbcgahheiffeifdfidhigigedgedihdebebgggghcibfggedibeebaadigiceifecfgffceebficcgidd",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�/#��m)x\fv\u0002F�U�|���J�7N�\u0004\f\u0006���\u000b�2��f:\u0000r�έu\u0015��ۯo"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "cafbcgahheiffeifdfidhigigedgedihdebebgggghcibfggedibeebaadigiceifecfgffceebficcgidd",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "c6R\u0003\u0007���C�������\rd����^\u0001h����\u0016a\"T�'A]��\b�u�\u0017\"\u0005"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "cfedhbebfedfibdeifdehcgiegedgbgediaifcigfecciffgggegecddcbhbiiiggbieffgdahifcaigeha",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "(\u001c��.�m��A�\u0000�?I�qmך�/(8ߨ��I��l�k�\u0006��Ǭ��':��ٰ�6"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "LUx24DFzimssECldth0aPGW4N4PMVtqA6EuskPuvzzuNDXK14gW7NWS1s48i5TF+VgK1Imugy803UlndWpiZW+tI92Jislv9inPm/4ls83lB97Wa/TgsDa2ntzq60NYq",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�$:\u00104F�_�#�n]�\u0010�\u001e��\u0016\u0004�WYZ}��K_:\u001cM�����\u0004 4��s\u0011�\u001d��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "UY0NSgW5g4iK1UIulniWI92in83/gustTkEDq6a2utPNXzzuzq6N11W7qKL8+TVsF2xm0y348FgDdWi+zZsptmClivssdJ9El04mlt/GPshaPN9l7WBVPW44aMAsvnD4",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "zsʗ#\u001c�\"Kc�_/�\u001a\u0017`�d��\u0017�2\u001b�������5.l\u000fRve�8b�E�\u000f#�4�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "YU520gFWdpslCiJd40mtPG9NlW7PVgAutsqEknvuPtu6zXW47K01zqW1+8TsV4Sgg1FLmy43IiKUn8xiz+iult9ZDsvEWI9nsmlh2is3/l4a8W/BP4aD2TMaz6NsNqND",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "@!O��o�I86՞_P\t��ʜg̛�\u0013e�H��^Z:쁯�cJ�\u000e�-}gi*r\b;"
+    }
+  ],
+  "hits_secp": []
+}

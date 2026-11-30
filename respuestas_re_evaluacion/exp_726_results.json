@@ -1,0 +1,11 @@
+{
+  "exp_id": 726,
+  "script": "test_exp726_chess_san_moves.py",
+  "total_candidatos": 30,
+  "total_evaluaciones": 180,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

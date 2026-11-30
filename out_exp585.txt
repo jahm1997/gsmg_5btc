@@ -1,0 +1,108 @@
+==========================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACION CONTRAFACTUAL (/strict-compliance) ===
+==========================================================================================
+  [CTRL 1a PASS] ct_phase2.txt ('causality') -> racha == 648
+  [CTRL 1b PASS] ct_phase32.txt (jacquefresco...) -> racha == 447
+  [CTRL 2 PASS] Nativos: agda->b'lastwordsbeforearchichoice', cfob->b'thispassword', abba1->b'matrixsumlist', abba2->b'enter'
+  [CTRL 3 PASS] Invariantes exactos: 00=25(b), 11=28(tok2), 10=19, 01=19 (xor=38=Rcol0, 19 uniq), d1/d0=50/41(orph)
+  [ABL 1 PASS] agda[10] mut-> 12/26 ASCII (a..z:11); Monte Carlo S7xS13 (40 matrices 25/91 vs mask_b): mean=79.05, std=1.45, min=77, max=83/91
+
+==========================================================================================
+=== [1] PARTICION 4 ESTADOS (00:25, 11:28, 10:19, 01:19) Y NIBBLE 4-BIT (0..15) ===
+==========================================================================================
+  [1.A] Particion 2-bit (G_top7, G_bot7) y (G_diag1, G_diag0) en 7x13:
+    state2=00 (0): n=25 | b= 9, tok2_head= 8, Rcol0=11, orph=11 | top3=[('b', 9), ('c', 3), ('g', 3)] | 'ifbcegbhhbabfbcgbgbdcibeb'
+    state2=01 (1): n=19 | b= 4, tok2_head= 5, Rcol0= 7, orph=12 | top3=[('e', 5), ('b', 4), ('f', 3)] | 'dabibegbefbcecffeae'
+    state2=10 (2): n=19 | b= 7, tok2_head= 7, Rcol0=12, orph= 5 | top3=[('b', 7), ('h', 3), ('e', 3)] | 'bhbbihbebehdbffefbg'
+    state2=11 (3): n=28 | b= 5, tok2_head= 8, Rcol0= 8, orph=13 | top3=[('e', 8), ('b', 5), ('g', 5)] | 'bbceehggegebehfhfcdcbgeebige'
+
+  [1.B] Particion 2-bit diagonal (G_diag1, G_diag0):
+    diag2=00 (0): n=19
+    diag2=01 (1): n=20
+    diag2=10 (2): n=30
+    diag2=11 (3): n=22
+    diag_xor==1 (paired): 50 | diag_xor==0 (orph): 41
+  [1.C] Permutaciones de filas de G_bot7 que conservan (25,28,19,19): 470/5040 (invariante por sum(top7)=sum(bot7)=47 => AND=28 fuerza 10=19, 01=19, 00=25)
+
+  [1.D] Distribucion Nibble 4-bit (0..15):
+    nibble4 (top7,bot7,diag1,diag0) [10 activos]: {0: 13, 1: 8, 2: 4, 6: 10, 7: 9, 8: 6, 9: 12, 11: 1, 14: 16, 15: 12}
+    nibble4_col (top7,bot7,col_t,col_b) [16 activos]: {0: 9, 1: 4, 2: 10, 3: 2, 4: 4, 5: 3, 6: 3, 7: 9, 8: 1, 9: 4, 10: 6, 11: 8, 12: 6, 13: 7, 14: 11, 15: 4}
+
+  [1.E] Sumas de filas/columnas y correlaciones con d19, s0, M91:
+    state2      vs d19: r_row=+0.600 | r_col=+0.543 | rsum=[16, 26, 24, 20, 19, 18, 18]
+    state2      vs M91: r_row=+0.221 | r_col=-0.554 | rsum=[16, 26, 24, 20, 19, 18, 18]
+    diag2       vs d19: r_row=+0.121 | r_col=+0.604 | rsum=[24, 24, 23, 18, 20, 17, 20]
+    diag2       vs M91: r_row=+0.227 | r_col=-0.490 | rsum=[24, 24, 23, 18, 20, 17, 20]
+    nibble4     vs d19: r_row=+0.569 | r_col=+0.562 | rsum=[88, 128, 119, 98, 96, 89, 92]
+    nibble4     vs M91: r_row=+0.243 | r_col=-0.547 | rsum=[88, 128, 119, 98, 96, 89, 92]
+    nibble4_col vs d19: r_row=+0.494 | r_col=+0.568 | rsum=[86, 128, 116, 108, 97, 91, 85]
+    nibble4_col vs M91: r_row=+0.070 | r_col=-0.560 | rsum=[86, 128, 116, 108, 97, 91, 85]
+
+==========================================================================================
+=== [2] SOLVER EXACTO S7 x S13 (HUNGARIAN), EXTRACCION POR ESTADO Y 2-BIT/4-BIT ===
+==========================================================================================
+  [2.1] Optimizacion global exacta S7 x S13 (5040 Pr x Hungarian Pc 13x13):
+    00<->b(25)            :  79/ 91 (86.81%) ch=[79] | pr=[3, 0, 4, 6, 5, 1, 2] pc=[11, 4, 5, 2, 9, 0, 7, 12, 1, 3, 6, 10, 8] | z_vs_MC=-0.03 (MC mean=79.05)
+    xor<->Rcol0(38)       :  79/ 91 (86.81%) ch=[79] | pr=[0, 1, 4, 3, 2, 6, 5] pc=[11, 3, 2, 12, 8, 5, 0, 1, 9, 7, 6, 10, 4]
+    11<->tok2_heads(28)   :  79/ 91 (86.81%) ch=[79] | pr=[0, 1, 4, 3, 6, 2, 5] pc=[7, 2, 0, 5, 12, 6, 3, 10, 11, 1, 9, 4, 8]
+    11<->tok2_tails(28)   :  79/ 91 (86.81%) ch=[79] | pr=[0, 1, 4, 3, 5, 2, 6] pc=[3, 5, 2, 0, 7, 1, 6, 12, 10, 8, 11, 9, 4]
+    d0<->orph(41)         :  79/ 91 (86.81%) ch=[79] | pr=[6, 4, 3, 0, 2, 1, 5] pc=[11, 3, 6, 1, 12, 9, 0, 2, 5, 8, 4, 7, 10]
+    joint3(00,11,xor)     : 191/273 (69.96%) ch=[65, 63, 63] | pr=[6, 1, 2, 4, 5, 3, 0] pc=[7, 8, 11, 4, 9, 12, 5, 10, 1, 0, 6, 3, 2]
+    joint4(00,11,xor,d0)  : 250/364 (68.68%) ch=[63, 61, 51, 75] | pr=[0, 4, 3, 1, 5, 6, 2] pc=[2, 3, 8, 9, 6, 1, 5, 7, 0, 12, 11, 4, 10]
+
+  [2.2] Extracciones por estado (00:25, 11:28, 10:19, 01:19, xor:38, ~11:63) en marco identidad:
+    st00(25)   | dbbi='ifbcegbhhbabfbcgbgbdcibeb' | s0='ibdirgbxdnnvmxyzwddskujtg' | M91='aeyunaakeongteehfdylsoslv'
+    st11(28)   | dbbi='bbceehggegebehfhfcdcbgeebige' | s0='ozqncoonxcpkgguaapajbnxeovdq' | M91='ncmrctsthepryblhfndtathanndo'
+    st10(19)   | dbbi='bhbbihbebehdbffefbg' | s0='jtbveobwgadpbmuebxm' | M91='soagetaiveeoatlaeeu'
+    st01(19)   | dbbi='dabibegbefbcecffeae' | s0='vmzyuwnjtfalrycalsa' | M91='iockhitslabrnedftie'
+    non11(63)  | dbbi='dibfbhcbegbihabbibeebbgehhbhbabfdbefbbfccgfbeegcbdcifbffgbeeabe' | s0='vijbdtibrgveomzbyuwwgbnaxdjdnnvmpbtfaxmylzuwerdydskubxcamjltsga' | M91='iaseyouanagetocakhiivatekeseongtoalabeterhlfandeylsoeedfustlive'
+
+  [2.4] Top 10 BigInt->Hex->ASCII sobre subcadenas de estado (25/28/19/38/63/66):
+     75.0% run= 4 lo= 2 len= 8 [D2G_00:row:st01(19):d19           ] -> b'JUG9\xd5\xd7mp'
+     75.0% run= 3 lo= 5 len= 8 [G2D_00:col:st10(19):d19           ] -> b'iqq\xcb\x0bow%'
+     75.0% run= 3 lo= 2 len= 8 [id:spiral:st01(19):d19            ] -> b';60\xfbtz-\xd7'
+     63.6% run= 8 lo= 1 len=11 [D2G_11:row:st00(25):d19           ] -> b'\x02t[\nGZ`TW\x82\xe7'
+     62.5% run= 4 lo= 3 len= 8 [G2D_joint4:col:st10(19):d19       ] -> b'd\xb8\xa20p[g\x0f'
+     62.5% run= 4 lo= 2 len= 8 [D2G_00:col:st01(19):d19           ] -> b'Nu#&\xb7k\xd4\xe2'
+     62.5% run= 4 lo= 1 len= 8 [D2G_joint4:col:st01(19):d19       ] -> b'4\xaf`Zk6\xaf\xdb'
+     62.5% run= 3 lo= 1 len= 8 [D2G_00:col:st10(19):d19           ] -> b'2*X\x84\xfd]\xd0u'
+     62.5% run= 3 lo= 0 len= 8 [G2D_xor:col:st10(19):d19          ] -> b'&I{\xf1\x1d~\xc9='
+     62.5% run= 2 lo= 4 len= 8 [G2D_d0:col:st01(19):d19           ] -> b'nv\x9d1\xbc\x1avx'
+
+  [2.5] Top 10 BigInt->Hex->ASCII sobre 91 digitos (cero inyectado / aritmetica 2b/4b):
+     63.2% run= 5 lo= 3 len=38 [D2G_joint4:n4:(d19+N)%10:row      ] -> b'H3\xd7\xf6\xb9#FK<\xb10!o\xd4M~\xf7\xcb8\\\xd2?O 5v\x7fb4\xcc{4\xad\x149\x83\xdc['
+     57.9% run= 6 lo= 3 len=38 [G2D_00:n4:(d08-N)%10:row          ] -> b'/\xfdZL=\xe4@\\\xe3\tKAn2T\x8dI"\xb5\x93=\x19\x81\xcf9\x88G_\\\xbc\xdeqL\x14T\xd4\xbdg'
+     55.3% run= 6 lo= 8 len=38 [D2G_joint4:ord(00-10-01-11):d19   ] -> b'\x11td\x87\xde\xa7\x9c.\xab\xe2"\xa4l\xa8\xa7\xe1\xd01/uAz;\x03m_\xb9@U$k\x7fLoY{\x0b\xe3'
+     55.3% run= 4 lo= 9 len=38 [id:n4:(d08^N)%10:row              ] -> b"*\xccf\xdf+]g\xd5N\xcb \x02r\x90\x8aJ\xac\xafz\xbf\xa8!w\x8el\x073&k\x1d'-k<\xd6\xd0\xbfl"
+     52.6% run= 5 lo= 4 len=38 [D2G_joint4:n4:(d08+N)%10:row      ] -> b'?y\xa9\x1e\xd8RO\x93Ro\x81Q\xaaT\xef^\x0e\x16|\xd7MI\x19%i/HV\xd9\x04\x1bL\xcd\xb5%\xacz\x94'
+     52.6% run= 4 lo= 7 len=38 [id:n2:(d19^N)%10:row              ] -> b"(5:\xa9\x0e\x84HgRq\x91\xa7\xecH\xfc'\xf33F\xc7o\xfatt\xc5\xb1\xe2p\x06L\xc3\x8fy?5S\xbd\x00"
+     52.6% run= 3 lo= 5 len=38 [G2D_00:n2:(d19^N)%10:row          ] -> b")\x02\x8ch5\xadB\x0e0\xe4\x1eP\xa1\x83Z\xd5sp\xfbw\xab,\\\x00\x9f'\xec\xfeP3\xcfR\x93h+A\x96T"
+     50.0% run= 8 lo= 5 len=38 [id:z11_d08:row                    ] -> b"\x17\xa0\xafk\xf6\x8f\xc3\x96\xf4\xc9\x86\xccz\xcc\xa9\xbc~=3WX'JZ\x15!f{F\x7f\x87<n\xc2^\x82Tn"
+     50.0% run= 6 lo= 6 len=38 [G2D_joint4:n4:(N-d19)%10:row      ] -> b'\x0e\xd0{\xdd)\x98o\x812y}\x99\x03\xb5\x1e\xbc\x80X)R\x8e\x14l\xa8\xfcWXm2kC\xdd0\xc5\x9e\xd2zN'
+     50.0% run= 4 lo= 6 len=38 [D2G_joint4:z_b:row                ] -> b'\x17\x94[\x82\x9d\xa3\x19iqyD\x14\x87_\x10^dn\xf8]\x07\xae!\x075GBp\x16\x81D\xb2\x82\xd0B\x01=C'
+
+  [2.6] Top 12 combinaciones directas de bytes / nibbles / matrixsumlist:
+    100.0% run=91 lo=91 len=91 [id:dbbi+N(n2)                     ] -> b'eeeidfbjcfdegdkjbchdhjkcgjjhjhefdbhghhhckjibabffkdfigfgcbhfcdgeh'
+    100.0% run=91 lo=91 len=91 [id:dbbi+N(n4)                     ] -> b'jqqikhdscrkgikrqhisksowhmvutvtpkjbnnihthwqtbbcflvkltmqricnqdigpo'
+    100.0% run=91 lo=91 len=91 [id:dbbi+N(n4c)                    ] -> b'jqoimhdqeqlfhktrgfrlqpviovusutnimbnnjhsiwssdcbiovmkskoriepoejgnq'
+    100.0% run=91 lo=91 len=91 [D2G_joint4:dbbi+N(n2)             ] -> b'digbgbbjblibcfcdifediiigdkhjeieckegieahhhihhbbbihgihjhejedeeiajd'
+    100.0% run=91 lo=91 len=91 [D2G_joint4:dbbi+N(n4)             ] -> b'iusbnddsbxpdemjkolpktnuljwsvquphqempfatmtpshccbosnospsppfjpfnauk'
+    100.0% run=91 lo=90 len=91 [id:M91+N(n2)                      ] -> b'jqfaueyqupcnaigvpducflwikvwkhsujxaugke|tegoongtqkcmibqgcevweshdn'
+    100.0% run=91 lo=89 len=91 [D2G_joint4:M91+N(n2)              ] -> b'vhlnpysqcdcamqpucmjqwfogckrghgytptgweioulvkevrags{lhlujficfcuovj'
+    100.0% run=91 lo=88 len=91 [id:M91^N(n2)                      ] -> b'hm`aqeymuncnaegvnbqc`jwikpwkfsqhtaugkezragoongtmkcme`mgcevweshbn'
+    100.0% run=91 lo=87 len=91 [id:s0+N(n2)                       ] -> b'wr}ilbdvitdrgxgqn{qdfzrvyrq{fsnxibocxdjkjfxnnvmrddudgsdbxomymzew'
+    100.0% run=91 lo=87 len=91 [id:dbbi^N(n4)                     ] -> b'bmmikd`cclkgek`afekkkogdmhijhjlcjb`lihjdgahb`cflfkbhamjecnmbeglo'
+    100.0% run=91 lo=87 len=91 [D2G_joint4:M91^N(n2)              ] -> b'tfjnlysmcbcammlqcmdmwdogcklgfgurltgweioujvkevrags{jfjqddic`cuopj'
+    100.0% run=91 lo=86 len=91 [id:dbbi^N(n4c)                    ] -> b'bmoiid`aamhdfkbbgfhhinfeohikijnaib`ljhkegck`cbeofickcojealoadgnm'
+
+==========================================================================================
+=== [3] VERIFICACION CRIPTOGRAFICA EN ORACULO AES (gsmg_oracle.py) Y SECP256K1 ===
+==========================================================================================
+  Strings unicos: 1024 | Bytes unicos: 124 | Primary: 103
+  Passphrases unicas en oraculo: 3145
+  Evaluaciones AES totales: 18870 (3 CTs x 2 KDFs sha256/md5)
+  Oraculo completado en 48.83s | AES Hits=0 | SECP256K1 Hits=0
+
+==========================================================================================
+EXP 585 FINALIZADO en 60.34s | Passphrases=3145 | Evals=18870 (48.83s) | AES_Hits=0 | SECP_Hits=0
+==========================================================================================

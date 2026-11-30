@@ -1,0 +1,11 @@
+{
+  "exp_id": 355,
+  "script": "experimento_355_reparacion_dbbi_transcripcion_y_oraculo",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

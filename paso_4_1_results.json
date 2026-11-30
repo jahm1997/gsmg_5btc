@@ -1,0 +1,29 @@
+{
+  "paso": "4.1",
+  "total_candidatos": 1382,
+  "total_evaluaciones": 11056,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "muestras_candidatos": [
+    "0xFEFEFE\nCIV",
+    "0xFEFEFE\nDESK",
+    "0xFEFEFE\nenter",
+    "0xFEFEFE\nthispassword",
+    "0xFEFEFE\nyingyang",
+    "0xFEFEFE\nyinyang",
+    "0xFEFEFE CIV",
+    "0xFEFEFE DESK",
+    "0xFEFEFE enter",
+    "0xFEFEFE thispassword",
+    "0xFEFEFE yingyang",
+    "0xFEFEFE yinyang",
+    "0xFEFEFECIV",
+    "0xFEFEFEDESK",
+    "0xFEFEFE_CIV",
+    "0xFEFEFE_DESK",
+    "0xFEFEFE_enter",
+    "0xFEFEFE_thispassword",
+    "0xFEFEFE_yingyang",
+    "0xFEFEFE_yinyang"
+  ]
+}

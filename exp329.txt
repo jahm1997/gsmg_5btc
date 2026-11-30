@@ -1,0 +1,20 @@
+nido: 37 subceldas, caja 13x14, 182 bits
+
+=== A. LECTURA DIRECTA DE LOS 182 BITS ===
+  off=2 w=7 imprimible=0.48  '(\x00T\x00T\x00T\x01\x04\x02\x03B . \x16\x00\x1dAD\x00\x00@\x00@'
+  off=6 w=7 imprimible=0.44  '\x00\n@\n@\n@\x10@ 8$\x05d\x02`\x03X\x18@\x00\x08\x00\x08\x00'
+  off=4 w=8 imprimible=0.41  '@\n\x80*\x00¨\x04  p\x90.@X\x01Ø1\x00\x00\x80\x02\x00'
+  off=1 w=7 imprimible=0.36  '\x14\x00*\x00*\x00*\x00B\x01\x01a\x10\x17\x10\x0b\x00\x0e`b\x00\x00 \x00 '
+  INVERTIDO off=3 w=7 imprimible=0.84  '/~W~W~W}w{x{?#?S\x7fD|w\x7f~\x7f~\x7f'
+  INVERTIDO off=5 w=7 imprimible=0.80  '?z_z_z_w_ocm}\r~O~\x13s_\x7f{\x7f{\x7f'
+  (el azar da ~0.37 imprimible; nada de esto es texto)
+
+=== B. CANDIDATOS DERIVADOS ===
+  piezas: 22  candidatos: 398
+  controles reales vistos: 3/3
+
+=== C. BARRIDO ===
+  descifrados: 9552 | padding-ok: 39 (esperados ~37)
+  control visto: True
+  ACIERTOS REALES: 0
+  3.5s

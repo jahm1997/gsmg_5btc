@@ -1,0 +1,16 @@
+{
+  "paso": "4.80",
+  "descripcion": "Cierre Reverso 92+98=(48+56)+(44+42)=104+86=190 y Partici\u00f3n 74=42+32 en yang_int_74",
+  "total_candidatos_base": 669,
+  "total_evaluaciones_openssl": 20070,
+  "total_evaluaciones_secp": 994,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 1.1
+}

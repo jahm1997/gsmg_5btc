@@ -1,0 +1,17 @@
+{
+  "paso": "4.36",
+  "descripcion": "Criptoanálisis de tail_64 (64 Caracteres con DESK), Bipartición 2x32 y Desbloqueo de SalPhaseIon",
+  "total_candidatos_base": 727,
+  "total_buffers_32_secp": 400,
+  "total_evaluaciones_secp": 1536,
+  "total_evaluaciones_openssl": 21810,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 40.13
+}

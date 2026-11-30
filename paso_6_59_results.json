@@ -1,0 +1,149 @@
+{
+  "paso": "6.59",
+  "demostracion": 190,
+  "timestamp": "2026-11-24 09:43:51",
+  "n_candidatos": 816,
+  "total_ops": 13356,
+  "secp_evals": 441,
+  "pkcs7_hits_count": 60,
+  "secp_hits_count": 0,
+  "elapsed_seconds": 1.1775944232940674,
+  "pkcs7_sample": [
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "01e00619c53b4377ef205381ac3e0ad33421d1d0",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 6,
+      "pt_sample": "5d8ffe83af12a6ab638b567e5a8280e18a1a7071fec8457a78cd21a40ee2f2bf"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "1d42523a501823555c0f9b6acc93025755630c87",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "30adaaf9289a2810fe16c7b16a4422dafe4c689b4b16a6094abd31982d078166"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "23098e5438ed1f4fed45b17d8f8c5672e17864c1",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "57632280e6bded4611b6791550e8e042a7834aa5c0a3ff03fc57bca5daac80b8"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "2476_MATRIXSUMLIST_LASTWORDSBEFOREARCHIC",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "f43f21bbc6788ec6ef614fc77ce7eaa4b9ca159d524177a4744c118a7eab1b62"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "52373723MATRIXSUMLISTIREALLYHOPEYOURETHE",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "af8a78c0f0282dbab67e646342d9c466ab7845c366fc8def800df2b326adea44"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "57e41e0e2e037bf6fdfea95da5e3f811b9f87806",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "c09b5097a7065970dfa0edadfd5ab57aa4280dcb5079088f8c16c63a05cfe0f5"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "7624_matrixsumlist_ciaobellao_eskuaqetgg",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "f31064c9ffabed92b914064aff20f8db8a9a07443e7be73b4becd926c94f815f"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "7624matrixsumlistciaobellao8686",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "ef30d8416d6d198080a9c8d7a7794426d3649546f1c54393afdd0de55d2d581a"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "7624matrixsumlistireallyhopeyouretheoned",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "1bba86fd1dac16d13a3116a3ea5ea687a915d8e244a155ca95e3f92d34d32663"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "8c18393124fe0a2923182c65a36f43cb9c28361d",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 7,
+      "pt_sample": "adeb5e4754811de437aba8e98054cae382210997f384f495f353a1c184c4a376"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "YELLOWBLUEPRIMES MATRIXSUMLIST LASTWORDS",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "8c2eb474f2048f5bdd6081bbe4185b001fc274ba69442f9006ad352e861963e0"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "YELLOWBLUEPRIMESMATRIXSUMLISTIREALLYHOPE",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "47c0b352c99bb4fc779b477616111b8bb54855a9281b3e9126185553415cc9d4"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "YELLOWBLUEPRIMES_MATRIXSUMLIST_CIAOBELLA",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "fec9681cce033dc602c01bcbf85a26666d4fa758e5080bedf0087a98cc55b5fd"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "betterhalf",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "896b92d6c3a7f8ec75757649dc2decd1f772985e6fcc67c6daa096834377e4b8"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "cc08dbc00c22ee2da464ea8668c9dbdb747ffc9b",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "22939cdcb06e5ef63dbc404bdfca6ab4e941f13fcfba95df5ad53b16e81a6b48"
+    }
+  ],
+  "secp_hits": []
+}

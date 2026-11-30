@@ -1,0 +1,11 @@
+{
+  "exp_id": 633,
+  "script": "test_exp633_dbbi_f4_axis_chevron_and_mirror_fold.py",
+  "total_candidatos": 8,
+  "total_evaluaciones": 48,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

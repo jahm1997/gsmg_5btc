@@ -1,0 +1,556 @@
+{
+  "paso": "6.20",
+  "demostracion": 151,
+  "fase": "Fase 6: La Resolución Final de YinYang y el Baúl de Claves Privadas",
+  "fecha": "2026-11-23 17:50:11",
+  "num_candidatos": 1200,
+  "total_openssl_ops": 14400,
+  "total_secp_ops": 167,
+  "duracion_segundos": 0.7314591407775879,
+  "ops_por_segundo": 19686.677214385316,
+  "hits_openssl_count": 60,
+  "hits_secp_count": 0,
+  "hits_openssl": [
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "enter.29",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���cB��K\u0006#\u001b$]��\u0014\u001a's�7�\u0017�9�1�\u000e��Q\"�\n�\u0011\u0015��E�`F.����"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "29.shabef",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0011��F\b\u0019\u0001�P���ZqK\u0013�\u000b�p�3�z����wh\u0016 �XQ��r}�^3��\u0016�,{|"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "29_yinyang",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�vv�a��ǈq\u0015&�I�9M����^XI'\u001eK�o\u0010@�\u0001>��C��!\u0005��\b�\n��"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "yinyang_29",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "7�I�;\u000eU�0\u0016g�\f9�B��Q��8k4�F�����ˀ�Zs\u0006��\u001aW�DD�=�G"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "anstoo:cfob",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "c��m�W�@Kc�2�f��=%��ȟ��OGW\u000e��\u0007�e��WuNsk/\u0015c��t�c�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "shabef.cfob",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���k�_��\"\\_9�/ \u000f�L��'\u0015ʀ�.0i�_�ٵ�kFLa'P8�\u001c\u000e�A>�\u001c4"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "shabef:cfob",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "Ɓ���X6t���a__���\u001d���\u0014ކ\u0016f4\u001e\f�I�\u0011\u000e{�.1�\u0011��`����漵"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "ciaobellao29",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�I�ɺw��MU��H\u0013������I����*}\u0011��\u001fQ��,L!��p��ڴ�!V"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "29.ciaobellao",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��\u001fQ�@��jF\u0018��Q\u0017&τ�<`[\u001b/4�>�q�axr�#��\"��\u000e�\u0017}:d|\u001b��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "hundred forty",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\\܋�*�\tvq���X)!�\u001d��*\u001e�-�\u0013\u0012��;���}_Wd�q�Ϻ���$��-%"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "this password",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "|1�T�\u0013�T�̅�r���kr�X���F{����Z\u0012ފGd��fv5Z�?��\u0019"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "THISPASSWORD_enter",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "IL��42t��{��?i�\u0004\u0012����P\u0018�'�2��L#\u0017��\u0014\u001bf�v�\u0019/\\e�{\"�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "anstooThisPassword",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": ":\"�\u0019D��a^�kd�\\��is],S}�pu\u001dp���Y�\u001f钡�'��\u0011�b$�m1�Q�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "cfob_matrixsumlist",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0006��<)\u001cl5;��v���\u00198y�\u001e�[}`f\u0018�����70�\\�h\u000eڎ���\u0012�?�ە"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "enter:ThisPassword",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "H[��\u0000���5���lT�bc\u0007�R{蓖�\u0002 �{\u000e�5���G�ԋ��*\u0017�*mv-�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "enter_thispassword",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0015 >Z��71\u0003\u0004\u0004\u000f\u0019cЅ��D��-��]�����7��Jb�>z\u001d\tB\u0000��I�`\u0007\u0010"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "hashthetext anstoo",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�Y\u0001\u001d��@ޏ'\b+@\u00111����^��F�.���\u0010T�\u0010;��K\u001dN��f��aV��3"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "matrixsumlist.cfob",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "璒��\nW�]5)�3`�F?sn}\b�\n��2��2i���\u000f\u0000�:\u001f�y��,�\u000e�$杪"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "shabefthispassword",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��b\u0004���&�ˈ+� \u0002�~Y:E�~XDlKtX*�\u001b�8\u0001g���:�5��.���\b�E"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "29 yellowblueprimes",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�?�\u000b>�}�\b�\u0002q�no� ��\"�\u0002�'���#�΂�z�STݾ���zO�t�\b�4�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "ThisPassword:yinyang",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u000eճ9���蘌J�R�1�ˢw��\u0016��O�M\\�.+@F�>¹,���,�w��>\u0013�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "this password shabef",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���Ftd9����V�6��P\u0017��8�����Gb�\u0005\u0015�LIj�r��\u0014�y�!Y\u0004�\u0002"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "cfob yellowblueprimes",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��M����1\fҟ+�\r���\\,�c~j��y\u001fy\u0018�+��!���j�^����\u0002�q�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "this password_yinyang",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "X��\u0003��\u0007��a\\��\u0000(�����2��%��B�̐�\u0002����!T��l@�z\u0019�j\b�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "cfobthispassword_enter",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\t����.���d�5�_�G\u00020�5��\u001d�G\u000e��X\u0016\u0017�,I\u001e�m�\u0012\u001em6�'Ê�Շ"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "returntothesourcecodes",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�.��\u0003gr�\u0007s[Z\u0007u%�����\u0014\u001c\u0011(W\u0001\u0000��W\u001c��D>^��T\u0006\u001c\u001e�\u000fv\u000b����"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "follow the white rabbit",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "~�a�A��l) z\u0006xϢ|�Q%����\u0010H��݊I�Ԧ㇣I'�o\\p�l�r���"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "gsmg.io/theseedisplanted",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "����\u000f��H�\u0016�H�8��4?^LG�,W2��nxL����F�^��dUb��\u001c�K\u0011�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "ciaobellao:thispassword29",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0006ntaO\u0004��Uj�\u0016\u001c)j\u0000>���2]�|C\u001bfJu#Հ�$�j1\b��-C�� �e\u0003�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "shabef the seed is planted",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�Ԭ�\u0006�\u0014���\u001a�خM�T9�kW\u001f��� ���:vP=�î�\u0014��\u0012\u000e5!\u0007q"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "cfobthispassword_ciaobellao",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�p`���p\u000e\\R\u001c���\u0019\u000e�p֒N�K��\u000fK�Q\u00116a�\u0001Tc\u001drk���m=���)�="
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "matrixsumlist this_password",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�6�\u0007�\u001b��/�x6.#ŤQsߒ埘rV�<\u001b0\u0019�?\u000fK^]�\u001b[\u000f\t3�����<"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "cfobthispassword matrixsumlist",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�y\u0018y�F�\u0006B8�H'\u0004\u0012\u001c����Z�|%�/��o7��[|\n2����\u0012;�[�C���"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "lastwordsbeforearchichoicecfob",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��c`�3�k�غ���\t��W���k�d�<���N�̑�b�\u0007U�\u0012�A�9�\u001f\tF��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "this password yellowblueprimes",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "C�\r��\u000e�\u0015\u0011\u0015�͎b�\"8o;�L�\u0006ʞ�\u0002\u0015��ܯ\n�FlU��V+(�\u0013l��[\u001c7"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "rosesarewhitebutoftenred anstoo",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "I\u0013��\rN\u0006+�v�zs\u0001B<�\u0019^�䦚�\"���`�0�\u0017\u0015s\u0002���m���ۛ�v�x�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "l������\\\u001eK�-��\u0001\u001f0��a�{�(�}��Z��",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0019D�'x�����f\u0003b�ȯi�F�t��J��Z����\u0004\u001bg?�\f1��dg�gu�q�."
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "worthhundredfourty.matrixsumlist",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�����\u000b~:�\u0013:VJ/�Z5툪�@d�['�'���w}c�M��3�\"!Ǻ��\\k[\t"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "����\u0012ER�\u0006�w�\u001b�������cQ� �A���s�",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��'��\u0004��ԭ��Z;�sʺ�q��\u0010�\u0016r5��P�\u0001j�/u�R\u0001[�<\u0015\u000b�\u0000]"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "�K���EF2���l��\u0010Yy���q�\u0012jm0�A�\u00028",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "/�a˻��*����\u001c}�7'�1�\u001d��P��YE?\n\u0006�ic�\t�9\u0013�|e|�F�i���"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "�v�0^|���݇>�|�����\u00064��F���ec��",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "p�\u0014�'\u0002;\u0005\u001a��\t\u0001�S\"�\"�K\u001a�a���f\u0016yc��#�{\u0015�\u0018�\nﭔ�۸����"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "thispasswordcfob:yellowblueprimes",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "ҫ�\u00116�\u0017��y\u0005\u001d:��\u000eE�\u0002g�'���1���-{V����\u0005\tޘq/���e��b"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "yellowblueprimes cfobthispassword",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "F�n�Ԃ�\u0016j\u0005O�}Pe�����\\\u001e���}�!N������Qr8cY���ܳdn�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "yellowblueprimes101ciaobellao555210",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�w�U\u0010^\u0007)�m�\u001c`G�\u0003͟�\u001c����>wj�$iµ\r\u0013\b��\u0010��0O\u0014r��c��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "matrixsumlist.sevenintertwinedpasswords",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0016��ʏ�r\u001f�Ѩ�fz\u0006gwA/�\b\u0018jrb�#���Q�~@0�\u000bf��q�\t�&'-{�"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "yellowblueprimes.101.ciaobellao.yinyang",
+      "racha": 2,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0010�W>����t�\u0011�s\b0�\u0010��\u0017׾8��#\u0002���H�\u0007�N�\u0002\u0006E\u001d�ќ^��\u0018���"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "THISPASSWORD.ourfirsthintisyourlastcommand",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "<Ң����1\u000b���q�3�T �7�wv���\u0013bA|�ީa|ʗ\"�f�$�\u001a�_\u0013\u0014J�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "echo -n 'followthewhiterabbit' | sha256sum",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��`s�P\\CN3\u0001˯�~\u000e��q3�hxx)\u001c�b�va�%V\r�T\u0011�8�\"����WX\u001e"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "yellowblueprimes.101.theoneciaobellao.yinyang",
+      "racha": 8,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�{\u0019}\f�O1���\u000e��N�+v\u001cz��޸>fn^X��Q�~\u000fRT�l~����Y�\u0012!�\u001c"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "yellowblueprimesmatrixsumlistciaobellao555210",
+      "racha": 9,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "k_2yF]���u�-\n���ڰ�\u0001���ٛ\r��nZ\\\u001a�*>�\u001c��~k�7�Vz�0"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "yellowblueprimes101reinsertingtheprimebasics3079",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "R�ԓD�\u000b�������C&L{uEC�'|���i����\u0014]��\u000e|��\u000ff�\u0011���}�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "thispassword_ourfirsthintisyourlastcommand_anstoo",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u001e^[@�&>�*�Pbn�JE�F\u0001\u0011�k�2\u0002��*N�Ι\u001et��.�t�\r\u0010�o)��[\u0017"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "yellowblueprimes 101 lastwordsbeforearchichoice 555210",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "u�qDԕ%w\u0000<�\t�Ie�W\u0013���8Zp��\u001aB8\u00069`V-�[sp\t\u0000tm3�{む\u0013N"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "yellowblueprimes 101 lastwordsbeforearchichoice yinyang",
+      "racha": 9,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "pno$\u0013��Y�$5Υ'�3\u0004̌ō?b�\u001f9�7����<\u0010����f\\$%�f�V\u0001��Q"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "yellowblueprimes matrixsumlist theoneciaobellao yinyang",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0006TqNUJV�{\u0010\u00155H�9B_�k�$�Eo\u001c\n�%���] ճ˙Y$�A\u0000�+h�\u0011\u0001-"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "yellowblueprimes matrixsumlist theoneciaobellao yinyang",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": ">���\u001dYj\t(�-�l�Il\u0017��/�[7~1ޚͩ2�2�+\u0012���]�J$�b��\u0002��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "d4fba09b856cc0aa0f2b643f7d9ca20d309dc89b5e562f1229809c51f1e20dcc",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���%u?�\u0014��.R\u001cĞ���Df��i�*�\u000b�\r��̳\u0003`wG .�\u000b��H\u0001�Hj�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "yellowblueprimes6108766549978798108108736759668primebasicsyinyang",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�!�'x�\u000bI\u0002|�\"A���=\u000b�\u000bC�;-X��q��n-d�7s\u001d��\"�VJ�\u00120�/\u000f�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "candidato": "shabef theflowerblossomsthroughwhatseemstobeaconcretesurface anstoo",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�ώ4�0\t�� \u0017�\u0007\b���c���Spx���ъ\u000b\t�s�f�v�Y��@�\t%\n4�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "anstooourfirsthintisyourlastcommandthispasswordlastwordsbeforearchichoicefaedmatrixsumlistdbbi",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0011G���݋ͪ:Èe\u0018��n\be\u001b�\n��N\u0010wVط\u001b�����,>�\u0010���o��(�\u0002s"
+    }
+  ],
+  "hits_secp": []
+}

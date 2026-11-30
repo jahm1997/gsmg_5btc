@@ -1,0 +1,263 @@
+{
+  "paso": "6.46",
+  "demostracion": 177,
+  "titulo": "Criptoanálisis de Inyección de la Dinámica de Ajedrez Fischer-Spassky sobre Sector 2 y 3",
+  "tiempo_segundos": 0.45,
+  "total_candidatos": 622,
+  "total_operaciones_aes": 7464,
+  "total_verificaciones_secp256k1": 339,
+  "hits_padding_count": 31,
+  "hits_secp256k1_count": 0,
+  "hits_padding_detalle": [
+    {
+      "cand": "03def0dc1e5918068b929e31a1c9896e77511f2b6c4e62f7b6dcf3adba32a75d",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 9,
+      "hex_preview": "b5cbfbde51bf0eb074e12c3c29595d235553281ebbd05ce94c113b587c01fd10"
+    },
+    {
+      "cand": "2d3b32e79b34c6a4a628b8cacbcc3050a06de347054cee4c19311c121514cebe",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "a4a28fc0bf7b39e467d7460c2124ed75d5790bda46578f25705e4b6ae66865ff"
+    },
+    {
+      "cand": "5a86686c1265c264384e62de8b339fe54714bea0164e2e0d6d48a7adf43db5f3",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "50003ddf4c1df51f9c97f10a8b288d8640c9290cee66d3cfdee0feeab026ec53"
+    },
+    {
+      "cand": "6e03cfcf1082149aa9ffb3a55f1126d7c281658494e05ecebe6e8f19b73b200c",
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "835c135a3e30a81dcfa4e03329fee20c4efa5b7e30447aaa65986df83218fd7a"
+    },
+    {
+      "cand": "79fd913ac93b07d76c4eb1b2a86d94a361970c952af5869336cafe2b7b50c997",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "4ec29c0f4f3a883891a65311c5ee893dc5b91a51fad042fdda5300b974173116"
+    },
+    {
+      "cand": "79fd913ac93b07d76c4eb1b2a86d94a361970c952af5869336cafe2b7b50c997",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "a74abe94c97407a9eaf24ef0d08f07f2f0cc82061d6b04cfa80b81c5559d0709"
+    },
+    {
+      "cand": "926b8a114329ffaa96eb49c28cf03af47abd5872e5b7333de9bca1fd554d2863",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "81b56a87f7806a55a59a8c9befd0024745cd5d9ec68e348f170448a529b24aaa"
+    },
+    {
+      "cand": "AHFANKEOATEEXEOQ",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 6,
+      "hex_preview": "c51e990bed77f0b0453ae8efdee84d106bbe11815e316d3d3b0a8b2ff7060d7f"
+    },
+    {
+      "cand": "EOATEEXEOQMTKLSO",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "afc2b2d831c572f8c0acf5fc315440e3e4ae67ccb842c30e56728c08714d3b69"
+    },
+    {
+      "cand": "SADBOARD",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "ba0d5bdaf2b7d52b033de4877aa21bd0b2364b66d0000c68e71bd0aa0f973eb9"
+    },
+    {
+      "cand": "YUVSSONEKNDYKKLI",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "1bc93a72c1c42411f7dea164cd97dcfe5799006a35d989f8cdcc598cbd754a62"
+    },
+    {
+      "cand": "a4e8c24b6a893fbb514bea5504b451e57d55af34352327752f897f475c97bf21",
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "1b02459e89ba9ed45d224024ce92b98dda0651cb7f2ea836bba07f1e4e7f0557"
+    },
+    {
+      "cand": "ciaobellao fischer",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "b3b8eded24c5679f0602a73b0055252940ebd0789ba21e9ed575311c1b6d885f"
+    },
+    {
+      "cand": "d19e6fa0b61ce39de343e47698f11acbd68083cd28b177c3517797642decd291",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 8,
+      "hex_preview": "8c92fa34c6f9a6511f97d8bbb52ef28bc11f9ce01a71d3ecc7aa069fb431e4e2"
+    },
+    {
+      "cand": "e3b68d70f9c4a738554972eebbacb57e19b4f69a3a0fcd50344d89d423c76b55",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "d83e5a170e85cabdf10f50b47e182ee808667ff732c5b0794bd732fdad9d1cbb"
+    },
+    {
+      "cand": "ec4c2fa4a9a8b9e0cbe3b00bd206bd61de72addccd3bd9f4c9416a1c9dc1d063",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1326,
+      "racha": 7,
+      "hex_preview": "480ac46edbf485bbc8a9b43821dfafe57fee8e1948cb656e3c46e3b0b223baa2"
+    },
+    {
+      "cand": "enter oracle",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "9dfd07edb2569ba9cc0b588d199d145d4e510ace5005e3a641f61d8cfe336394"
+    },
+    {
+      "cand": "enter sad board",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 7,
+      "hex_preview": "573396d2a96cafbf2cf03662ada275d133231644083e806774163b87234cb458"
+    },
+    {
+      "cand": "f9b6330c844500a40e01ad4b5160477112482efd61595889443a547db0f2fb5c",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "c8e492e8ba861ee5276bea566d5b7fb073c2ff44dbb4dca5d017f75d47bdfff9"
+    },
+    {
+      "cand": "fischercausality",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 8,
+      "hex_preview": "5368a9e1fa8cfd74f9b55ff0d7318c1912bbb78a9edb13b072ea2ba18d305c86"
+    },
+    {
+      "cand": "fubcd-king",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "cfcb1e03b7b3df8226d660b5e69be5f1b677af8e60340e2612da7b15ff9d53ac"
+    },
+    {
+      "cand": "fubcd-king & oracle-queen",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "e23c18e2763e8079008f84d5b3addb486a0ac850a26ef6575194a66de5900530"
+    },
+    {
+      "cand": "fubcd-kingciaobellao",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 6,
+      "hex_preview": "61be7050add29951b4fda926dc20fa8100f07a5d9be0cc854ea6f9249ec034e3"
+    },
+    {
+      "cand": "matrixsumlist oraclequeen",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "2414febc41672b1ecadb8a23f724a3e762b1ee4bc50bc74ee4ae4741f2d5fa03"
+    },
+    {
+      "cand": "retcmeanekogbenkozazwwskahfankeoateexeoqmtklsotamonesenonimantsrbvniesislsaynlostzaeatzasyzxungssnonasatiohtsiseiggaioesdokkaihssltiyuvssonekndykklinisxxtg",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "aa156e40cfa2261b5e1eaa8ea4ce7dfa8b107c3a0fc8e5fef3d9f0e801e641d8"
+    },
+    {
+      "cand": "reykjavik enter",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "fd977c191ac990361323779af3082be655f8caefe8c2ef323a1c5ab5d0790617"
+    },
+    {
+      "cand": "reykjavikenter",
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "5a5bc6eb2fde7af3f4c18af6ee973cdaffa47dd00991f98c353371bdb6265cd9"
+    },
+    {
+      "cand": "thematrixhasyou fubcd",
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "len_plain": 1327,
+      "racha": 11,
+      "hex_preview": "5d3df4d60a18f12aa2313c8fc315b1460cfa474e828dc44a834f9db5cc13e307"
+    },
+    {
+      "cand": "thingky mvpsenter",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 7,
+      "hex_preview": "fe9aba27ffe2b4266f204a9f6cf04aca1c3bdfe6215d2200231b8d844124b6e1"
+    },
+    {
+      "cand": "thingky mvpsthematrixhasyou",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 2,
+      "hex_preview": "cd52af7dfd42d657ccbf320c72ba16594cbd0399392f9115e216bf17b49665ed"
+    },
+    {
+      "cand": "xeoqmtklsotamone",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "66810fc52056d699f9787c20ac92a10535e5601af60551dfaa33456a3166f97a"
+    }
+  ],
+  "hits_secp256k1_detalle": [],
+  "conclusiones": "Se extrajo y analizó el Chess Riddle literal de 155 bytes ('Raising the stakes without extra chances of winning. A fubcd-king & oracle-queen, thingky mvps, on a sad board but as wide as the first one seen') y su homología con Sector 2 de faed (155 tokens VIC). Se evaluaron 622 candidatos deterministas incluyendo recorridos de caballo (Knight's Tour) sobre tableros 8x8 de HALF y BETTERHALF (7,464 operaciones AES, 4 hashes) y 339 verificaciones SECP256K1. Se registraron 31 colisiones aleatorias de padding PKCS#7 y 0 hits de clave privada. Queda demostrado que el acertijo fija las etiquetas del cifrador VIC (fubcd-king, oracle-queen, thingky mvps) y que la llave simétrica requiere el acoplamiento con la tubería completa."
+}

@@ -1,0 +1,11 @@
+{
+  "exp_id": 602,
+  "script": "exp602_dbbi_7x9_tokens_y_pares_sincronizados.py",
+  "total_candidatos": 8,
+  "total_evaluaciones": 48,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

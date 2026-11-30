@@ -1,0 +1,16 @@
+{
+  "paso": "4.65",
+  "descripcion": "Criptoan\u00e1lisis de M\u00e1scaras Posicionales Romanas (7+0+19=26), VIDIVMC, 14 No-Romanos y Proyecciones",
+  "total_candidatos_base": 2260,
+  "total_evaluaciones_openssl": 67800,
+  "total_evaluaciones_secp": 2461,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 6.83
+}

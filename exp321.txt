@@ -1,0 +1,18 @@
+==============================================================================
+C1 - los 3 candados resueltos
+==============================================================================
+  [OK] fase 2           ['ENTROPIA=4.91<7.52', 'BYTES_DISTINTOS=70<213', 'RACHA=648']
+  [OK] fase 3           ['ENTROPIA=6.06<7.93', 'BYTES_DISTINTOS=74<256', 'RACHA=4090']
+  [OK] fase 3.2 MIXTO   ['ENTROPIA=5.78<7.88', 'BYTES_DISTINTOS=93<255', 'RACHA=447']
+
+C2 - control de IMAGEN: bitmap 32x32 de dos colores -> ['ENTROPIA=0.97<7.71', 'BYTES_DISTINTOS=2<239']
+
+  msl 31 formas x ybp 19 = 5208 candidatos (receta de TRES)
+
+==============================================================================
+BARRIDO con oraculo NO-TEXTO
+==============================================================================
+  descifrados: 124992 | padding-ok: 484 (esperados ~488)
+  control IMAGEN visto: True
+  ACIERTOS REALES: 0
+  3.2s

@@ -1,0 +1,16 @@
+{
+  "paso": "4.44",
+  "descripcion": "Criptoan\u00e1lisis Diferencial Seccional 436 <-> 436 (faed vs p32_trail) y Acoplamiento de Bloques de 64",
+  "total_candidatos_base": 6209,
+  "total_evaluaciones_openssl": 62090,
+  "total_evaluaciones_secp": 260890,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 166.6
+}

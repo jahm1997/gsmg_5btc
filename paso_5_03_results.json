@@ -1,0 +1,47 @@
+{
+  "paso": "5.03",
+  "descripcion": "El Puente Tetragemino Yin-Yang (3,040 - 1,650 = 1,390 == sum(faed_nocdi[176:570])), Salto 130 = 10 x 13 y Ventana Decenal tail_64[42:52]",
+  "total_candidatos_base": 971,
+  "total_evaluaciones_openssl": 11238,
+  "total_evaluaciones_secp": 1748,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "puente_tetragemino": {
+    "yin_doble_xxmd": 3040,
+    "yang_dlcm": 1650,
+    "diferencia": 1390,
+    "sum_faed_nocdi_post": 1390,
+    "chars_faed_nocdi_post": 261,
+    "salto_modular": 130,
+    "salto_agda": "130 = 10 * 13 (13 = sum('agda'))",
+    "coordenada_triada": "176 - 130 = 46 == 23 + 16 + 7"
+  },
+  "ventana_decenal_desk": {
+    "desk_window_10": "XYDESKUOBX",
+    "desk_estructura": "XY (2B) + DESK (4B) + UOBX (4B)",
+    "m91_window_10": "HEYALSONEE",
+    "m91_estructura": "HE (2B) + YALS (4B) + ONEE (4B)",
+    "pasos_yang_10": [
+      7,
+      2,
+      2,
+      5,
+      1,
+      7,
+      7,
+      1,
+      1,
+      7
+    ],
+    "suma_pasos_yang": 40,
+    "suf_norom_10": "UOBAJQTSGA",
+    "m91_norom_10": "ONEFSOLIVE"
+  },
+  "tiempo_segundos": 1.18
+}

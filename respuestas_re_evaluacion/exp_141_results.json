@@ -1,0 +1,10 @@
+{
+  "exp_id": 141,
+  "script_original": "experimento_141_raw_key_iv_48bytes_dbbi + basin_hopping",
+  "total_candidatos": 4,
+  "total_evaluaciones": 72,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

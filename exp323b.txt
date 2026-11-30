@@ -1,0 +1,15 @@
+oraculo y 11 KDF importados del Exp 323
+
+  msl 155 · ybp 53 · seps 6
+  candidatos totales: 112572
+candidatos: 112572 | KDF: 11 | dianas: 4
+  ...20000/112572 28s
+  ...40000/112572 50s
+  ...60000/112572 70s
+  ...80000/112572 90s
+  ...100000/112572 110s
+
+  descifrados: 9906336 | padding-ok: 38826 (esperados ~38697)
+  control RAW visto: True
+  ACIERTOS REALES: 0
+  123s

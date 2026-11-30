@@ -1,0 +1,62 @@
+[
+  {
+    "id": "YBP-1",
+    "tipo": "Suma de Primos (Yellow + Blue)",
+    "valor": "210555",
+    "detalle": "Yang(210) + Yin(555) = 210555 (Suma total = 765)"
+  },
+  {
+    "id": "YBP-1-REV",
+    "tipo": "Suma de Primos (Blue + Yellow)",
+    "valor": "555210",
+    "detalle": "Yin(555) + Yang(210) = 555210"
+  },
+  {
+    "id": "YBP-2",
+    "tipo": "Suma de Valores SalPhaseIon (Yellow + Blue)",
+    "valor": "2669",
+    "detalle": "Yang(26) + Yin(69) = 2669 (Suma total = 95)"
+  },
+  {
+    "id": "YBP-2-REV",
+    "tipo": "Suma de Valores SalPhaseIon (Blue + Yellow)",
+    "valor": "6926",
+    "detalle": "Yin(69) + Yang(26) = 6926"
+  },
+  {
+    "id": "YBP-3",
+    "tipo": "Punteros de Color (Yellow + Blue)",
+    "valor": "4582",
+    "detalle": "Puntero Amarillo(45) + Puntero Azul(82) = 4582"
+  },
+  {
+    "id": "YBP-3-REV",
+    "tipo": "Punteros de Color (Blue + Yellow)",
+    "valor": "8245",
+    "detalle": "Puntero Azul(82) + Puntero Amarillo(45) = 8245"
+  },
+  {
+    "id": "YBP-4",
+    "tipo": "Cadena Literal de Letras (Yellow + Blue)",
+    "valor": "bgfceabbaebhhffcci",
+    "detalle": "bgfcea + bbaebhhffcci = bgfceabbaebhhffcci"
+  },
+  {
+    "id": "YBP-4-REV",
+    "tipo": "Cadena Literal de Letras (Blue + Yellow)",
+    "valor": "bbaebhhffccibgfcea",
+    "detalle": "bbaebhhffcci + bgfcea = bbaebhhffccibgfcea"
+  },
+  {
+    "id": "YBP-5",
+    "tipo": "G\u00e9nesis Primos Puros (F\u00f3rmula 6)",
+    "valor": "51923711131723",
+    "detalle": "Amarillo [5, 19] + Azul [2, 3, 7, 11, 13, 17, 23]"
+  },
+  {
+    "id": "YBP-6",
+    "tipo": "Factor Sagrado Universal",
+    "valor": "765",
+    "detalle": "45 * 17 = 765 (Suma total de los 18 primos supervivientes)"
+  }
+]

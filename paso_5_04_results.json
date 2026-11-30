@@ -1,0 +1,44 @@
+{
+  "paso": "5.04",
+  "descripcion": "La Ventana dbbi 'ecbedcibfb', la Triada 8 + 14 + 19 = 41 (pi(41)=13) y la Matriz 9x29 de faed_nocdi (261 = 9x29)",
+  "total_candidatos_base": 757,
+  "total_evaluaciones_openssl": 8808,
+  "total_evaluaciones_secp": 1262,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "ventana_dbbi": {
+    "dbbi_win_10": "ecbedcibfb",
+    "prefijo_ec": {
+      "chars": "ec",
+      "valor": 8
+    },
+    "centro_bedc": {
+      "chars": "bedc",
+      "valor": 14
+    },
+    "sufijo_ibfb": {
+      "chars": "ibfb",
+      "valor": 19
+    },
+    "suma_total": 41,
+    "primo_asociado": 41,
+    "pi_41": 13,
+    "sum_agda": 13
+  },
+  "matriz_faed_nocdi_9x29": {
+    "total_chars": 261,
+    "filas": 9,
+    "columnas": 29,
+    "suma_1390": 1390,
+    "chars_ceros_cfob": 63,
+    "chars_no_nulos": 198,
+    "cadena_ceros_63": "baaeefgffefebgggaehhghffghegffhbhgghgfggfheheehhegbbbegfbhhhbah"
+  },
+  "tiempo_segundos": 1.25
+}

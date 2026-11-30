@@ -1,0 +1,101 @@
+==============================================================================================
+=== [0] CONTROLS & ABLATIONS (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447 | VIC149->M91(91)
+  [CTRL 2 PASS] ct_salphaseion.txt vs ct_p32_trailing.txt IDENTICAL? False
+    Base64 (128B each): identical=15/128 at [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 27, 30, 63, 69, 124] (both have b64[63]='z': z==z)
+    Decoded (96B each): identical=9/96 at [0, 1, 2, 3, 4, 5, 6, 7, 20] | diff=87/96 bytes
+    Salts: salph=3ab585348552415d vs p32t=b45a5e3d827593ca | Hamming=344/768 bits (payload=309/640)
+    Payload entropies: salph=5.9719 | p32t=5.9281
+  [ABL 1 PASS] MC 1,000x shuffles of dbbi(91) under (b,e): u<=16 count=10/1000 (p=0.0100), (n==63 & u<=16)=1/1000 (p=0.0010) | u min/mean/max=16/20.483/25 | dist=[(16, 10), (17, 28), (18, 70), (19, 168), (20, 225), (21, 238), (22, 141), (23, 92), (24, 21), (25, 7)]
+    MC 1,000x under (g,i): u<=16 count=761/1000 (p=0.7610), min/mean/max=12/15.655/20
+
+==============================================================================================
+=== [1] ANATOMY OF THE 16 UNIQUE TOKENS OF `dbbi[::-1]` (63 TOKENS) ===
+==============================================================================================
+  dbbi     (91): dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbfbeeggecbedcibfbffgigbeeeabe
+  dbbi_rev (91): ebaeeebgigffbfbicdebceggeebfbgcccfbbdcffebhdfbabfhhbehhegbbebegeggebhiebebahibgebcchbfbibbd
+  63 tokens of dbbi[::-1] (index:token):
+    00:eb 01:a  02:ee 03:eb 04:g  05:i  06:g  07:f  08:f  09:bf 10:bi 11:c  12:d  13:eb 14:c  15:eg
+    16:g  17:ee 18:bf 19:bg 20:c  21:c  22:c  23:f  24:bb 25:d  26:c  27:f  28:f  29:eb 30:h  31:d 
+    32:f  33:ba 34:bf 35:h  36:h  37:be 38:h  39:h  40:eg 41:bb 42:eb 43:eg 44:eg 45:g  46:eb 47:h 
+    48:i  49:eb 50:eb 51:a  52:h  53:i  54:bg 55:eb 56:c  57:c  58:h  59:bf 60:bi 61:bb 62:d 
+
+  16 unique tokens (7 singles ['a', 'c', 'd', 'f', 'g', 'h', 'i'] + 9 doubles [6 b* + 3 e*]):
+    a:2, ba:1, bb:3, be:1, bf:4, bg:2, bi:2, c:8, d:4, eb:9, ee:2, eg:4, f:6, g:4, h:8, i:3
+    Singles total=35/63 | Doubles total=28/63 (b*=13, e*=15)
+    Tokens vanished from forward (u=19 -> 16): ['bh', 'ec', 'eh'] (subset rev<=fwd? True)
+    Why they vanished: reversing dbbi shifts greedy pairing parity across `b/e` runs:
+      - fwd `bh` (dbbi[6:8]='bh') splits in rev into `*b + h` (`h` rises 6->8);
+      - fwd `eh` (dbbi[35:37]='eh') splits in rev into `*e + h` (`h` rises 6->8);
+      - fwd `ec` (dbbi[69:71]='ec') splits in rev into `*e + c` (`c` rises 7->8);
+      - `be`(fwd=9)->`eb`(rev=9), `eb`(fwd=3)->`be`(rev=1), and `dbbi` starts with `'d'` so rev ends in `'d'`, keeping standalone `'b'`=0 and `'e'`=0.
+    All escape pairs with u<=16 on dbbi[::-1]: [(63, 16, '(b,e)'), (67, 14, '(e,f)'), (69, 15, '(a,b)'), (70, 15, '(c,e)'), (70, 16, '(e,h)'), (71, 15, '(e,g)'), (71, 15, '(e,i)'), (73, 14, '(a,e)'), (73, 15, '(d,e)'), (75, 16, '(f,g)'), (77, 14, '(f,h)'), (78, 14, '(f,i)'), (78, 15, '(c,f)'), (79, 15, '(c,h)'), (79, 16, '(g,i)'), (80, 13, '(a,f)'), (80, 16, '(a,g)'), (81, 14, '(c,i)'), (81, 14, '(d,f)'), (82, 14, '(a,c)'), (82, 14, '(h,i)'), (83, 14, '(a,h)'), (83, 14, '(a,i)'), (83, 14, '(d,h)'), (83, 15, '(d,i)'), (84, 14, '(c,d)'), (85, 14, '(a,d)')] (ONLY (b,e) gives n=63, u=16!)
+
+  Grid 9x7 of 63 tokens (colIC=0.0556, rowIC=0.1111, globalIC=0.0722):
+    r0: eb a  ee eb g  i  g 
+    r1: f  f  bf bi c  d  eb
+    r2: c  eg g  ee bf bg c 
+    r3: c  c  f  bb d  c  f 
+    r4: f  eb h  d  f  ba bf
+    r5: h  h  be h  h  eg bb
+    r6: eb eg eg g  eb h  i 
+    r7: eb eb a  h  i  bg eb
+    r8: c  c  h  bf bi bb d 
+
+  Grid 7x9 of 63 tokens (colIC=0.0529, rowIC=0.1032, globalIC=0.0722):
+    r0: eb a  ee eb g  i  g  f  f 
+    r1: bf bi c  d  eb c  eg g  ee
+    r2: bf bg c  c  c  f  bb d  c 
+    r3: f  f  eb h  d  f  ba bf h 
+    r4: h  be h  h  eg bb eb eg eg
+    r5: g  eb h  i  eb eb a  h  i 
+    r6: bg eb c  c  h  bf bi bb d 
+
+  7x13 Wall & Boundary Anatomy (63 tokens):
+    Tokens strictly inside C04/C06/C10 (len=1 walls): [(1, 'a', [(6, 10)]), (5, 'i', [(6, 4)]), (22, 'c', [(4, 6)]), (39, 'h', [(2, 10)])] | Touching walls: 21/63
+    Boundary tokens: idx 0='eb' (dbbi[89:91]='be'), idx 62='d' (dbbi[0]='d') | Unique-count=1 tokens: [(33, 'ba'), (37, 'be')]
+    Contrast LTR left-absorbing on fwd dbbi: n=63, u=21 (vs RTL suffix n=63, u=16)
+    63 nibbles + 1 leading/trailing nibble = 64 hex chars (32B = 256 bits) | Drop 1 token = 62 nibbles (31B = 248 bits)
+
+==============================================================================================
+=== [2] DETERMINISTIC BIJECTIONS `u16 -> 0..f` (63 -> 64 HEX / 32 BYTES) ===
+==============================================================================================
+  Mappings generated: 62 (62 unique H63 strings)
+    lex                      -> H63=90a9dfdcc467897bda45777c287cc9e8c14ee3eeb29bbd9ef990ef5977e4628
+    lex_inv                  -> H63=6f5620233b98768425ba8883d78336173eb11c114d644261066f10a6881b9d7
+    len_s06_d7f              -> H63=d0ed46433ac12d1f4eab111382133d5237a55955f8dff4d56dd056bd115ac82
+    len_s06_d7f_inv          -> H63=2f12b9bcc53ed2e0b154eeec7decc2adc85aa6aa07200b2a922fa942eea537d
+    len_d08_s9f              -> H63=6976dfdcc35ab6a8d734aaac1bacc6ebc03ee2ee81688d6ef669ef46aae351b
+    len_d08_s9f_inv          -> H63=968920233ca5495728cb5553e45339143fc11d117e977291099610b9551cae4
+    len_s17_d08f             -> H63=d1ed57544ac23d2f5eab222483244d6340a66966f8dff5d67dd167bd226ac83
+    len_s17_d08f_inv         -> H63=2e12a8abb53dc2d0a154dddb7cdbb29cbf59969907200a29822e9842dd9537c
+  Evaluated: 1984 padded H64 (pre/suf 0..f), 3906 31B drop-1 trims, 12648 SECP256K1 checks
+  Notable ASCII (>=80% or run>=8) in 32B/31B decodes: 356 | Top 3=[('84.4%', 16, 'algmod16_sum_08:ins0@35', b'P\x85heV\x925*hg"%#%UsQ`wWz%\xaae'), ('84.4%', 16, 'algmod16_sum_08:ins0@37', b'P\x85heV\x925*hg"%#%UsQgpWz%\xaae'), ('84.4%', 16, 'algmod16_sum_08:ins0@39', b'P\x85heV\x925*hg"%#%UsQgupz%\xaae')]
+
+==============================================================================================
+=== [3] REVERSE `(b,e)` & `(g,i)` ON `dbbi[::-1]`, `clean70[::-1]`, `faed[::-1]`, `S661[::-1]` ===
+==============================================================================================
+  (b,e) c70_canon_rev : n= 53 u=17 | in_u16= 47 | extra= 6 ['bd', 'ea', 'ec', 'eh']
+  (b,e) c70_4610_rev  : n= 50 u=18 | in_u16= 44 | extra= 6 ['bc', 'bd', 'ec', 'eh']
+  (b,e) faed_rev      : n=469 u=25 | in_u16=421 | extra=48 ['bc', 'bd', 'bh', 'ea', 'ec', 'ed', 'ef', 'eh', 'ei']
+  (b,e) S661_rev      : n=532 u=25 | in_u16=484 | extra=48 ['bc', 'bd', 'bh', 'ea', 'ec', 'ed', 'ef', 'eh', 'ei']
+
+  (g,i) dbbi_rev: n=79 u=16 singles=['a', 'b', 'c', 'd', 'e', 'f', 'h'] doubles=['gb', 'gc', 'ge', 'gf', 'gg', 'gi', 'ib', 'ic', 'ie']
+  (g,i) dbbi_rev      : n= 79 u=16 | in_u16_gi= 79/ 79
+  (g,i) c70_canon_rev : n= 58 u=15 | in_u16_gi= 58/ 58
+  (g,i) c70_4610_rev  : n= 60 u=13 | in_u16_gi= 60/ 60
+  (g,i) faed_rev      : n=436 u=25 | in_u16_gi=374/436
+  (g,i) S661_rev      : n=515 u=25 | in_u16_gi=453/515
+  Section [3] hex streams processed: 144 | Unique passphrases so far: 5671
+
+==============================================================================================
+=== [4] CRYPTOGRAPHIC ORACLE (`gsmg_oracle.py`) & SECP256K1 SUMMARY ===
+==============================================================================================
+  Unique passphrases: 5671 | Targets: ['ct_salphaseion.txt', 'ct_p32_trailing.txt', 'ct_cosmic.txt'] x (sha256, md5) -> 34026 AES evals
+  Oracle completed in 46.42s | AES Hits=0 | SECP256K1 Hits=0 | Notable ASCII=466
+  Top 5 ASCII buffers: [('88.0%', 12, 'be:c70_4610_rev:xor_08', b'P&UC6f\x04b%"U3PWurR&8\x00xv\'X\x03'), ('88.0%', 12, 'be:c70_4610_rev:xor_08:revB', b'\x03X\'vx\x008&RruWP3U"%b\x04f6CU&P'), ('84.4%', 16, 'algmod16_sum_08:ins0@35', b'P\x85heV\x925*hg"%#%UsQ`wWz%\xaaexU\x07\x87'), ('84.4%', 16, 'algmod16_sum_08:ins0@37', b'P\x85heV\x925*hg"%#%UsQgpWz%\xaaexU\x07\x87'), ('84.4%', 16, 'algmod16_sum_08:ins0@39', b'P\x85heV\x925*hg"%#%UsQgupz%\xaaexU\x07\x87')]
+
+==============================================================================================
+EXP 593 FINISHED in 54.80s | Passphrases=5671 | Evals=34026 (46.42s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

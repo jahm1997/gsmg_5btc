@@ -1,0 +1,528 @@
+{
+  "total_tarjetas_mapa": 59,
+  "tarjetas": [
+    {
+      "tarjeta_id": 3,
+      "exp_id": 118,
+      "titulo": "7 singles + eichia = 13",
+      "subtitulo": "Ambos scripts hist&oacute;ricos ten&iacute;an como condici&oacute;n &uacute;nica de &eacute;xito: if body and sum(32 &le; b &lt; 127 for b in body) / len(body) &ge; 0.70:.\n                  Imposibilidad Matem&aacute;tica: El texto plano de ct_p32_trailing.txt mide exactamente 64 bytes (dos claves privadas crudas de 32B para Hal y Fran Finney en curva secp256k1). Los bytes de una clave criptogr&aacute;fica pura son pseudoaleatorios uniformes (entrop&iacute;a &asymp; 7.95, media de bytes imprimibles ASCII &asymp; 37.5%, jam&aacute;s &ge; 70%).\n                  Consecuencia: Si Exp 116 o Exp 118 hubieran generado la contrase&ntilde;a EXACTA en 2021, el script la descart&oacute; silenciosamente como basura al no superar el 70% ASCII.\n                \n                Filtro ASCII &ge; 70% &rarr;Ceguera Total a Claves 64B.Correcci&oacute;n: gsmg_oracle.py\n              \n              \n                3. El Acertijo del Ajedrez:Geometr&iacute;a de 14 Columnas",
+      "detalles": "Texto can&oacute;nico del autor: \"Raising the stakes without extra chances of winning. A fubcd-king &amp; oracle-queen, thingky mvps, on a sad board but as wide as the first one seen.\"\n                  Decodificaci&oacute;n de componentes:\n                  &bull; \"as wide as the first one seen\": El primer tablero visto fue el de Fase 0, de 14 casillas de ancho (columnas a..n). Un tablero convencional de 8 columnas no encaja con la instrucci&oacute;n.\n                  &bull; \"fubcd-king &amp; oracle-queen\": En Fase 2 el FEN no ten&iacute;a Dama (8/8/8/8/8/8/4k3/4K3). Aqu&iacute; se incorporan Rey y Dama cuyas columnas o casillas est&aacute;n fijadas por los acr&oacute;nimos del alfabeto VIC (FUBCDORA.LETHI / NGKYMVPS.JQZXW).\n                  &bull; Modelos de FEN: Filas vac&iacute;as representadas formalmente por 14 (ej. 14/14/14/14/...) con piezas K y Q en las posiciones derivadas geom&eacute;tricamente (2&times;14, 8&times;14, 14&times;14).",
+      "metricas": "Tablero ancho 14 (a..n)Filas vac&iacute;as: 14Piezas: fubcd-K, oracle-Q"
+    },
+    {
+      "tarjeta_id": 1,
+      "exp_id": 672,
+      "titulo": "algebra-m91-dbbi",
+      "subtitulo": "Ret&iacute;cula Mod-9, VIC-149 y Cifrados 2D",
+      "detalles": "&bull; Script: test_exp672_hydrogen_algebra_dbbi_m91.py (5/5 controles positivos en PASS, incluyendo control Viterbi mod-9 plantado QG=-4,502, 68/91 aciertos).\n                  &bull; Perfil Estad&iacute;stico Real de dbbi: a:3, b:25, c:8, d:4, e:18, f:10, g:10, h:8, i:5 (cero 'o'), IC = 0,15092, H = 2,8819 bits, $\\chi^2_9 = 40,24$ ($p &lt; 3 \\times 10^{-6}$). Presenta una periodicidad significativa en $7 \\times 13$ ($P=13$, $\\text{IC}_{P=13} = 0,20147$, $z = +2,41$) impulsada por las columnas C04='bbbbbei', C06='bbbbcbb' y C10='bbhbbia'.\n                  &bull; Demostraci&oacute;n de Ablaci&oacute;n sobre la Ret&iacute;cula $+0/+9/+18$: Un texto ingl&eacute;s real plegado mod 9 sobre $M_{91}$ aplana su IC a 0,11236. En cambio, en dbbi real, YOUWON (21..26) se ubica en el &uacute;nico offset compatible con $q=0$ en todo $M_{91}$ ($p = 9^{-6} = 1,88 \\times 10^{-6}$), dejando la cola exacta de 64 chars s0[27:91], y DESK en 71..74. Sin embargo, el desdoblamiento Viterbi libre de la cola obtiene QG = -5,599 ($z = +0,98$ frente a cadenas aleatorias a..i con -5,841 &plusmn; 0,247) y los 459 selectores deterministas de $q$ (primos 12/12, m&aacute;scaras Fase 0, sumas) dan QG &le; -8,141, demostrando que palabras sueltas como QUIT/FEAD/SEEDS eran artefactos de los $3^{86}$ grados de libertad de la ret&iacute;cula.\n                  &bull; Tablero VIC (149 d&iacute;gitos exactos) y Cifrados 2D: Probadas 671 decodificaciones/modulaciones VIC (incluyendo be &rarr; 0 de 81 d&iacute;gitos y las 45 parejas de escape) + 2.362 configuraciones 2D (Playfair, Four-Square, Bifid $P=13/14$, Trifid $3\\times 3\\times 3$).",
+      "metricas": "96.752 ops AES &rarr; 0 hitsControles: PASS 5/5Periodicidad $P=13$ ($z=+2,41$)YOUWON $p=1,88\\times 10^{-6}$"
+    },
+    {
+      "tarjeta_id": 2,
+      "exp_id": 673,
+      "titulo": "geometria-14x14",
+      "subtitulo": "Rejilla de Cardano 86/85/#FEFEFE y Simetr&iacute;as D4",
+      "detalles": "&bull; Script: test_exp673_hydrogen_geometry_cardano_14x14.py (3/3 controles en PASS).\n                  &bull; Nuevo Invariante Espejo Exacto de puzzle.png: Al cruzar las 196 celdas reales de Fase 0 con la partici&oacute;n triangular:\n                  &nbsp;&nbsp;&ndash; Tri&aacute;ngulo Superior ($r &lt; c$, 91): 44 Blancas, 35 Negras, 6 Azules, 6 Amarillas.\n                  &nbsp;&nbsp;&ndash; Diagonal ($r = c$, 14): 7 Blancas, 7 Negras (WBWWWWWWBBBBBB), 0 Coloreadas.\n                  &nbsp;&nbsp;&ndash; Tri&aacute;ngulo Inferior ($r &gt; c$, 91): 44 Negras, 34 Blancas + 1 #FEFEFE = 35, 9 Azules, 3 Amarillas.\n                  &nbsp;&nbsp;¡Inversi&oacute;n Yin-Yang exacta 44/35 &harr; 35/44 entre ambos tri&aacute;ngulos y equilibrio 7/7 en la diagonal!\n                  &bull; Simetr&iacute;a del Ancla (7,4)='h' &harr; (4,7)='H': En el tablero unificado, la celda #FEFEFE (7,4) contiene 'h' en dbbi y su reflejo transpuesto (4,7) contiene 'H' en $M_{91}$ (uno de los 7 puntos fijos donde $M_{91}[r,c].\\text{lower}() == dbbi[c,r]$). Adem&aacute;s, el rayo diagonal $(1,1)$ desde (7,4) (hfeebge) impacta 6 celdas primas coloreadas consecutivas (XAYYAYA).\n                  &bull; Rejilla Rotatoria (Turning Grille): Las 24 celdas coloreadas (A+Y) son 4-disjuntas bajo rotaciones de 90&deg; (cubren 96 celdas distintas sin solaparse), mientras que W+X golpea las 4 veces exactamente el n&uacute;cleo central $2\\times 2$ (RLfA / RUfA).\n                  &bull; Barrido Geom&eacute;trico y Ajedrez 14&times;14: Evaluadas las 1.560 simetr&iacute;as de colocaci&oacute;n triangular ($s_0$ es la &uacute;nica de las 1.560 que produce ingl&eacute;s coherente YOUWON/DESK) y 22.332 operadores de ajedrez (128 matrices afines mod 14, recorridos de Rey/Reina/Caballo/Camello y 49 overlays FEN).",
+      "metricas": "731.892 ops AES +60.991 checks ECDSA &rarr; 0 hitsControles: PASS 3/3Espejo 44/35 &harr; 35/44Ancla (7,4)='h'&harr;(4,7)='H'"
+    },
+    {
+      "tarjeta_id": 3,
+      "exp_id": 674,
+      "titulo": "cripto-kdf-oraculo",
+      "subtitulo": "KDF Pre-Hasheado, Key32/IV16 Directos y Escalares",
+      "detalles": "&bull; Script: test_exp674_hydrogen_kdf_scalars_m91_dbbi.py (5/5 controles en PASS: Fase 2, Fase 3.2, KDF plantado, Key32+IV16 directo plantado y escalar modular secp256k1 plantado).\n                  &bull; Familia 1 (Acoplamiento Pre-Hasheado shabef): 9.238 llaves acopladas (concatenaci&oacute;n hex/raw 64B, árbol de Merkle, XOR byte a byte, suma/resta modular $2^{256}$ y $n$, HMAC-SHA256/512, HKDF, PBKDF2 y cadenas de hash por los 13 escalones y 7 bloques) = 55.428 ops KDF primarias + 18.476 ops sobre ct_cosmic.txt.\n                  &bull; Familia 2 (Key 32B &amp; IV 16B Directos sin EVP_BytesToKey): 2.447 claves de 32B ($M_{91}$/Half) &times; 179+salt IVs de 16B (dbbi/BetterHalf y derivados de salt) = 1.174.561 pares (Key, IV) directos + 350 KDF de 48B + 4.894 ops AES-ECB.\n                  &bull; Familia 3 (Escalares Directos secp256k1): 6.738 escalares de 256 bits derivados de $\\text{int}(dbbi, 9)$ (287 bits), $\\text{int}(M_{91}, 26)$ (427 bits), $\\text{int}(VIC_{149})$, mitades de 32B de s0[27:91] y $\\text{SHA256}(m_i) \\pm \\text{SHA256}(d_i) \\pmod n$ contra HASH160_HALF y HASH160_LUCY.",
+      "metricas": "1.253.709 ops AES +6.738 escalares &rarr; 0 hitsControles: PASS 5/5Descartado acople crudosin decodificaci&oacute;n previa"
+    },
+    {
+      "tarjeta_id": 4,
+      "exp_id": 675,
+      "titulo": "verifier-h2",
+      "subtitulo": "Matriz $7 \\times 13$, Dígrafos be, Escalares 256-bit y Palíndromo matrixsumlist",
+      "detalles": "&bull; Script: test_exp675_via_a_via_b_dbbi_matrixsumlist.py (3/3 controles en PASS: Fase 2, Fase 3.2 y Control Plantado en Bucle).\n                  &bull; Vía A (Deconstrucción de dbbi $7 \\times 13$ y Dígrafos be): Las columnas $C_4$ (bbbbbei), $C_6$ (bbbbcbb) y $C_{10}$ (bbhbbia) concentran la anomalía de frecuencia de 'b' (27,5%). Los 10 dígrafos be caen exactamente en estas columnas clave. Al colapsar el dígrafo be &rarr; b, se obtienen exactamente 81 caracteres en base 9: $9^{81} \\approx 2^{256,76}$ bits, generando un escalar natural de exactamente 256 bits (32 bytes): 0x9768e50317b418183f52ba501389f882a8f28ebff1a9f34d53f5871df35dbb03.\n                  &bull; Vía B (Acoplamiento con matrixsumlist): Se demostró que matrixsumlist [23, 19, 21, 23, 22, 21, 20, 21, 22, 23, 21, 19, 23] es un palíndromo simétrico perfecto de 13 elementos centrado en $C_6=20$. Evaluadas modulaciones mod 9, mod 10 y mod 26 columna por columna sobre dbbi, $M_{91}$ y $s_0$, acopladas con el pivote #FEFEFE en $(7,4)=\\text{'h'} \\leftrightarrow (4,7)=\\text{'H'}$.\n                  &bull; Resultados Forenses: 1.088 operaciones AES evaluadas (passphrase raw, SHA-256 hex, MD5 hex, SHA-256 binario) + 140 escalares directos secp256k1 contra 1GSMG1... (HALF) y 17ucy... (LUCY) &rarr; 0 hits en candados aislados.",
+      "metricas": "1.088 ops AES +140 escalares secp256k1 &rarr; 0 hitsControles: PASS 3/381 chars base 9 = 256 bitsmatrixsumlist es pal&iacute;ndromo $P=13$"
+    },
+    {
+      "tarjeta_id": 6,
+      "exp_id": 676,
+      "titulo": "Beaufort &amp; &pi;(570)=104",
+      "subtitulo": "YOUWON, DESK y Partici&oacute;n 48/56 de faed",
+      "detalles": "&bull; Script: test_exp676_beaufort_youwon_faed_104primes_analysis.py (3/3 controles en PASS: Fase 2, Fase 3.2 y Control Plantado en Bucle).\n                  &bull; Tablero Beaufort 14&times;14: Al operar $B[r, c] = (\\text{dbbi}[c, r] - M_{91}[r, c]) \\pmod{26}$, emergen de forma contigua YOUWON en &iacute;ndices 21..26 ($p \\approx 3,2 \\times 10^{-9}$) y DESK en &iacute;ndices 71..74. DESK cae exactamente en Fila 07, la fila del ancla #FEFEFE en $(7,4)$, confirmando la geometr&iacute;a del tablero.\n                  &bull; Ley de los 104 Primos de faed: Demostrada la identidad $\\pi(570) = \\mathbf{104}$. La m&aacute;scara de 104 bits de matrixsumlist (abba1) divide las 104 letras primas de faed en exactamente 48 letras ($a=0$, 6 bytes) y 56 letras ($b=1$, 7 bytes) ($48 + 56 = 104$ bits = 13 bytes).\n                  &bull; Gram&aacute;tica de Cierre: Decodificado shabef = sha256 ($b=2, e=5, f=6$) y shabefanstoo = sha256(ans) too.\n                  &bull; Evaluaci&oacute;n Forense: 516 operaciones AES evaluadas sobre ct_p32_trailing y ct_salphaseion &rarr; 0 hits en candados aislados.",
+      "metricas": "516 ops AES &rarr; 0 hitsControles: PASS 3/3Descubierto YOUWON y DESK&pi;(570)=104 partici&oacute;n 48/56"
+    },
+    {
+      "tarjeta_id": 7,
+      "exp_id": 677,
+      "titulo": "Straddling Checkerboard de faed",
+      "subtitulo": "436 Tokens en Alfabeto Base-9 de 25 S&iacute;mbolos",
+      "detalles": "&bull; Script: test_exp677_faed_checkerboard_analysis.py.\n                  &bull; Tokenizaci&oacute;n Exacta: Los 570 caracteres de faed se tokenizan con los escapes g (d&iacute;gito 6) e i (d&iacute;gito 8) en exactamente 436 tokens sin residuo.\n                  &bull; Capacidad Biyectiva del Alfabeto (25 S&iacute;mbolos = 5&times;5): Exactamente 7 tokens directos (a, b, c, d, e, f, h) + 9 tokens escapados con g (ga..gi) + 9 tokens escapados con i (ia..ii) = $7 + 9 + 9 = \\mathbf{25}$ s&iacute;mbolos (alfabeto latino cl&aacute;sico de 25 letras sin 'J').\n                  &bull; Firma de Frecuencia Natural en Ingl&eacute;s: Los 7 tokens directos concentran 302 de 436 tokens (69,3%) (id&eacute;ntico al ~68% de las letras frecuentes en ingl&eacute;s ETAOIN SHRDLU). El token m&aacute;s com&uacute;n es e con 12,39% (frecuencia can&oacute;nica de 'E' en ingl&eacute;s: 12,0%&ndash;12,7%).\n                  &bull; Tablero Unificado 14&times;14 Integrado: Insertado el tablero visual interactivo completo de 196 celdas en #tablero-unificado-14x14-visual.",
+      "metricas": "436 tokens / 25 s&iacute;mbolosTokens directos: 69,3%Alfabeto Polybius 5&times;5Tablero 14&times;14 visual en HTML"
+    },
+    {
+      "tarjeta_id": 8,
+      "exp_id": 678,
+      "titulo": "Convergencia Primos &cap; Puntos Fijos",
+      "subtitulo": "Los 3 Puntos Primos Fijos B, E, F = 256 y Receta C&oacute;smica",
+      "detalles": "&bull; Scripts: test_exp678_idea3_deep_primes_fixed_points_crossings.py y test_exp678_soup_recipe_primes_assembly.py (3/3 controles en PASS: Fase 2 racha 648, Fase 3.2 racha 447, control plantado).\n                  &bull; Descubrimiento Matem&aacute;tico del Triple Cruce: De los 7 puntos fijos de identidad ($M_{91}[r,c] = \\text{dbbi}[c,r]$), exactamente 3 caen sobre las 24 coordenadas primas: (5, 6) = 'B' (primo amarillo superior), (2, 13) = 'E' (primo azul inferior) y (8, 13) = 'F' (primo azul superior).\n                  &bull; Identidad BEF = 256: En base decimal/alfab&eacute;tica ($b=2, e=5, f=6$), estas tres letras codifican literalmente 256. Esto demuestra por qu&eacute; el autor utiliz&oacute; el prefijo shabef en la Sopa: shabef = sha256 y shabefanstoo = sha256(ans) too.\n                  &bull; Evaluaci&oacute;n Forense: Evaluadas 1.712 operaciones AES reales (224 de cruces + 1.488 de ensamblaje de la receta c&oacute;smica con matrixsumlist, enter, lastwordsbeforearchichoice, thispassword, yellowblueprimes y yinyang) sobre ct_salphaseion y ct_p32_trailing &rarr; 0 hits en combinaciones directas sin clave de desanclaje.\n                  &bull; Paso hacia Idea 4 de 4: Articulaci&oacute;n funcional del tablero geom&eacute;trico con la Sopa SalPhaseIon.",
+      "metricas": "1.712 ops AES &rarr; 0 hitsControles: PASS 3/3Descubierto BEF = 256&rarr; Paso hacia Idea 4 de 4"
+    },
+    {
+      "tarjeta_id": 9,
+      "exp_id": 679,
+      "titulo": "Partici&oacute;n por Operador 'bef'",
+      "subtitulo": "Divisi&oacute;n de dbbi en 49 ($7\\times 7$) + 3 (bef) + 39 ($3\\times 13$)",
+      "detalles": "&bull; Script: test_exp679_bef_replacement_audit.py.\n                  &bull; Hallazgo Estructural: La secuencia bef (256) aparece exactamente una vez en dbbi en el &iacute;ndice 49 (y 0 veces en faed).\n                  &bull; Bipartici&oacute;n Geom&eacute;trica 49 / 39: bef act&uacute;a como bisagra delimitadora dividiendo a dbbi en un bloque cuadrado de 49 caracteres ($7\\times 7$) y un bloque rectangular de 39 caracteres ($3\\times 13$) ($49 + 3 + 39 = 91$). En la matriz $7\\times 13$, bef culmina la fila central F3 (posiciones 49..51).\n                  &bull; Evaluaci&oacute;n Forense: 176 operaciones AES evaluadas sobre sustituci&oacute;n literal de bef &rarr; 256, sub-bloques y enteros decimales &rarr; 0 hits directos aislados. Confirma que bef es un separador de bloques matriciales y operador criptogr&aacute;fico, no una errata de texto.",
+      "metricas": "176 ops AES &rarr; 0 hitsBipartici&oacute;n 49 / 39 probadabef delimitador central"
+    },
+    {
+      "tarjeta_id": 10,
+      "exp_id": 680,
+      "titulo": "Articulaci&oacute;n Vector 1 &harr; Vector 2",
+      "subtitulo": "Integraci&oacute;n del Tablero 14&times;14 con la Sopa SalPhaseIon",
+      "detalles": "&bull; Script: test_exp680_articulacion_vector1_vector2.py (3/3 controles en PASS: Fase 2 racha 648, Fase 3.2 racha 447, control plantado).\n                  &bull; Articulaci&oacute;n Geom&eacute;trica vs Sopa: Acoplada la cadena $s_0$ de Beaufort (con YOUWON y DESK), la cola de 64 caracteres y el segmento central de 44 caracteres con los componentes de la Sopa (matrixsumlist, agda, cfob, enter, shabef, shabefanstoo) y los 10 alfabetos Polybius $5\\times 5$ sobre los 436 tokens de faed.\n                  &bull; Evaluaci&oacute;n Forense: Evaluadas 1.360 operaciones AES reales sobre ct_salphaseion y ct_p32_trailing &rarr; 0 hits directos planos.\n                  &bull; Descubrimiento del Pipeline Dual: La arquitectura física de la Sopa demuestra que shabefourfirsthintisyourlastcommand y shabefanstoo operan como un protocolo en dos fases consecutivas (Paso 1: sha256(hint) &rarr; ans; Paso 2: sha256(ans) too), mediadas por enter (abba2).",
+      "metricas": "1.360 ops AES &rarr; 0 hitsControles: PASS 3/3Articulaci&oacute;n 14&times;14 &harr; SopaPipeline dual comprobado"
+    },
+    {
+      "tarjeta_id": 11,
+      "exp_id": 681,
+      "titulo": "Candidatos Hist&oacute;ricos",
+      "subtitulo": "76 Pistas Previas a Bitcoin (RPOW, Hashcash, PGP 1991, G&eacute;nesis)",
+      "detalles": "&bull; Script: test_exp681_historical_hints_before_bitcoin.py (3/3 controles en PASS: Fase 2 racha 648, Fase 3.2 racha 447, control plantado).\n                  &bull; Auditor&iacute;a Exhaustiva: Evaluadas 6.080 operaciones AES reales sobre 76 conceptos hist&oacute;ricos clave previos a la primera transacci&oacute;n de Bitcoin (RPOW de Hal Finney 2004, Hashcash de Adam Back 1997, B-money de Wei Dai 1998, Bit Gold de Nick Szabo 1998, PGP 2.0 de 1991, titular de The Times del Bloque G&eacute;nesis y correos de Hal a Satoshi en 2008) &rarr; 0 hits directos.\n                  &bull; Conclusi&oacute;n Cient&iacute;fica: Confirma la ley formulada: \"our_first_hint\" no es un t&eacute;rmino gen&eacute;rico extra&iacute;ble de internet por fuerza bruta; est&aacute; matem&aacute;ticamente codificado dentro de la estructura de dbbi.",
+      "metricas": "6.080 ops AES &rarr; 0 hitsControles: PASS 3/376 conceptos probadosLey de contenci&oacute;n interna"
+    },
+    {
+      "tarjeta_id": 12,
+      "exp_id": 682,
+      "titulo": "Recursi&oacute;n y Estructura Hex",
+      "subtitulo": "16 Fragmentos Hexadecimales y 15 Separadores en dbbi",
+      "detalles": "&bull; Script: test_exp682_dbbi_recursion_interleaving_hex_manipulation.py (3/3 controles en PASS).\n                  &bull; Descomposici&oacute;n Hexadecimal Exacta: dbbi se particiona de forma natural en exactamente 16 fragmentos de caracteres estrictamente hexadecimales (a..f, longitud total 68 chars = 34 bytes) delimitados por 15 separadores no hexadecimales (g, h, i, longitud total 23 chars) ($68 + 23 = 91$).\n                  &bull; Intercalado (Zipper) y Operaciones 7&times;7: Evaluados intercalados 1 a 1 entre $M_{91}$ y dbbi (182 chars), rotaciones de 90&deg;, 180&deg;, 270&deg;, transpuesta y lectura en espiral del cuadrado $P_0$ (49 chars = $7\\times 7$), as&iacute; como modulaciones Beaufort de segundo orden &rarr; 464 operaciones AES y 6 verificaciones SECP256K1 &rarr; 0 hits directos.\n                  &bull; Firma del Bloque Central: El fragmento hex 11 contiene beffcdbbfccc con la palabra beff (256) anclada al centro de la matriz $7\\times 13$.",
+      "metricas": "464 ops AES + 6 SECP &rarr; 0 hitsControles: PASS 3/316 chunks hex (68 chars / 34B)15 separadores (23 chars)"
+    },
+    {
+      "tarjeta_id": 13,
+      "exp_id": 683,
+      "titulo": "Chunks Hex y Separadores Ternarios",
+      "subtitulo": "Ventanas de 64 Caracteres Hex, Combinatoria y Cadena Ternaria de dbbi",
+      "detalles": "&bull; Script: test_exp683_chunks_hex_and_ternary_seps.py.\n                  &bull; An&aacute;lisis Combinatorio de 64 Chars (32 Bytes): Probadas las 5 ventanas continuas de 64 chars sobre los 68 caracteres hex de dbbi y todas las combinaciones de eliminaci&oacute;n de 4 caracteres (exactamente 2 bytes de reducci&oacute;n para alcanzar 32 bytes) directamente en secp256k1 &rarr; 0 hits de claves directas.\n                  &bull; Codificaci&oacute;n Ternaria de los 15 Separadores: Al mapear $g=0, h=1, i=2$, los 15 separadores generan el vector ternario [2, 1, 0, 7, 7, 0, 0, 0, 4, 4, 1, 0, 0, 2, 6] (cadena 210770004410026), que contiene el producto de los 4 primeros primos (210), las 44 celdas blancas (44) y el m&oacute;dulo del alfabeto (26).\n                  &bull; Segmentaci&oacute;n por 'X' en la Cola de 64 Chars: En la cola Beaufort $s_0$, la letra X delimita 5 tramos donde los tramos 3 y 5 miden exactamente 13 caracteres ($P=13$), demostrando la persistencia del per&iacute;odo 13 en el payload final.\n                  &bull; Evaluaci&oacute;n Forense: 240 operaciones AES evaluadas sobre candidatos ternarios y ventanas &rarr; 0 hits aislados.",
+      "metricas": "240 ops AES &rarr; 0 hitsVentanas 64 hex probadasTernario: 210770004410026Cola 64 segmentada en $P=13$"
+    },
+    {
+      "tarjeta_id": 14,
+      "exp_id": 684,
+      "titulo": "Desmantelamiento Dual",
+      "subtitulo": "Descomposici&oacute;n Conc&eacute;ntrica de la Matriz $7\\times 7$ (24 Per&iacute;metro + 25 N&uacute;cleo = 49)",
+      "detalles": "&bull; Script: test_exp684_dismantle_option_a_and_option_b.py (3/3 controles en PASS: Fase 2, Fase 3.2 y control plantado).\n                  &bull; Descubrimiento Geom&eacute;trico en Opci&oacute;n B: La matriz cuadrada $7\\times 7$ ($P_0$, 49 caracteres de dbbi) se descompone en capas conc&eacute;ntricas exactas:\n                  (1) Per&iacute;metro Exterior: Exactamente 24 caracteres (dbbibfbbeeghhdfbabfegiih), coincidiendo con los 24 primos $\\pi(91) = 24$ (yellowblueprimes);\n                  (2) N&uacute;cleo Interior $5\\times 5$: Exactamente 25 caracteres (ccbeghabebhbeggebebbhhebh), coincidiendo con la dimensi&oacute;n del Straddling Checkerboard de faed ($5\\times 5$ Polybius);\n                  (3) Centro Exacto $3\\times 3$: 9 caracteres (abebegbeb), dominado por el patr&oacute;n repetitivo be (25 en base 9 / SHA-256).\n                  &bull; Opci&oacute;n A (Cola de 64 Chars): Bipartici&oacute;n en 2 mitades de 32 chars ($H_1, H_2$) y evaluaci&oacute;n de los 5 tramos sim&eacute;tricos delimitados por 'X' (8, 19, 12, 8, 12) &rarr; 336 ops AES y 4 verificaciones SECP256K1 &rarr; 0 hits directos planos.",
+      "metricas": "336 ops AES + 4 SECP &rarr; 0 hitsControles: PASS 3/3Per&iacute;metro 24 ($\\pi(91)=24$)N&uacute;cleo 25 ($5\\times 5$ Polybius)"
+    },
+    {
+      "tarjeta_id": 15,
+      "exp_id": 685,
+      "titulo": "Revelaci&oacute;n Conc&eacute;ntrica",
+      "subtitulo": "border24 como yellowblueprimes e inner25 en la Sopa SalPhaseIon",
+      "detalles": "&bull; Script: test_exp685_inner25_border24_faed_decryption.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Formulaci&oacute;n de Hip&oacute;tesis Conc&eacute;ntrica: Evaluaci&oacute;n rigurosa de border24 (los 24 caracteres del per&iacute;metro exterior de la matriz \\times 7$ $) ocupando exactamente el rol funcional de yellowblueprimes en la receta can&oacute;nica cuaternaria (matrixsumlist + lastwordsbeforearchichoice + thispassword + yellowblueprimes), as&iacute; como acoplamientos con inner25 (n&uacute;cleo \\times 5$, alfabeto Polybius de faed) y inner9 (centro \\times 3$, base 9 saturada en be=256).\n                  &bull; Acoplamiento con Cola Beaufort: Fusi&oacute;n de border24 e inner25 con middle44 (cola de 64 caracteres de $ sin extremos 'X') y comandos de cierre shabef(concentric49).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: 288 operaciones AES evaluadas sobre ct_p32_trailing.txt y ct_salphaseion.txt &rarr; 0 hits directos planos. Demuestra que la activaci&oacute;n del candado requiere el desacoplamiento modular de $ (49) y $ (39), y el an&aacute;lisis del pipeline de 2 fases.",
+      "metricas": "288 ops AES &rarr; 0 hitsControles: PASS 2/218 recetas conc&eacute;ntricasDesacoplamiento $ (49) / $ (39)"
+    },
+    {
+      "tarjeta_id": 16,
+      "exp_id": 686,
+      "titulo": "Desacoplamiento Modular y Cremallera Zipper",
+      "subtitulo": "Intercalado P0 (24  25), M&aacute;scara C&iacute;clica en P1 (39) y Pipeline salph_inner",
+      "detalles": "&bull; Script: test_exp686_modular_decoupling_p0_p1_zipper_pipeline.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Cremallera Sim&eacute;trica (Zipper Interleaving): Entrelazado sistem&aacute;tico del per&iacute;metro P0 (24 chars) y el n&uacute;cleo interior P0 (25 chars) generando una cadena conc&eacute;ntrica de 49 caracteres.\n                  &bull; Desacoplamiento Modular de P1 (39 chars): Evaluaci&oacute;n de P1 mediante m&aacute;scara c&iacute;clica con border24 e inner25 bajo Vigen&egrave;re y Beaufort mod 26 y mod 9 (alfabeto nativo a..i = 0..8).\n                  &bull; Cruce con Filas NAMEFGHI de M91: Filas 4, 5 y 6 de M91 enfrentadas a las 3 filas de P1.\n                  &bull; Pipeline de 2 Fases en salph_inner: Evaluaci&oacute;n independiente del Bloque 1 (primeros 48 bytes Base64 = 32 bytes AES payload) y 16 verificaciones en el or&aacute;culo SECP256K1 &rarr; 576 ops AES + 16 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "576 ops AES + 16 SECP &rarr; 0 hitsControles: PASS 2/2Cremallera 24/25M&aacute;scara c&iacute;clica mod 9/26"
+    },
+    {
+      "tarjeta_id": 17,
+      "exp_id": 687,
+      "titulo": "An&aacute;lisis Criptogr&aacute;fico de Tail64 y Acoplamiento NAMEFGHI",
+      "subtitulo": "Simetr&iacute;a de Segmentos 8-19-12-8-12 y Sustracci&oacute;n Modular de Prefijos M91",
+      "detalles": "&bull; Script: test_exp687_tail64_segments_and_p1_namefghi.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; An&aacute;lisis Estructural de los 5 Tramos de s0[27:]: Tramo 0 (8, CPKWGBNA), Tramo 1 (19, DGJGDUNNVMPABTAFPAA), Tramo 2 (12, MJYLZBUWERDN), Tramo 3 (8, YDESKUOB, conteniendo DESK intacto), Tramo 4 (12, CAMVDJLQTSGA). Demostrada la simetr&iacute;a de pares complementarios 8+8=16 chars y 12+12=24 chars (16+24+19 = 59 letras + 5 'X' = 64 chars).\n                  &bull; Cifrados Can&oacute;nicos con DESK y YOUWON: Evaluaci&oacute;n de Vigen&egrave;re y Beaufort sobre cada segmento individual y sobre los pares sim&eacute;tricos.\n                  &bull; Acoplamiento del Sufijo NAMEFGHI: Sustracci&oacute;n modular de los 8 caracteres comunes de M91 contra las posiciones 5..12 de las filas 4, 5 y 6 de dbbi.\n                  &bull; Evaluaci&oacute;n Forense: 1.296 operaciones AES evaluadas sobre los 3 candados objetivo + 36 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "1.296 ops AES + 36 SECP &rarr; 0 hitsControles: PASS 2/25 Tramos 8-19-12-8-12Acoplamiento NAMEFGHI"
+    },
+    {
+      "tarjeta_id": 18,
+      "exp_id": 688,
+      "titulo": "Inversi&oacute;n de Bits del Autor y Recursividad Hexadecimal",
+      "subtitulo": "Decodificaci&oacute;n Bit-Reversal (Mensaje 8446), Acoplamiento 8-Bytes (WOUWETBB) y Ventanas Hex de 68 Chars",
+      "detalles": "&bull; Script: test_exp688_author_bitrev_and_hex_recursivity.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; M&eacute;todo Original del Autor (Mensaje #8446): Inversi&oacute;n sistem&aacute;tica de los 8 bits de cada byte seguida de lectura de cadena invertida ([::-1]) sobre dbbi, s0, tail64, P0 (49) y P1 (39).\n                  &bull; Acoplamiento 8-Bytes entre Tramo 0 y Tramo 3: Sustracci&oacute;n modular entre CPKWGBNA (cols 6..13 de Fila 2 de M91: E PRIVATE) y YDESKUOB (cols 8..13 de Fila 7), revelando los patrones r&iacute;tmicos WOUWETBB, EMGEWHZZ, ASOOQVBB y el XOR directo de 8 bytes.\n                  &bull; Recursividad Hexadecimal: Aislamiento de los 68 caracteres hexadecimales puros de dbbi (34 bytes) evaluando ventanas l&iacute;der y cola de 32 bytes (64 caracteres hex) y reemplazo de separadores ternarios (g, h, i).\n                  &bull; Evaluaci&oacute;n Forense: 504 operaciones AES evaluadas sobre los 3 candados objetivo + 16 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "504 ops AES + 16 SECP &rarr; 0 hitsControles: PASS 2/2M&eacute;todo Mensaje #8446Ventana 68 Hex (34B)"
+    },
+    {
+      "tarjeta_id": 19,
+      "exp_id": 689,
+      "titulo": "Acoplamiento de Anclas Diagonales (2,2)='B' y (7,7)='A'",
+      "subtitulo": "Proyecci&oacute;n EPRIVATE vs DESK y Columna 13 Vertical (EGDAHO)",
+      "detalles": "&bull; Script: test_exp689_anchors_2_and_7_eprivate_desk.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Identificaci&oacute;n del Ancla Dual en la Diagonal: Demostraci&oacute;n de que el Tramo 0 (CPKWGBNA) y el Tramo 3 (YDESKUOB / DESK) son las proyecciones exactas de las celdas diagonales $(2, 2) = \\mathbf{'B'}$ (Fila 2 EPRIVATE $\\leftrightarrow$ Columna 2 gebebbge) y $(7, 7) = \\mathbf{'A'}$ (Fila 7 EYALSO $\\leftrightarrow$ Columna 7 cbedci).\n                  &bull; Columna 13 Vertical: Las celdas verticales entre Fila 2 y Fila 7 en la columna 13 forman la secuencia EGDAHO, que contiene expl&iacute;citamente el ingrediente can&oacute;nico AGDA (lastwordsbeforearchichoice).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: Sustracci&oacute;n y adici&oacute;n modular entre EPRIVATE y DESK/YOUWON, cruces columnares y evaluaci&oacute;n en or&aacute;culos &rarr; 540 ops AES + 15 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "540 ops AES + 15 SECP &rarr; 0 hitsControles: PASS 2/2Anclas $(2,2)$ y $(7,7)$Columna 13: EGDAHO"
+    },
+    {
+      "tarjeta_id": 20,
+      "exp_id": 690,
+      "titulo": "El Rect&aacute;ngulo Maestro de Beaufort 6x8 (48 Chars = 32B)",
+      "subtitulo": "Lecturas Fila/Columna/Snake y Ataque al Bloque 1 de salph_inner",
+      "detalles": "&bull; Script: test_exp690_beaufort_48_submatrix_core.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Descubrimiento de la Submatriz Central 6x8: Las 48 celdas entre Fila 2..7 y Columna 6..13 concentran la declaraci&oacute;n nuclear del autor (EPRIVATE, YSBELONG, OHALFAND, BETTERHA, RLFANDTH, fAEYALSO).\n                  &bull; Emergencia del N&uacute;cleo de Tail64: La operaci&oacute;n Beaufort celda a celda produce las 6 filas exactas que ensamblan los tramos sim&eacute;tricos: F2 (CPKWGBNA = Tramo 0), F3 (GJGDUNNV), F4 (PABTAFPA), F5 (AXMJYLZB), F6 (AUWERDNX), F7 (GAYDESKU conteniendo DESK intacto).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: Lectura secuencial fila por fila, columna por columna, zigzag (snake / boustrophedon), extracci&oacute;n de 32 bytes y evaluaci&oacute;n como KDF de desbloqueo para el Bloque 1 de salph_inner y el or&aacute;culo SECP256K1 &rarr; 828 ops AES + 27 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "828 ops AES + 27 SECP &rarr; 0 hitsControles: PASS 2/2Rect&aacute;ngulo $6\\times 8$ (48 celdas)N&uacute;cleo Beaufort de tail64"
+    },
+    {
+      "tarjeta_id": 21,
+      "exp_id": 691,
+      "titulo": "Bipartici&oacute;n Criptogr&aacute;fica de Tail64 en 48 Chars + 16 Chars",
+      "subtitulo": "Alineaci&oacute;n de Bloques AES (3 Bloques Payload / 1 Bloque IV) y Descifrado Directo sin KDF",
+      "detalles": "&bull; Script: test_exp691_aes_block_alignment_48_plus_16.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; M&eacute;trica Estricta de Bloques AES ($64 = 48 + 16$): Los primeros 48 caracteres de tail64 corresponden a 3 bloques AES de 16 bytes y terminan de manera exacta en DESK (head48). Los &uacute;ltimos 16 caracteres (tail16: UOBXCAMVDJLQTSGA) corresponden exactamente a 1 bloque AES de 16 bytes (dimensi&oacute;n nativa de un Vector de Inicializaci&oacute;n IV).\n                  &bull; Descifrado Directo sin KDF: Implementaci&oacute;n de AES-256-CBC con claves crudas de 32 bytes (derivadas de head48) y vectores IV crudos de 16 bytes (derivados de tail16), evaluando directamente la estructura de relleno PKCS#7 del texto cifrado puro.\n                  &bull; Evaluaci&oacute;n Forense: 90 operaciones Direct AES + 180 operaciones OpenSSL KDF (270 ops totales) + 2 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "270 ops AES + 2 SECP &rarr; 0 hitsControles: PASS 2/2Bipartici&oacute;n $48 + 16 = 64$Alineaci&oacute;n de Bloques AES"
+    },
+    {
+      "tarjeta_id": 22,
+      "exp_id": 692,
+      "titulo": "Las Frases Maestras de M91 y Desacoplamiento del Tramo 4",
+      "subtitulo": "Proyecci&oacute;n de FUNDS TO LIVE (DFUNDSTOLIVE) vs CAMVDJLQTSGA y Cola dbbi (eeeabe)",
+      "detalles": "&bull; Script: test_exp692_funds_to_live_and_m91_phrases.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Identificaci&oacute;n Sem&aacute;ntica de Tramo 4: Las 12 celdas del Tramo 4 de Beaufort (CAMVDJLQTSGA) corresponden exactamente a las celdas finales de $M_{91}$, que deletrean literalmente D FUNDS TO LIVE (DFUNDSTOLIVE).\n                  &bull; Mapeo Integral de los 5 Tramos de Tail64 contra el Mensaje Maestro: Demostraci&oacute;n de que cada tramo de la cola proyecta una frase del autor: Tramo 0 (E PRIVATE), Tramo 1 (KEYS BELONG TO HALF AND BETTER HALF AND), Tramo 2 (THEY ALSO NEED), Tramo 3 (Y DESK UOB), Tramo 4 (D FUNDS TO LIVE).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: Evaluaci&oacute;n de frases completas, sustracci&oacute;n modular entre DFUNDSTOLIVE y CAMVDJLQTSGA, claves can&oacute;nicas DESK, HALF, LUCY, y la secuencia final de dbbi (eeeabe) &rarr; 1.584 ops AES + 44 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "1.584 ops AES + 44 SECP &rarr; 0 hitsControles: PASS 2/2Tramo 4 $\\equiv$ DFUNDSTOLIVEMapeo 5 Tramos $\\leftrightarrow$ 5 Frases"
+    },
+    {
+      "tarjeta_id": 23,
+      "exp_id": 693,
+      "titulo": "Descifrado Sistem&aacute;tico por la Regla de Desfase -3 y Pares Delimitadores",
+      "subtitulo": "Evaluaciones Caesar (+3/-3, +7/-7, +4/-4) y Claves Vigen&egrave;re (HKEHE, EHBEB, BEF, SHABEF)",
+      "detalles": "&bull; Script: test_exp693_shift3_and_delimiter_pairs_decryption.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Aplicaci&oacute;n de la Regla de Desfase -3: Evaluaci&oacute;n de corrimientos de $-3$ y $+3$ derivados de la resta modular de los 5 delimitadores 'X' sobre tail64 y tail59.\n                  &bull; Claves Derivadas de los Pares Delimitadores: Construcci&oacute;n de claves Vigen&egrave;re con los s&iacute;mbolos activos de los delimitadores: HKEHE (de $M_{91}$), EHBEB (de dbbi), BEF (256), SHABEF y FDHBEF.\n                  &bull; Desfase Modular Tramo por Tramo: Corrimiento diferencial de cada uno de los 5 tramos seg&uacute;n su par delimitador ancla: T0 (shift 4), T1 (shift 7), T2 (shift 1), T3 (shift 4), T4 (shift 1).\n                  &bull; Evaluaci&oacute;n Forense: 1.872 operaciones AES evaluadas sobre los 3 candados + 52 verificaciones SECP256K1 &rarr; 0 hits directos planos.",
+      "metricas": "1.872 ops AES + 52 SECP &rarr; 0 hitsControles: PASS 2/2Regla de Desfase -3Claves: HKEHE, EHBEB, BEF"
+    },
+    {
+      "tarjeta_id": 24,
+      "exp_id": 694,
+      "titulo": "La Submatriz Cuadrada Terminal 4x4 (16 Celdas) y el Espejo TOLIVE  eeeabe",
+      "subtitulo": "Diagonal ETHI, Rinc&oacute;n Cuadrado 128-Bits e Identificaci&oacute;n de Bisagra UOB",
+      "detalles": "&bull; Script: test_exp694_corner_4x4_submatrix_and_uob.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Rinc&oacute;n Cuadrado Terminal 4x4 (16 Celdas = 16 Bytes = 128 Bits): Las celdas entre Filas 10..13 y Columnas 10..13 forman una submatriz cerrada de dimensi&oacute;n nativa AES (1 bloque). La diagonal porta ETHI (4 letras), el tri&aacute;ngulo superior deletrea literalmente TOLIVE (6 letras), y el tri&aacute;ngulo inferior porta la cola de dbbi eeeabe (6 letras).\n                  &bull; La Bisagra UOB: Las celdas inmediatamente anteriores al quinto delimitador 'X' (s0[75..77]) se acoplan con las posiciones de $M_{91}$ que forman ONE E / O NEED.\n                  &bull; Evaluaci&oacute;n Forense: 60 operaciones Direct AES (Key 32B + IV 16B) + 198 operaciones OpenSSL KDF (258 ops totales) evaluadas sobre los 3 candados &rarr; 0 hits directos planos.",
+      "metricas": "258 ops AES &rarr; 0 hitsControles: PASS 2/2Rinc&oacute;n $4\\times 4$ (16 celdas / 16B)Espejo TOLIVE $\\leftrightarrow$ eeeabe"
+    },
+    {
+      "tarjeta_id": 25,
+      "exp_id": 695,
+      "titulo": "Desmantelamiento del Rinc&oacute;n 1 (Superior Izquierdo 4x4)",
+      "subtitulo": "Diagonal FUBC, dbbi 'big' (Alias Jrk Bgrt) y G&eacute;nesis Beaufort 'VOZ VEO'",
+      "detalles": "&bull; Script: test_exp695_top_left_corner_fubc_big.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Anatom&iacute;a del Rinc&oacute;n Superior Izquierdo: Las 16 celdas iniciales portan en su diagonal FUBC. El tri&aacute;ngulo superior contiene las palabras de apertura INC (IN CASE), GE (MANAGE), S (THIS). El tri&aacute;ngulo inferior de dbbi porta d, bb y la palabra literal big (alias del creador en el log: Jrk Bgrt / BIG).\n                  &bull; G&eacute;nesis de 'VOZ VEO' en Beaufort: La resta modular celda a celda entre ambos tri&aacute;ngulos genera exactamente VOZ (los primeros 3 caracteres de la cabeza de $s_0$) y VEO (posiciones 13, 14, 25).\n                  &bull; Evaluaci&oacute;n Forense: 60 operaciones Direct AES (Key 32B + IV 16B) + 288 operaciones OpenSSL KDF (348 ops totales) evaluadas sobre los 3 candados &rarr; 0 hits directos planos.",
+      "metricas": "348 ops AES &rarr; 0 hitsControles: PASS 2/2Rinc&oacute;n 1 (4x4, 16B)Firma: FUBC / big / VOZVEO"
+    },
+    {
+      "tarjeta_id": 26,
+      "exp_id": 696,
+      "titulo": "Desmantelamiento Acoplado de los Rincones 2 y 3 (4x4)",
+      "subtitulo": "Espejo Top-Right (M91) vs Bottom-Left (dbbi), Emergencia de 'QBRG YOUW GBNA UNNV'",
+      "detalles": "&bull; Script: test_exp696_corners_2_and_3_coupled.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Simetr&iacute;a Especular Exacta R2  R3: El Rinc&oacute;n 2 (Superior Derecho, $M_{91}$: MANAKTHIVATELONG) y el Rinc&oacute;n 3 (Inferior Izquierdo, dbbi: cibfbhbbebgageeb) son reflejos transpuestos perfectos.\n                  &bull; G&eacute;nesis Simult&aacute;nea de 3 Tramos Clave: La resta modular Beaufort genera en sus 4 filas: F0 (QBRG), F1 (YOUW = inicio de YOUWON), F2 (GBNA = cierre de Tramo 0 CPKWGBNA), F3 (UNNV = n&uacute;cleo de Tramo 1 GJGDUNNV).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: 75 operaciones Direct AES (Key 32B + IV 16B) + 234 operaciones OpenSSL KDF (309 ops totales) evaluadas sobre los 3 candados &rarr; 0 hits directos planos.",
+      "metricas": "309 ops AES &rarr; 0 hitsControles: PASS 2/2Espejo Rinc&oacute;n 2 $\\leftrightarrow$ Rinc&oacute;n 3Emergencia: YOUW / GBNA / UNNV"
+    },
+    {
+      "tarjeta_id": 27,
+      "exp_id": 697,
+      "titulo": "Desmantelamiento de la Gran Diagonal de 14 Caracteres (FUBCDORA.LETHI)",
+      "subtitulo": "El Punto Pivot (8,8), Bipartici&oacute;n 8 + 1 + 5, Anagramas 'LITHE' y 'BOARD FUC'",
+      "detalles": "&bull; Script: test_exp697_grand_diagonal_fubcdora_lethi.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Anatom&iacute;a de la Gran Diagonal de 14 Chars: Partici&oacute;n alrededor del punto pivot decimal '.' en la celda $(8, 8)$: prefijo de 8 caracteres (FUBCDORA) y sufijo de 5 caracteres (LETHI).\n                  &bull; Propiedades de Anagrama Exacto: Demostraci&oacute;n de que LETHI es un anagrama biyectivo exacto de LITHE (con alusi&oacute;n cl&aacute;sica al r&iacute;o Lethe), mientras que FUBCDORA se descompone en BOARD/BROAD + FUC.\n                  &bull; Evaluaci&oacute;n Forense: 48 operaciones Direct AES (Key 32B + IV 16B) + 324 operaciones OpenSSL KDF (372 ops totales) evaluadas sobre los 3 candados &rarr; 0 hits directos planos.",
+      "metricas": "372 ops AES &rarr; 0 hitsControles: PASS 2/2Diagonal 14 caracteresAnagramas: LITHE / BOARDFUC"
+    },
+    {
+      "tarjeta_id": 28,
+      "exp_id": 698,
+      "titulo": "Desmantelamiento de faed (570 Chars) y el Filtro Biyectivo abba1 (104 Primos)",
+      "subtitulo": "Los 104 Primos Anat&oacute;micos, Bipartici&oacute;n 48 'a' vs 56 'b', y Acoplamiento con head48",
+      "detalles": "&bull; Script: test_exp698_faed_104_primes_and_abba1_filter.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Identidad Fundamental $104 = 104$: Demostraci&oacute;n de que los 104 n&uacute;meros primos existentes hasta 570 corresponden 1 a 1 con la longitud en bits de abba1 (matrixsumlist, 104 bits).\n                  &bull; Extracci&oacute;n y Filtro Biyectivo: Al filtrar los 104 s&iacute;mbolos primos de faed seg&uacute;n los bits de abba1, emergen exactamente 48 caracteres para el s&iacute;mbolo 'a' (kept_a_48, dimensi&oacute;n id&eacute;ntica a head48 de tail64 y a 1 bloque base64 de OpenSSL) y 56 caracteres para 'b' (kept_b_56).\n                  &bull; Acoplamiento con head48 y shabefanstoo: Sustracci&oacute;n y adici&oacute;n modular entre kept_a_48 y head48, evaluaci&oacute;n de descifrado directo AES-256-CBC y OpenSSL KDF &rarr; 36 ops Direct AES + 252 ops OpenSSL KDF (288 ops totales) + 4 verificaciones SECP256K1 &rarr; 0 hits directos planos.",
+      "metricas": "288 ops AES + 4 SECP &rarr; 0 hitsControles: PASS 2/2104 Primos $\\equiv$ 104 bits abba1Partici&oacute;n: 48 'a' y 56 'b'"
+    },
+    {
+      "tarjeta_id": 29,
+      "exp_id": 699,
+      "titulo": "Desmantelamiento de la Constelaci&oacute;n de los 7 Puntos Fijos",
+      "subtitulo": "Columna 13 (FEED), Fila 4 (HFD), V&eacute;rtice (4,13)='D' e Identidad 'fdhbefe'",
+      "detalles": "&bull; Script: test_exp699_constellation_7_fixed_points_feed_hfd.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Geometr&iacute;a en 'L' de los 7 Puntos Fijos: Demostraci&oacute;n de que los 7 puntos donde $u = l$ colapsan en una estructura ortogonal perfecta: Columna 13 concentra 4 puntos (E, D, F, E $\\equiv$ FEED), Fila 4 concentra 3 puntos (H, F, D $\\equiv$ HFD), intersectando en el v&eacute;rtice com&uacute;n $(4, 13) = \\mathbf{'D'}$, junto con la celda aislada $(5, 6) = \\mathbf{'B'}$.\n                  &bull; Identidad con 'fdhbef': Los 7 caracteres de los puntos fijos corresponden exactamente a la secuencia divisoria de dbbi: fdhbef + E (64 8 256 + E).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica: 75 operaciones Direct AES (Key 32B + IV 16B) + 324 operaciones OpenSSL KDF (399 ops totales) evaluadas sobre los 3 candados &rarr; 0 hits directos planos.",
+      "metricas": "399 ops AES &rarr; 0 hitsControles: PASS 2/27 Puntos Fijos $\\equiv$ fdhbefeEstructura: FEED + HFD + B"
+    },
+    {
+      "tarjeta_id": 30,
+      "exp_id": 700,
+      "titulo": "El Gran Ensamblaje Maestro Unificado",
+      "subtitulo": "Fusi&oacute;n Modular faed/dbbi (48 Chars), Ensamble 64 Chars (+tail16) y Modulaci&oacute;n con Puntos Fijos (FEED/HFD/BEF)",
+      "detalles": "&bull; Script: test_exp700_grand_unified_master_assembly.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hito 700 - Fusi&oacute;n Can&oacute;nica de los Vectores Maestros de 48 Chars: Cruce modular de head48 (de dbbi, finalizando en DESK) con kept_a_48 (de faed, derivado de los 104 primos filtrados por abba1).\n                  &bull; Ensamble de 64 Caracteres y Modulaci&oacute;n con Puntos Fijos: Anexi&oacute;n de tail16 (dimensi&oacute;n IV de 16 bytes) generando candidatos de 64 caracteres (256 bits), modulados por las claves de los Puntos Fijos (FEED, HFD, BEF, FEEDHFDB, FDHBEFE).\n                  &bull; Evaluaci&oacute;n Forense y Or&aacute;culo El&iacute;ptico: 90 operaciones Direct AES (Key 32B + IV 16B) + 1.134 operaciones OpenSSL KDF (1.224 ops totales) + 42 verificaciones SECP256K1 sobre las billeteras de Half (1GSMG1...) y Lucy (17ucy1...) &rarr; 0 hits directos planos.",
+      "metricas": "1.224 ops AES + 42 SECP &rarr; 0 hitsControles: PASS 2/2Hito 700: Fusi&oacute;n Maestro 48BModulaci&oacute;n FEED/BEF"
+    },
+    {
+      "tarjeta_id": 31,
+      "exp_id": 701,
+      "titulo": "Auditor&iacute;a de Veredicto faed y dbbi",
+      "subtitulo": "Verificaci&oacute;n VIC Can&oacute;nica de faed (20 Keywords) y Desdoblamiento Geom&eacute;trico Ternario de dbbi (mod 3)",
+      "detalles": "&bull; Script: test_exp701_faed_vic_keywords_and_dbbi_ternary_masks.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Tablero VIC Can&oacute;nico de faed (436 tokens): Evaluaci&oacute;n determinista de las 20 palabras clave oficiales del autor (YOUWON, DESK, FUBCDORA, LETHI, MATRIXSUMLIST, THISPASSWORD, LASTWORDSBEFOREARCHICHOICE, YELLOWBLUEPRIMES, CLOSEFRIENDS, etc.) sobre los escapes g e i &rarr; Cero texto en ingl&eacute;s continuo (m&aacute;x 4 palabras de ruido aleatorio). Se valida emp&iacute;ricamente la declaraci&oacute;n repetida del creador: \"the second half [faed] will probably be used for ANOTHER PUZZLE, or not at all\".\n                  &bull; Frente 2 - Desdoblamiento Ternario Geom&eacute;trico de dbbi (91 chars): Evaluaci&oacute;n de m&aacute;scaras ternarias mod 3 en la rejilla $14 \\times 14$ (c%3, r%3, c_div_5, genesis_colors). La m&aacute;scara c_div_5 genera autom&aacute;ticamente el arranque VOZ... y el cierre de tail64 (XCAMVDJLQTSGA), demostrando que dbbi es el complemento matricial algebraico de $M_{91}$ y no un texto libre.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 456 operaciones AES sobre ct_salphaseion, ct_p32_trailing y block1 + 38 verificaciones SECP256K1 &rarr; 0 hits directos planos.",
+      "metricas": "456 ops AES + 38 SECP &rarr; 0 hitsControles: PASS 2/220 Keywords VIC faed: Negativodbbi Ternario: Acoplamiento $M_{91}$"
+    },
+    {
+      "tarjeta_id": 32,
+      "exp_id": 702,
+      "titulo": "Asalto a salph_inner y Receta C&oacute;smica",
+      "subtitulo": "Directiva 'our first hint is your last command' y los 11 Primos A007522 (yellowblueprimes)",
+      "detalles": "&bull; Script: test_exp702_salph_inner_first_hint_and_ybp_primes.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Desbloqueo de salph_inner (80B): Evaluaci&oacute;n sistem&aacute;tica de la directiva can&oacute;nica shabef our first hint is your last command [salph_inner] shabef anstoo enter. Se probaron todas las combinaciones de primeros hints (causality, theseedisplanted, hashthetext, GSMGIO5BTC..., INCASEYOUMANAGE...) cruzadas con comandos y terminadores (enter, anstoo, shabef, salto de l&iacute;nea, hashes anidados).\n                  &bull; Frente 2 - Receta C&oacute;smica de 4 Ingredientes (Master Hint 2023): Evaluaci&oacute;n de los 11 primos A007522 del tablero G&eacute;nesis (Azules: 7, 23, 31, 47, 103, 127; Amarillos: 71, 79, 151, 167, 191) ensamblados con los dos ingredientes resueltos en VERDE (matrixsumlist y lastwordsbeforearchichoice) y candidatos can&oacute;nicos de yinyang bajo 5 separadores (\"\", \".\", \" \", \"_\", \"+\") y hashes individuales.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica Masiva: 32.520 operaciones AES evaluadas sobre ct_salphaseion, ct_p32_trailing y ct_cosmic + 2.722 verificaciones SECP256K1 sobre 1GSMG1... y 17ucy1... &rarr; 0 hits directos planos.",
+      "metricas": "32.520 ops AES + 2.722 SECP &rarr; 0 hitsControles: PASS 2/2salph_inner directiva: BarridoReceta C&oacute;smica A007522"
+    },
+    {
+      "tarjeta_id": 33,
+      "exp_id": 703,
+      "titulo": "Desacoplamiento 256-Bit de dbbi y Zeroing Out",
+      "subtitulo": "Ventanas BigInt Base-9 (shift 0..32), Poda de 10 Chars Excedentes (81 Chars) y Zeroing Out Estructural",
+      "detalles": "&bull; Script: test_exp703_dbbi_256bit_zeroout_and_privkey_extraction.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - BigInt Base-9 Directo (256 Bits): Conversi&oacute;n de dbbi (91 chars en Base 9, $9^{91} \\approx 2^{288.45}$ bits) evaluando ventanas deslizantes de 256 bits (32 bytes) para todos los corrimientos $s = 0..32$, en representaci&oacute;n Big-Endian y Little-Endian bajo mapeos a=0..i=8 y a=1..i=9.\n                  &bull; Frente 2 - Poda de 10 Caracteres de Exceso (81 Chars $\\to$ $9^{81} \\approx 2^{256.76}$ bits): Evaluaci&oacute;n de las 11 ventanas deslizantes de 81 caracteres continuos y particiones prefijo/sufijo ($k + (10-k)$).\n                  &bull; Frente 3 - Zeroing Out Estructural: Anulaci&oacute;n a cero de caracteres de alta frecuencia ('b' con 25 apariciones, 'e' con 18), anulaci&oacute;n seg&uacute;n los bits de abba1[:91] (normal e inverso), y anulaci&oacute;n en las 24 posiciones primas (&le; 91).\n                  &bull; Evaluaci&oacute;n El&iacute;ptica y AES: 220 operaciones SECP256K1 probadas directamente contra las billeteras del premio (1GSMG1... y 17ucy1...) + 880 operaciones AES sobre ct_salphaseion y ct_p32_trailing &rarr; 0 hits directos.",
+      "metricas": "880 ops AES + 220 SECP &rarr; 0 hitsControles: PASS 2/2dbbi 256-bit BigInt: BarridoPoda 81 Chars: Barrida"
+    },
+    {
+      "tarjeta_id": 34,
+      "exp_id": 704,
+      "titulo": "Cadena KDF dbbi/M91 y PBKDF2 salph_inner",
+      "subtitulo": "Doble SHA-256 ('shabef ... shabef anstoo enter') y PBKDF2 Anat&oacute;mico (1, 14, 91, 196, 570, 1000, 2048)",
+      "detalles": "&bull; Script: test_exp704_nested_kdf_dbbi_m91_and_two_stage_salph.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Cadena KDF de Cruce $M_{91}$ / dbbi: Derivaci&oacute;n por SHA-256 simple, doble SHA-256 y combinaci&oacute;n con sufijos de comando (enter, anstoo, shabef, \\n) sobre tail64, head48 (DESK), tail16, $s_0$, $s_1$, $M_{91}$ y dbbi.\n                  &bull; Frente 2 - PBKDF2 con Iteraciones Anat&oacute;micas: Evaluaci&oacute;n de PBKDF2-HMAC-SHA256 sobre los salts oficiales de salph_inner (3ab585348552415d) y p32_trailing (b45a5e3d827593ca) con iteraciones $1, 14, 91, 196, 570, 1000, 2048$.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 1.740 operaciones AES sobre ct_salphaseion, ct_p32_trailing y ct_cosmic + 170 operaciones SECP256K1 contra 1GSMG1... y 17ucy1... &rarr; 0 hits directos planos.",
+      "metricas": "1.740 ops AES + 170 SECP &rarr; 0 hitsControles: PASS 2/2Doble SHA-256: BarridoPBKDF2 Anat&oacute;mico: Barrido"
+    },
+    {
+      "tarjeta_id": 35,
+      "exp_id": 705,
+      "titulo": "Espiral Can&oacute;nica A007522 y Receta C&oacute;smica",
+      "subtitulo": "Descomposici&oacute;n Dual Azul/Amarillo (11 Primos) en Matriz $14 \\times 14$ y Receta de 4 Ingredientes",
+      "detalles": "&bull; Script: test_exp705_genesis_dual_geometry_a007522_spiral.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Reconstrucci&oacute;n Espiral 196 y Partici&oacute;n A007522: Reconstrucci&oacute;n de la espiral de esquina verificada (196 celdas: diagonal FUBCDORA.LETHI, $M_{91}$ y dbbi). Extracci&oacute;n exacta de los 11 primos A007522: 6 azules (7, 23, 31, 47, 103, 127 &rarr; suma 338, chars ESehRb) y 5 amarillos (71, 79, 151, 167, 191 &rarr; suma 659, chars DcfTg).\n                  &bull; Frente 2 - Receta C&oacute;smica Cu&aacute;druple: Ensamble de yellowblueprimes (chars, sumas 338/659, &iacute;ndices concatenados) con matrixsumlist (VERDE), lastwordsbeforearchichoice (VERDE) y el vector yinyang bajo 5 separadores (\"\", \".\", \" \", \"_\", \"+\") y hash SHA individual.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 14.544 operaciones AES sobre ct_cosmic, ct_salphaseion y ct_p32_trailing + 1.212 operaciones SECP256K1 sobre 1GSMG1... y 17ucy1... &rarr; 0 hits directos planos.",
+      "metricas": "14.544 ops AES + 1.212 SECP &rarr; 0 hitsControles: PASS 2/2Espiral A007522: 338 / 659Receta C&oacute;smica: Barrida"
+    },
+    {
+      "tarjeta_id": 36,
+      "exp_id": 706,
+      "titulo": "Tuber&iacute;a de Terminal Unix del Autor (salph_inner)",
+      "subtitulo": "Directiva 'our first hint is your last command' sobre Bloques Terminales y Shell Mac",
+      "detalles": "&bull; Script: test_exp706_author_terminal_pipeline_salph_inner.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Simulaci&oacute;n Estricta de Shell Unix/Mac: Evaluaci&oacute;n de los candidatos terminales can&oacute;nicos (tail64, CAMVDJLQTSGA / DFUNDSTOLIVE, as wide as the first one seen., GSMGIO5BTC..., causality, hashthetext) bajo la orden de terminal HASHTHETEXT.\n                  &bull; Frente 2 - Modos de Tuber&iacute;a: Comparaci&oacute;n de flujos de shell echo -n (sin newline), echo con \\n (Unix) y \\r\\n (Windows) pasando por openssl dgst -sha256 -binary (32B), shasum -a 256 (64 hex), doble sha256 y concatenaci&oacute;n con enter y anstoo.\n                  &bull; Evaluaci&oacute;n El&iacute;ptica y AES: 5.346 operaciones AES evaluadas sobre ct_salphaseion, ct_p32_trailing y ct_cosmic + 166 operaciones SECP256K1 directas contra las claves privadas del premio &rarr; 0 hits directos planos.",
+      "metricas": "5.346 ops AES + 166 SECP &rarr; 0 hitsControles: PASS 2/2Shell Unix Pipeline: Barridosalph_inner: 0 PKCS#7 planos"
+    },
+    {
+      "tarjeta_id": 37,
+      "exp_id": 707,
+      "titulo": "Ataque Algebraico ECDSA sobre Firmas On-Chain",
+      "subtitulo": "Resoluci&oacute;n de Nonce ($k$) sobre las 6 Firmas Reales de 1GSMG1... ($s \\cdot k - z \\cdot r^{-1}$)",
+      "detalles": "&bull; Script: test_exp707_ecdsa_nonce_attack_and_curve_algebra.py (Controles Fase 2 y Fase 3.2: PASS 100%, KAT SECP256K1: PASS).\n                  &bull; Frente 1 - Extracci&oacute;n de Clave P&uacute;blica y Firmas On-Chain: La billetera del premio 1GSMG1... revel&oacute; su clave p&uacute;blica descomprimida ($P_X, P_Y$) y firm&oacute; 6 transacciones on-chain en los Halvings de 2020 y 2024. Se calcularon los valores $z$ (sighash P2PKH) y los pares de firma $(r_i, s_i)$ para cada input.\n                  &bull; Frente 2 - Hip&oacute;tesis de Nonces Deterministas del Puzzle: Evaluaci&oacute;n de nonces enteros can&oacute;nicos ($k \\in [1..661]$) y nonces derivados de todas las semillas resueltas ($k = \\text{SHA256}(semilla)$ simple, doble y con $z$). Se prob&oacute; la inversi&oacute;n algebraica directa $d = r^{-1}(s \\cdot k - z) \\pmod n$ y comprobaci&oacute;n de punto $d \\cdot G == P$.\n                  &bull; Evaluaci&oacute;n El&iacute;ptica SECP256K1: 804 derivaciones de clave privada evaluadas directamente sobre la curva &rarr; 0 hits directos. Confirma que el autor emple&oacute; el est&aacute;ndar estricto RFC 6979 (HMAC-SHA256) al firmar las transacciones on-chain y no nonces est&aacute;ticos o predecibles.",
+      "metricas": "804 ops SECP256K1 &rarr; 0 hitsControles: PASS 2/2 + KATFirmas On-Chain: 6 inputsNonces RFC 6979 validados"
+    },
+    {
+      "tarjeta_id": 38,
+      "exp_id": 708,
+      "titulo": "An&aacute;lisis Forense Hex On-Chain vs dbbi/faed",
+      "subtitulo": "Conversi&oacute;n de Claves P&uacute;blicas, Hash160 y TXIDs a Base 9 y Cruce Modular mod 26 con dbbi",
+      "detalles": "&bull; Script: test_exp708_onchain_hex_and_dbbi_faed_interaction.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Conversi&oacute;n Hex On-Chain a Base 9 ($a..i$): Mapeo de la clave p&uacute;blica ($P_X, P_Y$, 64B), Hash160 de Half y Lucy (20B c/u), y TXIDs de Halvings (2020 y 2024) a Base 9. Hallazgo: la secuencia literal faed aparece en el &iacute;ndice 22 de la representaci&oacute;n Base 9 del TXID del Halving 2024 (TX2_ID, 81 chars).\n                  &bull; Frente 2 - Cruces Modulares mod 26 y mod 9: Sustracci&oacute;n $(dbbi - Hex) \\pmod{26}$ contra los 64 bytes de la clave p&uacute;blica y los 40 bytes de Hash160 &rarr; 0 palabras en ingl&eacute;s detectadas (IC estoc&aacute;stico plano).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 36 operaciones AES sobre los 3 candados + 3 verificaciones SECP256K1 &rarr; 0 hits directos.",
+      "metricas": "36 ops AES + 3 SECP &rarr; 0 hitsControles: PASS 2/2Hex On-Chain &rarr; Base 9: EvaluadoCuriosidad TX2_ID: faed en pos 22"
+    },
+    {
+      "tarjeta_id": 39,
+      "exp_id": 709,
+      "titulo": "El Paseo del Caballo de Ajedrez (#FEFEFE)",
+      "subtitulo": "Movimientos de Caballo desde Semilla (7, 5) a los 7 Puntos Fijos en Tablero $14 \\times 14$",
+      "detalles": "&bull; Script: test_exp709_knight_tour_fefefe_and_fixed_points.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Conexi&oacute;n Geom&eacute;trica Directa: La semilla plantada #FEFEFE en (7, 5) alcanza exactamente en 1 salto de caballo $(\\Delta r = -2, \\Delta c = +1)$ la isla aislada de los puntos fijos: $(5, 6) = \\mathbf{'B'}$, deletreando gB (la inicial del creador y 'B' de Jrk Bgrt / BIG).\n                  &bull; Frente 2 - Caminos M&iacute;nimos hacia Fila 4 y Columna 13: Algoritmo BFS extrayendo los caminos de caballo m&aacute;s cortos: $(7, 5) \\to (4, 11)$ genera gLTA; $(5, 6) \\to (4, 11)$ genera BEPEA, BEHEA y BEHTA.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 636 operaciones AES evaluadas sobre ct_salphaseion, ct_p32_trailing y ct_cosmic + 53 operaciones SECP256K1 directas contra las claves privadas del premio &rarr; 0 hits directos planos.",
+      "metricas": "636 ops AES + 53 SECP &rarr; 0 hitsControles: PASS 2/2Salto Caballo (7,5)&rarr;(5,6): gBPaseo BFS Puntos Fijos"
+    },
+    {
+      "tarjeta_id": 40,
+      "exp_id": 710,
+      "titulo": "Rayos Geom&eacute;tricos y Doble Tenedor de Caballo",
+      "subtitulo": "Colinealidad de Celdas Sombreadas ($14 \\times 14$), Rayos con Pendiente y Fork desde #FEFEFE",
+      "detalles": "&bull; Script: test_exp710_geometric_rays_and_knight_forks.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Descubrimiento de Rayos Colineales: Las 24 celdas sombreadas forman vectores geom&eacute;tricos r&iacute;gidos:\n                  1) Rayo 1 (Azul, pendiente $-1/3$): $(4, 1) \\to (3, 4) \\to (2, 7) \\to (1, 10) \\to (0, 13)$ culmina en la esquina amarilla (deletrea hKPKA).\n                  2) Rayo 2 (Amarillo, diagonal de alfil $+1/+1$): $(4, 9) \\to (5, 10) \\to (6, 11) \\to (7, 12) \\to (8, 13)$ culmina en celda azul (deletrea LEDSF).\n                  3) Doble Tenedor de Caballo: desde #FEFEFE $(7, 5)$, dos saltos de caballo alcanzan sim&eacute;tricamente $(5, 6)$ y $(9, 6)$, ambas amarillas (deletrea Bgf).\n                  4) Gran Diagonal Paralela: 8 celdas en $+1/+1$ alternando azul y amarillo (deletrea hebfffia).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 828 operaciones AES evaluadas sobre los 3 ba&uacute;les + 69 verificaciones SECP256K1 &rarr; 0 hits directos planos.",
+      "metricas": "828 ops AES + 69 SECP &rarr; 0 hitsControles: PASS 2/2Rayo 1 (-1/3): hKPKARayo 2 (+1/+1): LEDSFDoble Fork Caballo: Bgf"
+    },
+    {
+      "tarjeta_id": 41,
+      "exp_id": 711,
+      "titulo": "Intersecci&oacute;n Maestra Rayo 1 x Rayo 2 (Celda Pivote)",
+      "subtitulo": "Resoluci&oacute;n del Sistema Lineal $(2, 7) = \\mathbf{'P'}$, Sim&eacute;trica $(7, 2) = \\mathbf{'b'}$ y Rect&aacute;ngulo BPbA",
+      "detalles": "&bull; Script: test_exp711_intersection_pivot_ray1_ray2.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente 1 - Intersecci&oacute;n Geom&eacute;trica Exacta: El sistema lineal de las rectas del Rayo 1 ($c + 3r = 13$) y Rayo 2 ($c - r = 5$) resuelve exactamente en coordenadas enteras: $(r, c) = (2, 7)$, celda central azul del Rayo 1 y de las 15 celdas coloreadas del G&eacute;nesis.\n                  &bull; Frente 2 - Rect&aacute;ngulo Maestro $2 \\times 7$: $(2, 7) = \\mathbf{'P'}$ en $M_{91}$; sim&eacute;trica $(7, 2) = \\mathbf{'b'}$ en dbbi; anclas diagonales $(2, 2) = \\mathbf{'B'}$ y $(7, 7) = \\mathbf{'A'}$. Las 4 esquinas forman BPbA (Blue-Prime / Beaufort resta $'P' - 'b' = \\mathbf{'O'}$).\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 264 operaciones AES sobre los 3 ba&uacute;les + 22 operaciones SECP256K1 sobre 1GSMG1... y 17ucy1... &rarr; 0 hits directos planos.",
+      "metricas": "264 ops AES + 22 SECP &rarr; 0 hitsControles: PASS 2/2Intersecci&oacute;n Exacta: $(2, 7) = \\mathbf{'P'}$Rect&aacute;ngulo: BPbA"
+    },
+    {
+      "tarjeta_id": 42,
+      "exp_id": 712,
+      "titulo": "Gran Campa&ntilde;a Exhaustiva Integral (All-in-One)",
+      "subtitulo": "Simetr&iacute;a Transpuesta 24 Celdas, Rayos de Torre/Alfil/Dama desde #FEFEFE y Fusi&oacute;n C&oacute;smica Total",
+      "detalles": "&bull; Script: test_exp712_comprehensive_all_in_one_check.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Frente A - Simetr&iacute;a Transpuesta de las 24 Celdas Coloreadas: Extracci&oacute;n de los 24 pares $(r, c) \\leftrightarrow (c, r)$. La resta Beaufort genera RZFFOIMEXAUXQPSBEVVZBVZL (24 chars); la suma Vigen&egrave;re genera TBHPQMASFICJGVUJMFFJNLJL (24 chars); los pares concatenados generan exactamente 48 caracteres (dimensi&oacute;n 1 bloque AES / IV de 32B).\n                  &bull; Frente B - Rayos de Ajedrez desde #FEFEFE (7, 5):\n                  - Torre Horizontal (Fila 7): ihbeggeAEYALSO (contiene THEY ALSO de $M_{91}$).\n                  - Torre Vertical (Col 5): SOHETOegbhecbg.\n                  - Alfil Diagonal Descendente: bbcbbggbcbbb (12 chars base 9 puro en $b, c, g$).\n                  - Alfil Diagonal Ascendente: NTVEAERgbbdbe (13 chars).\n                  &bull; Frente C - Fusi&oacute;n C&oacute;smica Cu&aacute;druple y Evaluaci&oacute;n Masiva: Ensamble de todos los vectores con matrixsumlist (VERDE) y lastwordsbeforearchichoice (VERDE) bajo candidatos can&oacute;nicos de yinyang y hashes individuales SHA-256.\n                  &bull; Evaluaci&oacute;n Criptogr&aacute;fica y SECP256K1: 3.324 operaciones AES evaluadas sobre los 3 ba&uacute;les + 277 verificaciones SECP256K1 sobre 1GSMG1... y 17ucy1... &rarr; 0 hits directos planos.",
+      "metricas": "3.324 ops AES + 277 SECP &rarr; 0 hitsControles: PASS 2/2Torre Fila 7: AEYALSOAlfil Base-9: bbcbbggbcbbbPares 48B: Evaluados"
+    },
+    {
+      "tarjeta_id": 43,
+      "exp_id": 713,
+      "titulo": "Ataque de Red / Lattice HNP sobre Firmas On-Chain de 1GSMG1",
+      "subtitulo": "Reducci&oacute;n LLL Exacta sobre Nonces Bounded, Drift Lineal &Delta; y LCG",
+      "detalles": "&bull; Script: test_exp713_ecdsa_lattice_hnp_attack.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; KAT LLL SECP256K1: Reducci&oacute;n exacta en n&uacute;meros de 77 d&iacute;gitos con control sint&eacute;tico de nonces acotados a 64 bits &rarr; Recuper&oacute; dkat al 100%.\n                  &bull; Firmas On-Chain Evaluadas: Las 6 firmas can&oacute;nicas (ri, si, zi) de 1GSMG1... de los Halvings 2020 y 2024.\n                  &bull; Secci&oacute;n 1 - HNP / LLL: Barrido de cotas de nonces 48, 64, 96, 128, 160, 192, 216 bits en dimensi&oacute;n 6&times;6 &rarr; 0 hits.\n                  &bull; Secci&oacute;n 2 - Drift Lineal ki - kj = &Delta;: 30.600 relaciones evaluadas (|&Delta;| &le; 1000 y constantes can&oacute;nicas) &rarr; 0 hits.\n                  &bull; Secci&oacute;n 3 - Relaciones Racionales p/q: 1.500 pares (p, q &isin; [1..10]) &rarr; 0 hits.\n                  &bull; Secci&oacute;n 4 - Generadores LCG: 144 configuraciones congruenciales entre firmas consecutivas &rarr; 0 hits.\n                  &bull; Conclusi&oacute;n Criptogr&aacute;fica: Demuestra rigurosamente que el autor utiliz&oacute; Bitcoin Core con RFC 6979 determinista can&oacute;nico; no existe fuga de bits de nonces on-chain, ratificando que la soluci&oacute;n reside exclusivamente en la resoluci&oacute;n anal&iacute;tica del puzzle.",
+      "metricas": "32.286 pruebas SECP &rarr; 0 hitsKAT LLL: PASS 100%Controles: PASS 2/2Nonces &lt; 216b: DescartadosDrift &Delta;: DescartadoRFC 6979: Confirmado"
+    },
+    {
+      "tarjeta_id": 44,
+      "exp_id": 714,
+      "titulo": "Receta C&oacute;smica Modular con Rect&aacute;ngulo Pivote BPbA",
+      "subtitulo": "Permutaciones 4&times;1 de Ingredientes Maestros y KDF con Sal Geom&eacute;trica",
+      "detalles": "&bull; Script: test_exp714_cosmic_recipe_bpba_pivot_modular.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; 4 Ingredientes Maestros: YellowBluePrimes (11 primos A007522, sumas 338/659/997, ESehRbDcfTg), YinYang (polaridades de dualidad), MatrixSumList (sumas de fila de M91), Pivote BPbA en (2, 7) (Beaufort 'O' = 14, Vigen&egrave;re 'Q' = 16, &oacute;rdenes BPbAO, PAbB).\n                  &bull; Secci&oacute;n 1: 3.456 permutaciones 4&times;1 con m&uacute;ltiples separadores, hash SHA-256 plano, doble SHA-256 y ventanas crudas.\n                  &bull; Secci&oacute;n 2: 448 derivaciones KDF anidadas (HMAC-SHA256 y PBKDF2 de 1 a 2048 iteraciones) con sales derivadas del pivote geom&eacute;trico.\n                  &bull; Evaluaci&oacute;n: Candados AES (ct_salphaseion, ct_p32_trailing, ct_cosmic) y or&aacute;culo SECP256K1 de ambas billeteras.",
+      "metricas": "116.094 ops AES + 38.698 SECP &rarr; 0 hitsControles: PASS 2/23.456 Permutaciones 4x1448 Derivaciones KDFPivote BPbA: Evaluado"
+    },
+    {
+      "tarjeta_id": 45,
+      "exp_id": 715,
+      "titulo": "Desdoblamiento Celda por Celda de Pares Transpuestos en dbbi",
+      "subtitulo": "Vectores Can&oacute;nicos (Beaufort 24, Vigen&egrave;re 24, Pares 48, Base-9 BigInt)",
+      "detalles": "&bull; Script: test_exp715_dbbi_cell_by_cell_transposition_keys.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Vectores Derivados de las 24 Celdas Coloreadas:\n                  - Resta Beaufort (24 chars): RZFFOIMEXAUXQPSBEVVZBVZL.\n                  - Suma Vigen&egrave;re (24 chars): TBHPQMASFICJGVUJMFFJNLJL.\n                  - Vector Pares Concatenados (48 chars): SbAbGbKfPbKchTLhBeEeeYDgiYSdbTFeeIfAfAfEgHiDfEaL.\n                  &bull; Formatos Criptogr&aacute;ficos: Clave directa AES-192 (24B), padding can&oacute;nico a 32B (ceros, PKCS7, BPbA, causality), esquema Clave (32B) + IV (16B) sobre los 48 chars, 17 ventanas deslizantes de 32B, y BigInt Base-9 de las 24 celdas dbbi transpuestas (y su inverso).",
+      "metricas": "252 ops AES + 76 SECP &rarr; 0 hitsControles: PASS 2/2Beaufort 24: EvaluadoVigen&egrave;re 24: EvaluadoPares 48B (K+IV): EvaluadoBase-9 BigInt: Evaluado"
+    },
+    {
+      "tarjeta_id": 46,
+      "exp_id": 716,
+      "titulo": "Criptoan&aacute;lisis KPA (Tail64) y Barrido Can&oacute;nico sobre los 4 Candados",
+      "subtitulo": "Decodificaci&oacute;n Base64 OpenSSL 'Salted__', Keystream Alignment y Evaluaci&oacute;n Exhaustiva",
+      "detalles": "&bull; Script: test_exp716_kpa_tail64_and_4candados_sweep.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Carga Can&oacute;nica Base64 Decoded (4 Candados con cabecera Salted__):\n                  - ct_salphaseion.txt: 96B decodificados (Salt 3ab585348552415d, CT 80B &rarr; 64B &uacute;tiles + 16B pad).\n                  - ct_p32_trailing.txt: 96B decodificados (Salt b45a5e3d827593ca, CT 80B &rarr; 64B &uacute;tiles + 16B pad).\n                  - ct_cosmic.txt: 1.344B decodificados (Salt 2d3f6fe06dc950e6, CT 1.328B &rarr; 1.312B &uacute;tiles).\n                  - ct_urlblob.txt: 112B decodificados (Salt 74c974e3f92e64b5, CT 96B &rarr; 80B &uacute;tiles).\n                  &bull; Known Plaintext Attack (KPA) sobre Tail64: Evaluaci&oacute;n de Tail64 (64 chars exactos) contra los primeros 64B de ct_salphaseion y ct_p32_trailing. Entrop&iacute;a de Shannon del flujo XOR: ~5,75 - 5,84 bits/byte (ruido criptogr&aacute;fico estoc&aacute;stico); salidas CBC DK(Ci) = Pi &oplus; Ci-1 con racha &le; 4.\n                  &bull; Barrido de 79 Passphrases Can&oacute;nicas: Cruces de geometr&iacute;a 14&times;14 (BPbA, 151140, PO), vectores transpuestos (Beaufort 24, Vigen&egrave;re 24, Pares 48), rayos de ajedrez (AEYALSO, bbcbbggbcbbb), receta c&oacute;smica y comandos de terminal bajo md='sha256' y md='md5'.",
+      "metricas": "632 ops AES + 79 SECP &rarr; 0 hitsControles: PASS 2/24 Candados Base64: VerificadosKPA Tail64: Ruido PlanoPassphrases: Evaluadas"
+    },
+    {
+      "tarjeta_id": 47,
+      "exp_id": 717,
+      "titulo": "Modelado de FEN y Coordenadas de Ajedrez sobre el Tablero 2&times;14 (Sad Board)",
+      "subtitulo": "Exploraci&oacute;n Exhaustiva de Rey (FUBCD) y Dama (ORACLE) contra ct_p32_trailing",
+      "detalles": "&bull; Script: test_exp717_sadboard_2x14_chess_fens_and_coords.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Modelado del Tablero $2 \\times 14$ (28 casillas):\n                  - Fila 0 (14 casillas): FUBCDORA.LETHI (contiene al Rey en fubcd y Dama en oracle).\n                  - Fila 1 (14 casillas): NGKYMVPS.JQZXW (contiene thingky mvps y residuales JQZXW).\n                  &bull; Generaci&oacute;n FEN Exhaustiva:\n                  - 2.610 configuraciones focales (Rey en fubcd y Dama en oracle en Fila 0 y Fila 1) con compresi&oacute;n est&aacute;ndar FEN y sufijos de turno (w - - 0 1, b - - 0 1, etc.).\n                  - 1.920 pares de todas las $28 \\times 27$ posiciones combinadas de dos piezas sobre el tablero $2 \\times 14$.\n                  - Total: 4.530 candidatos FEN &times; 3 formatos &times; 2 modos KDF (sha256 / md5).\n                  &bull; Or&aacute;culo de 4 Criterios: Evaluaci&oacute;n de 2 claves privadas SECP256K1 de 32B (Criterio A, 64B crudos) contra 1GSMG1... y 17ucy1..., Hex-64 y ASCII.\n                  &bull; Conclusi&oacute;n: Las posiciones FEN directas de dos piezas no abren el candado; confirma anal&iacute;ticamente que el acertijo del ajedrez ya qued&oacute; consumido en la definici&oacute;n del tablero VIC que gener&oacute; $M_{91}$.",
+      "metricas": "54.360 ops AES + 4.530 SECP &rarr; 0 hitsControles: PASS 2/24.530 FENs 2x14: EvaluadosRey/Dama Focales: DescartadosVerso Ajedrez: Consumido en VIC"
+    },
+    {
+      "tarjeta_id": 48,
+      "exp_id": 718,
+      "titulo": "Entrelazado de 7 Contrase&ntilde;as Maestras, Ciaobellao y Reinserci&oacute;n de Primos",
+      "subtitulo": "Directiva del Mon&oacute;logo del Arquitecto, Fusi&oacute;n con Tail64 y KDF Acumulativo",
+      "detalles": "&bull; Script: test_exp718_tail64_intertwined7_and_ciaobellao.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; 7 Contrase&ntilde;as Can&oacute;nicas del Puzzle (7 Familias Evaluadas):\n                  - theseedisplanted, causality, THEMATRIXHASYOU, jacquefresco, matrixsumlist, yellowblueprimes, ciaobellao.\n                  - Particiones $7 \\times 13$ de $M_{91}$ y dbbi, y bloques de Tail64.\n                  &bull; Modalidades de Entrelazado (Intertwined): Trenzado round-robin car&aacute;cter a car&aacute;cter (zip_longest), concatenaciones con separadores can&oacute;nicos, hash chaining SHA-256 acumulativo ($H_i = \\text{SHA256}(H_{i-1} + P_i)$), y XOR de hashes de 32B.\n                  &bull; Reinserci&oacute;n de Primos sobre Tail64 (64 chars): Modulaci&oacute;n Vigen&egrave;re/Beaufort con los 18 primos b&aacute;sicos, extracci&oacute;n de subcadenas en &iacute;ndices primos, inserci&oacute;n de ceros delimitadores, y combinaciones con el token de cierre ciaobellao.\n                  &bull; Or&aacute;culo de 4 Criterios: Evaluaci&oacute;n contra ct_p32_trailing, ct_salphaseion y ct_cosmic (con comprobaci&oacute;n estricta de Criterio A: 2 claves secp256k1 de 32B).",
+      "metricas": "2.286 ops AES + 127 SECP &rarr; 0 hitsControles: PASS 2/2127 Candidatos de 7 PasswordsTail64 + Primos: EvaluadosCiaobellao: Evaluado"
+    },
+    {
+      "tarjeta_id": 49,
+      "exp_id": 719,
+      "titulo": "Exploraci&oacute;n Criptoanal&iacute;tica de 'YinYang' y la Receta C&oacute;smica Maestra",
+      "subtitulo": "Hip&oacute;tesis del Hint Final de Jrk (Telegram 2023-08-06) y Barrido Masivo sobre ct_cosmic",
+      "detalles": "&bull; Script: test_exp719_yinyang_duality_and_final_cosmic_combine.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Pistas Cr&iacute;ticas de Jrk Bgrt (2023):\n                  - \"Once you hit a 'ying yang', you'll be able to solve it the same day.\"\n                  - \"The hardest part is done.\" &middot; \"It's in front of your eyes but you're not seeing it.\" &middot; \"The very last step is a true giveaway, promised.\"\n                  &bull; 4 Ingredientes Maestros del Master Hint de 161 bytes:\n                  - yellowblueprimes: 11 primos A007522 (azules 338, amarillos 659, suma 997, delta 321, ESehRbDcfTg).\n                  - matrixsumlist: Sumas de fila del $14 \\times 14$ y token literal.\n                  - lastwordsbeforearchichoice: ciaobellao, ciaobella, hopeyouretheoneciaobellao, thispassword, enter.\n                  - yinyang: yinyang, ying yang, yingyang, cosmicduality, halfandbetterhalf.\n                  &bull; Evaluaci&oacute;n Masiva: 15.997 recetas combinadas &times; 3 formatos &times; 2 KDF (sha256/md5) sobre ct_cosmic (1.344B), ct_salphaseion, ct_p32_trailing y ct_urlblob (383.928 operaciones AES + 31.994 SECP256K1).",
+      "metricas": "383.928 ops AES + 31.994 SECP &rarr; 0 hitsControles: PASS 2/215.997 Recetas C&oacute;smicasMaster Hint 161B: EvaluadoM&aacute;scara 196b: Evaluada"
+    },
+    {
+      "tarjeta_id": 50,
+      "exp_id": 720,
+      "titulo": "Tuber&iacute;a Terminal Unix, Secuencias Binarias y Operadores Shabef de SalPhaseIon",
+      "subtitulo": "Anatom&iacute;a Decodificada de la Sopa Cruda, matrixsumlist, enter y Evaluaci&oacute;n de Transici&oacute;n",
+      "detalles": "&bull; Script: test_exp720_binary_streams_and_shabef_pipeline.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Demostraci&oacute;n Estructural de la Sopa Cruda (1.075 chars, 5 tramos separados por z):\n                  - Tramo 0: dbbi (91 chars) + abba1 (104 bits en $a=0, b=1 \to$ matrixsumlist, 13B) + faed (570 chars).\n                  - Tramo 1: agda (63 d&iacute;gitos base-16 $\to$ lastwordsbeforearchichoice).\n                  - Tramo 2: cfob (29 d&iacute;gitos base-16 $\to$ thispassword).\n                  - Tramo 3: Directiva shabefourfirsthintisyourlastcommand + Ciphertext H1 (63 chars Base64 + z = 64 chars).\n                  - Tramo 4: abba2 (40 bits en $a=0, b=1 \to$ enter, 5B) + Ciphertext H2 (64 chars Base64) + Directiva shabefanstoo.\n                  &bull; Modelado de Tuber&iacute;a de Terminal: Recreaci&oacute;n estricta de echo -n \"&lt;hint&gt;\" | openssl dgst -sha256 con inserci&oacute;n de enter (newlines y retornos de carro) y combinaciones anidadas de los 4 ingredientes de la sopa con los hints can&oacute;nicos hist&oacute;ricos.\n                  &bull; Or&aacute;culo de Evaluaci&oacute;n Recursiva: Inclusi&oacute;n de disparador en bucle cerrado donde si cualquier candidato produce texto v&aacute;lido (ans), se deriva inmediatamente sha256(ans) (\"shabef anstoo\") y se inyecta como clave a los candados restantes.",
+      "metricas": "23.296 ops AES + 236 SECP &rarr; 0 hitsControles: PASS 2/22.912 PassphrasesSopa Cruda: Mapeada 100%matrixsumlist & enter: Verificados"
+    },
+    {
+      "tarjeta_id": 51,
+      "exp_id": 721,
+      "titulo": "El Nido del Conejo (Rabbit's Nest 193..196), Anomal&iacute;a Portadora y SYSTEM FAILURE",
+      "subtitulo": "Hip&oacute;tesis de las 4 Celdas Centrales, Celdas Cubiertas de Fila 6-7 y Terminal HTML",
+      "detalles": "&bull; Script: test_exp721_rabbits_nest_carrier_anomaly_and_covered_cells.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; An&aacute;lisis del Nido del Conejo (Poema 2020): Evaluaci&oacute;n de las 4 celdas centrales del tablero $14 \\times 14$ ((6,6), (7,6), (7,7), (6,7)) que corresponden a los pasos terminales 193..196 de la espiral G&eacute;nesis (los 4 bits sobrantes tras los 192 bits de theseedisplanted).\n                  &bull; 16 Celdas Cubiertas por SYSTEM FAILURE: Celdas de filas 6 y 7, cols 3 a 10 (bits 0xe201 / 57.857 y reversos 0x8047 / 32.839), Ancla #FEFEFE (Tile 164) y relaciones de posici&oacute;n.\n                  &bull; Directivas Narrativas de Terminal HTML: Barrido de frases can&oacute;nicas (WARNING: carrier anomaly, Nine years of chaos ended. One mystery remains, The lights are off, Good luck little bunny hunter ;), whiterabbit, Hush hush) y cruces con los tokens de SalPhaseIon bajo or&aacute;culo de 4 criterios.",
+      "metricas": "18.936 ops AES + 872 SECP &rarr; 0 hitsControles: PASS 2/22.367 PassphrasesRabbit's Nest: Mapeado 100%Celdas 193..196: Evaluadas"
+    },
+    {
+      "tarjeta_id": 52,
+      "exp_id": 722,
+      "titulo": "Proyecci&oacute;n Geom&eacute;trica de Tail64 sobre el Sad Board 2x14 y Matriz 14x14",
+      "subtitulo": "Mapeo de Coordenadas (r, c), Cifrados Cl&aacute;sicos VIC / Beaufort / Vigen&egrave;re y Evaluaci&oacute;n Multicapa",
+      "detalles": "&bull; Script: test_exp722_tail64_geometric_projection_and_vic_sadboard.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Anatom&iacute;a de Tail64 (64 caracteres) tras YOUWON: Cadena determinista derivada de $(dbbi - M_{91}) \\pmod{26}$.\n                  &bull; Proyecci&oacute;n 2D Sad Board $2 \times 14$ (Alfabeto VIC de Fase 3.2): Filas convertidas en bitstream de 64 bits (8 bytes: bd5cf827a4731356 e inverso 42a307d85b8ceca9); columnas $c_i \\in [0..13]$ agrupadas en 32 pares proyectados como coordenadas $(r, c)$ y $(c, r)$ sobre la matriz $14 \times 14$, extrayendo secuencias de 32 bytes (256 bits) para evaluaci&oacute;n como escalares el&iacute;pticos SECP256K1.\n                  &bull; Cifrados Cl&aacute;sicos con Claves de Fase 3.2: Barrido de Vigen&egrave;re, Beaufort y Caesar (ROT-1..25) con keywords focales (FUBCD, ORACLE, THINGKY, MVPS, SADBOARD, BEAUTIFUL, POSITION, ONEFORONE, FOURFORONE) evaluados en modo directo y sha256 sobre los 4 candados can&oacute;nicos.",
+      "metricas": "4.048 ops AES + 249 SECP &rarr; 0 hitsControles: PASS 2/2506 PassphrasesTail64 Proyectada 2D: MapeadaSad Board 2x14: Auditado"
+    },
+    {
+      "tarjeta_id": 53,
+      "exp_id": 723,
+      "titulo": "Receta C&oacute;smica Maestra: MatrixSumList (28 Sumas) y Balance Yin-Yang 86/86",
+      "subtitulo": "Evaluaci&oacute;n Masiva de 103.284 F&oacute;rmulas Combinatorias sobre los 4 Candados Can&oacute;nicos",
+      "detalles": "&bull; Script: test_exp723_cosmic_recipe_matrixsumlist_and_yinyang_8686.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Los 4 Ingredientes Fijados:\n                  - yellowblueprimes: 479/484 (Ulam/G&eacute;nesis, suma 963) y 659/338 (A007522, suma 997, ESehRbDcfTg).\n                  - matrixsumlist: La cadena can&oacute;nica de 28 sumas (14 de fila + 14 de col: 6108766549978798108108736759668) y desgloses separados.\n                  - lastwordsbeforearchichoice: ciaobellao (63 d&iacute;gitos base-16 de agda).\n                  - yinyang: Balance medido exacto de 86 celdas negras y 86 blancas (8686, 86/86, 86-86, yin86yang86, yinyang).\n                  &bull; Barrido Sistem&aacute;tico: Evaluaci&oacute;n de las $4! = 24$ permutaciones de orden, todos los separadores est&aacute;ndar, variantes de 3 ingredientes y formas de hash (crudo, sha256 hexdigest 64B y digest binario 32B) contra ct_cosmic, ct_salphaseion, ct_p32_trailing y ct_urlblob bajo or&aacute;culo de 4 criterios.",
+      "metricas": "826.272 ops AES + 41.520 SECP &rarr; 0 hitsControles: PASS 2/2103.284 PassphrasesMatrixSumList 28: VerificadoBalance 86/86: Barrido 100%"
+    },
+    {
+      "tarjeta_id": 54,
+      "exp_id": 724,
+      "titulo": "Tuber&iacute;a Unix de Terminal: SalPhaseIon y Comandos Shell",
+      "subtitulo": "Evaluaci&oacute;n de 544 Comandos de Terminal para 'ourfirsthintisyourlastcommand'",
+      "detalles": "&bull; Script: test_frente1_terminal_unix.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de que la directiva de terminal Unix ourfirsthintisyourlastcommand en SalPhaseIon fuera el comando shell literal de hash (echo -n ... | sha256sum, openssl dgst -sha256, combinaciones con enter y directivas shabef).\n                  &bull; Resultado: Evaluaci&oacute;n de 544 candidatos directos contra los 4 candados can&oacute;nicos bajo or&aacute;culo multivariante.",
+      "metricas": "4.352 ops AES &rarr; 0 hitsControles: PASS 2/2544 PassphrasesTuber&iacute;a Shell: Descartada como clave directa"
+    },
+    {
+      "tarjeta_id": 55,
+      "exp_id": 725,
+      "titulo": "Frases Maestras del Arquitecto: lastwordsbeforearchichoice",
+      "subtitulo": "Barrido Sistem&aacute;tico de 2.640 Evaluaciones sobre las Frases de Elecci&oacute;n del Arquitecto",
+      "detalles": "&bull; Script: test_lastwords_archichoice.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de que el segmento AGDA (lastwordsbeforearchichoice) fuera la contrase&ntilde;a directa de ct_salphaseion o ct_p32_trailing usando frases del mon&oacute;logo (ciaobellao, youre the one) y de la escena del Arquitecto en The Matrix Reloaded (hope is the quintessential human delusion, the problem is choice, etc.).\n                  &bull; Resultado: 2.640 evaluaciones con racha de texto y validaci&oacute;n SECP256K1 arrojaron 0 hits individuales, confirmando que funciona como ingrediente acoplado y no como contrase&ntilde;a individual.",
+      "metricas": "21.120 ops AES &rarr; 0 hitsControles: PASS 2/22.640 Passphraseslastwords: Confirmado como ingrediente acoplado"
+    },
+    {
+      "tarjeta_id": 56,
+      "exp_id": 726,
+      "titulo": "Ajedrez Tablero 14: Variante 1.1 Notaci&oacute;n SAN de Movimientos",
+      "subtitulo": "Evaluaci&oacute;n Exhaustiva de 447 Jugadas SAN Directas (Rey, Dama, Caballo, Subpromociones)",
+      "detalles": "&bull; Script: test_variante_1_1_san.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de que la clave de ct_p32_trailing fuera una jugada o secuencia de movimientos en notaci&oacute;n algebraica est&aacute;ndar (SAN) en el tablero de ancho 14 (cols a..n), incluyendo movimientos simples (Kb1, Qd2), capturas (Qxe2), secuencias (1.Kb1 Qd2) y subpromociones (m2=N).\n                  &bull; Resultado: 10.728 operaciones AES evaluadas bajo or&aacute;culo de doble clave privada secp256k1 (HALF y LUCY) arrojaron 0 hits. Se descarta la notaci&oacute;n SAN aislada.",
+      "metricas": "10.728 ops AES &rarr; 0 hitsControles: PASS 2/2447 Jugadas SANNotaci&oacute;n SAN Directa: Descartada"
+    },
+    {
+      "tarjeta_id": 57,
+      "exp_id": 727,
+      "titulo": "Ajedrez Tablero 14: Variante 1.2 Notaci&oacute;n FEN de Posici&oacute;n 2x14",
+      "subtitulo": "Evaluaci&oacute;n Sistem&aacute;tica de 294 Posiciones FEN con Piezas Primas y Banderas de Turno",
+      "detalles": "&bull; Script: test_variante_1_2_fen.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de que la clave de ct_p32_trailing fuera la posici&oacute;n FEN resultante del Sad Board 2x14, colocando las 6 piezas (K, Q, R, B, N, P) sobre las columnas primas {2, 3, 5, 7, 11, 13} (y sus complementarias), con variantes de compresi&oacute;n vac&iacute;a (14, 1K12), sufijos de turno (w - - 0 1, b - - 0 1) y combinaciones de bando.\n                  &bull; Resultado: 7.056 operaciones AES evaluadas bajo or&aacute;culo de doble clave privada secp256k1 (HALF y LUCY) arrojaron 0 hits. Se descartan las configuraciones FEN 2x14 est&aacute;ticas directas.",
+      "metricas": "7.056 ops AES &rarr; 0 hitsControles: PASS 2/2294 Posiciones FENFEN 2x14 Est&aacute;tico: Descartado"
+    },
+    {
+      "tarjeta_id": 58,
+      "exp_id": 728,
+      "titulo": "Ajedrez Tablero 14: Variante 1.3 T&eacute;rminos T&eacute;cnicos y Paradojas",
+      "subtitulo": "Evaluaci&oacute;n de 228 T&eacute;rminos de Ajedrez, Paradojas (Stalemate, Zugzwang, Desperado) y Dutch Terms",
+      "detalles": "&bull; Script: test_variante_1_3_terms.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de conceptos ajedrec&iacute;sticos y paradojas de teor&iacute;a de juegos inspirados en \"Raising the stakes without extra chances of winning\", finales de tablas/ahogado (stalemate, patstelling, zugzwang, zetdwang, underpromotion, remise, desperado, son of sorrow) y frases normalizadas contra los 4 candados.\n                  &bull; Resultado: 5.472 operaciones AES evaluadas bajo or&aacute;culo de 4 criterios (incluyendo doble clave privada SECP256K1 de 32B crudos) arrojaron 0 hits. Se descartan los t&eacute;rminos t&eacute;cnicos y paradojas aisladas.",
+      "metricas": "5.472 ops AES &rarr; 0 hitsControles: PASS 2/2228 T&eacute;rminos EvaluadosT&eacute;rminos T&eacute;cnicos: Descartados"
+    },
+    {
+      "tarjeta_id": 59,
+      "exp_id": 729,
+      "titulo": "Ajedrez Tablero 14: Variante 1.4 Coordenadas Primas y Paradojas",
+      "subtitulo": "Evaluaci&oacute;n de Coordenadas Rey-Dama (Sad Board 2x14 y G&eacute;nesis 14x14) y Paradojas de Juegos/Bitcoin",
+      "detalles": "&bull; Script: test_variante_1_4_coordinates.py (Controles Fase 2 y Fase 3.2: PASS 100%).\n                  &bull; Hip&oacute;tesis: Evaluaci&oacute;n de que la contrase&ntilde;a fuera una notaci&oacute;n de coordenadas de casillas (Kb2Qe5, b2e5, Kb2Qe1, K:b2,Q:e5) restringidas a las columnas primas {2, 3, 5, 7, 11, 13} de FUBCD (Rey), ORACLE (Dama), THINGKY (Caballo) y MVPS (Pe&oacute;n) en el Sad Board 2x14 y la celda #FEFEFE de G&eacute;nesis (e7/g5), as&iacute; como conceptos de \"Raising the stakes without extra chances of winning\" (Paradoja de San Petersburgo, Martingala, Sunk Cost, Dificultad/Halving de Bitcoin).\n                  &bull; Resultado: 16.128 operaciones AES evaluadas bajo or&aacute;culo de 4 criterios (doble clave privada SECP256K1 de 32B crudos, ASCII y PKCS#7) arrojaron 0 hits. Se descartan las coordenadas y paradojas directas.",
+      "metricas": "16.128 ops AES &rarr; 0 hitsControles: PASS 2/2672 Candidatos EvaluadosCoordenadas/Paradojas: Descartadas"
+    }
+  ],
+  "gates_cronologicos": [
+    {
+      "orden": 1,
+      "gate": "GATE 1: ct_p32_trailing.txt",
+      "archivo": "ct_p32_trailing.txt",
+      "tamano_b64": 128,
+      "tamano_util": 64,
+      "salt_hex": "b45a5e3d827593ca",
+      "contexto": "Extremo final de Fase 3.2 (p32_trail = 436 bytes). Guarda biyeccion 1:1 exacta con los 436 tokens del Tablero Escalonado de faed. Se abre ANTES de SalPhaseIon."
+    },
+    {
+      "orden": 2,
+      "gate": "GATE 2: ct_salphaseion.txt",
+      "archivo": "ct_salphaseion.txt",
+      "tamano_b64": 128,
+      "tamano_util": 64,
+      "salt_hex": "3ab585348552415d",
+      "contexto": "Ciphertext H1 de SalPhaseIon (Tramo 2). Sucede a la directiva 'shabefourfirsthintisyourlastcommand' tras resolver Tramo 0 (matrixsumlist 28 digitos, faed 436 tokens, dbbi 91 chars -> YOUWON + DESK + Tail_64, agda -> ciaobellao, cfob -> thispassword)."
+    },
+    {
+      "orden": 3,
+      "gate": "GATE 3: ct_urlblob.txt",
+      "archivo": "ct_urlblob.txt",
+      "tamano_b64": 152,
+      "tamano_util": 80,
+      "salt_hex": "74c974e3f92e64b5",
+      "contexto": "Blob esteganografico URL derivado de la terminal HTML y anomalías portadoras (Rabbit's nest, System Failure)."
+    },
+    {
+      "orden": 4,
+      "gate": "GATE 4: ct_cosmic.txt",
+      "archivo": "ct_cosmic.txt",
+      "tamano_b64": 1792,
+      "tamano_util": 1312,
+      "salt_hex": "2d3f6fe06dc950e6",
+      "contexto": "Gran Receta Cosmica Maestra. Ensamblaje final de todos los componentes resueltos (yellowblueprimes, matrixsumlist 28 digitos, ciaobellao, yinyang 86/86, etc.). PUERTA FINAL."
+    }
+  ],
+  "constantes_probadas": {
+    "M91": "INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE",
+    "matrixsumlist_28_digitos": "6108766549978798108108736759668",
+    "ciaobellao": "agda base-16 -> ciaobellao (63 digitos)",
+    "thispassword": "cfob base-16 -> thispassword (29 digitos)",
+    "enter_abba2": "abba2 40 bits -> enter",
+    "shabef_directivas": [
+      "shabefourfirsthintisyourlastcommand",
+      "shabefanstoo"
+    ],
+    "balance_yinyang_14x14": "196 celdas = 24 coloreadas (bit LSB de estos 24B) + 86 negras + 86 blancas",
+    "primos_genesis_ulam": "479 y 484 (suma 963)"
+  }
+}

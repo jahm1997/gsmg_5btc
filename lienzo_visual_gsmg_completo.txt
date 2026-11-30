@@ -1,0 +1,302 @@
+====================================================================================================
+EL GRAN LIENZO VISUAL ASCII 2D DEL RETO GSMG 5 BTC ('TODO ES TODO @MAPA_GSMG.html')
+Directiva del Usuario: Poner todas las piezas en ASCII 2D, mover e intercambiar filas
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+LIENZO 1: PARRILLA DE ANCHO GÉNESIS 14 ('as wide as the first one seen')
+----------------------------------------------------------------------------------------------------
+
+[Componente: 01_genesis_tablero (len=196, 14 filas de 14)]
+  Fila 000 | 01_genesis_tablero | WWKKWBWWKWKKWY |
+  Fila 001 | 01_genesis_tablero | KKBKWWKKKWBWKK |
+  Fila 002 | 01_genesis_tablero | KKWKKKWBWWKWWK |
+  Fila 003 | 01_genesis_tablero | WKKWBWWWWKKKWK |
+  Fila 004 | 01_genesis_tablero | WBKWWWKKWYWKKW |
+  Fila 005 | 01_genesis_tablero | KWWKKWYWKWYWKK |
+  Fila 006 | 01_genesis_tablero | KWWBKKWWWKWYWW |
+  Fila 007 | 01_genesis_tablero | BKKWFWWWWWKWYW |
+  Fila 008 | 01_genesis_tablero | WWWKKBWKKKKKWB |
+  Fila 009 | 01_genesis_tablero | KKBKKKYWKKWWWK |
+  Fila 010 | 01_genesis_tablero | KKWKWWWYWKKWKK |
+  Fila 011 | 01_genesis_tablero | KKKKWWKWBWKKWW |
+  Fila 012 | 01_genesis_tablero | WBWKKKWKWYWKKW |
+  Fila 013 | 01_genesis_tablero | WKBWKKWKKWBWKK |
+
+[Componente: 02_theseedisplanted (len=16, 2 filas de 14)]
+  Fila 014 | 02_theseedisplante | theseedisplant |
+  Fila 015 | 02_theseedisplante | ed............ |
+
+[Componente: 03_matrixsumlist (len=31, 3 filas de 14)]
+  Fila 016 | 03_matrixsumlist   | 61087665499787 |
+  Fila 017 | 03_matrixsumlist   | 98108108736759 |
+  Fila 018 | 03_matrixsumlist   | 668........... |
+
+[Componente: 04_yellowblueprimes (len=6, 1 filas de 14)]
+  Fila 019 | 04_yellowblueprime | 479484........ |
+
+[Componente: 05_fase1_flower (len=53, 4 filas de 14)]
+  Fila 020 | 05_fase1_flower    | theflowerbloss |
+  Fila 021 | 05_fase1_flower    | omsthroughwhat |
+  Fila 022 | 05_fase1_flower    | seemstobeaconc |
+  Fila 023 | 05_fase1_flower    | retesurface... |
+
+[Componente: 06_fase2_causality (len=9, 1 filas de 14)]
+  Fila 024 | 06_fase2_causality | causality..... |
+
+[Componente: 07_fase3_ans227 (len=227, 17 filas de 14)]
+  Fila 025 | 07_fase3_ans227    | causalitySafen |
+  Fila 026 | 07_fase3_ans227    | etLunaHSM11110 |
+  Fila 027 | 07_fase3_ans227    | 0x736B6E616220 |
+  Fila 028 | 07_fase3_ans227    | 726F662074756F |
+  Fila 029 | 07_fase3_ans227    | 6C69616220646E |
+  Fila 030 | 07_fase3_ans227    | 6F63657320666F |
+  Fila 031 | 07_fase3_ans227    | 206B6E69726220 |
+  Fila 032 | 07_fase3_ans227    | 6E6F20726F6C6C |
+  Fila 033 | 07_fase3_ans227    | 65636E61684320 |
+  Fila 034 | 07_fase3_ans227    | 39303032206E61 |
+  Fila 035 | 07_fase3_ans227    | 4A203330207365 |
+  Fila 036 | 07_fase3_ans227    | 6D695420656854 |
+  Fila 037 | 07_fase3_ans227    | B5KR/1r5B/2R5/ |
+  Fila 038 | 07_fase3_ans227    | 2b1p1p1/2P1k1P |
+  Fila 039 | 07_fase3_ans227    | 1/1p2P2p/1P2P2 |
+  Fila 040 | 07_fase3_ans227    | P/3N1N2 b - -  |
+  Fila 041 | 07_fase3_ans227    | 0 1........... |
+
+[Componente: 08_fase32_jacque (len=62, 5 filas de 14)]
+  Fila 042 | 08_fase32_jacque   | jacquefrescogi |
+  Fila 043 | 08_fase32_jacque   | veitjustonesec |
+  Fila 044 | 08_fase32_jacque   | ondheisenbergs |
+  Fila 045 | 08_fase32_jacque   | uncertaintypri |
+  Fila 046 | 08_fase32_jacque   | nciple........ |
+
+[Componente: 09_m91_plain (len=91, 7 filas de 14)]
+  Fila 047 | 09_m91_plain       | incaseyoumanag |
+  Fila 048 | 09_m91_plain       | etocrackthisth |
+  Fila 049 | 09_m91_plain       | eprivatekeysbe |
+  Fila 050 | 09_m91_plain       | longtohalfandb |
+  Fila 051 | 09_m91_plain       | etterhalfandth |
+  Fila 052 | 09_m91_plain       | eyalsoneedfund |
+  Fila 053 | 09_m91_plain       | stolive....... |
+
+[Componente: 10_vigenere_vic (len=28, 2 filas de 14)]
+  Fila 054 | 10_vigenere_vic    | FUBCDORA.LETHI |
+  Fila 055 | 10_vigenere_vic    | NGKYMVPS.JQZXW |
+
+[Componente: 11_vigenere_vic14 (len=14, 1 filas de 14)]
+  Fila 056 | 11_vigenere_vic14  | FUBCDORA.LETHI |
+
+[Componente: 12_payload_91 (len=91, 7 filas de 14)]
+  Fila 057 | 12_payload_91      | VOZIJBDTIQBRGV |
+  Fila 058 | 12_payload_91      | EOMZNBCYOUWONX |
+  Fila 059 | 12_payload_91      | CPKWGBNAXDGJGD |
+  Fila 060 | 12_payload_91      | UNNVMPABTAFPAA |
+  Fila 061 | 12_payload_91      | XMJYLZBUWERDNX |
+  Fila 062 | 12_payload_91      | YDESKUOBXCAMVD |
+  Fila 063 | 12_payload_91      | JLQTSGA....... |
+
+[Componente: 13_tail_64 (len=64, 5 filas de 14)]
+  Fila 064 | 13_tail_64         | XCPKWGBNAXDGJG |
+  Fila 065 | 13_tail_64         | DUNNVMPABTAFPA |
+  Fila 066 | 13_tail_64         | AXMJYLZBUWERDN |
+  Fila 067 | 13_tail_64         | XYDESKUOBXCAMV |
+  Fila 068 | 13_tail_64         | DJLQTSGA...... |
+
+[Componente: 14_s0_youwon_desk (len=91, 7 filas de 14)]
+  Fila 069 | 14_s0_youwon_desk  | vozijbdtiqbrgv |
+  Fila 070 | 14_s0_youwon_desk  | eomznbcyouwonx |
+  Fila 071 | 14_s0_youwon_desk  | cpkwgbnaxdgjgd |
+  Fila 072 | 14_s0_youwon_desk  | unnvmpabtafpaa |
+  Fila 073 | 14_s0_youwon_desk  | xmjylzbuwerdnx |
+  Fila 074 | 14_s0_youwon_desk  | ydeskuobxcamvd |
+  Fila 075 | 14_s0_youwon_desk  | jlqtsga....... |
+
+[Componente: 15_ciaobellao (len=10, 1 filas de 14)]
+  Fila 076 | 15_ciaobellao      | ciaobellao.... |
+
+[Componente: 16_dbbi (len=91, 7 filas de 14)]
+  Fila 077 | 16_dbbi            | dbbibfbhccbegb |
+  Fila 078 | 16_dbbi            | ihabebeihbegge |
+  Fila 079 | 16_dbbi            | gebebbgehhebhh |
+  Fila 080 | 16_dbbi            | fbabfdhbeffcdb |
+  Fila 081 | 16_dbbi            | bfcccgbfbeegge |
+  Fila 082 | 16_dbbi            | cbedcibfbffgig |
+  Fila 083 | 16_dbbi            | beeeabe....... |
+
+[Componente: 17_abba1 (len=104, 8 filas de 14)]
+  Fila 084 | 17_abba1           | abbabbababbaaa |
+  Fila 085 | 17_abba1           | ababbbabaaabbb |
+  Fila 086 | 17_abba1           | aabaabbabaabab |
+  Fila 087 | 17_abba1           | bbbaaaabbbaabb |
+  Fila 088 | 17_abba1           | abbbabababbabb |
+  Fila 089 | 17_abba1           | ababbabbaaabba |
+  Fila 090 | 17_abba1           | baababbbaabbab |
+  Fila 091 | 17_abba1           | bbabaa........ |
+
+[Componente: 18_faed (len=570, 41 filas de 14)]
+  Fila 092 | 18_faed            | faedggeedfcbda |
+  Fila 093 | 18_faed            | bhhggcadcfeddg |
+  Fila 094 | 18_faed            | fdgbgigaaedggi |
+  Fila 095 | 18_faed            | afaecghggcdaih |
+  Fila 096 | 18_faed            | ehahbahigceifg |
+  Fila 097 | 18_faed            | bfgefgaifabifa |
+  Fila 098 | 18_faed            | gaegeacgbbeagf |
+  Fila 099 | 18_faed            | ggeeggafbacgfc |
+  Fila 100 | 18_faed            | dbeiffaafcidah |
+  Fila 101 | 18_faed            | gdeefghhcggaeg |
+  Fila 102 | 18_faed            | debhhegeghcega |
+  Fila 103 | 18_faed            | dfbdiagefcicgg |
+  Fila 104 | 18_faed            | ifdcgaaggfbiga |
+  Fila 105 | 18_faed            | icfbhecaecbcei |
+  Fila 106 | 18_faed            | aicebgbgiecdeg |
+  Fila 107 | 18_faed            | gfgegaedggfiic |
+  Fila 108 | 18_faed            | iiififhggcgfgd |
+  Fila 109 | 18_faed            | cdggefcbeeigef |
+  Fila 110 | 18_faed            | ibgibggghhfbcg |
+  Fila 111 | 18_faed            | ifdehedfdagicd |
+  Fila 112 | 18_faed            | bhicgaiedaehah |
+  Fila 113 | 18_faed            | ghhcihdghfhbii |
+  Fila 114 | 18_faed            | cecbiichihiiig |
+  Fila 115 | 18_faed            | iddgehhdfdchcb |
+  Fila 116 | 18_faed            | afgfbhaheagege |
+  Fila 117 | 18_faed            | cafehgcfggggca |
+  Fila 118 | 18_faed            | gfhhghbaihidie |
+  Fila 119 | 18_faed            | hhfdeggdgcihgg |
+  Fila 120 | 18_faed            | ggghadahigigbg |
+  Fila 121 | 18_faed            | ecgedfcdggaccd |
+  Fila 122 | 18_faed            | ehiicigfbffhgg |
+  Fila 123 | 18_faed            | aeidbbeibbeiif |
+  Fila 124 | 18_faed            | dgfdhieeeieeec |
+  Fila 125 | 18_faed            | ifdgdahdiggfhe |
+  Fila 126 | 18_faed            | gfiaffiggbcbce |
+  Fila 127 | 18_faed            | hceabfbedbiibf |
+  Fila 128 | 18_faed            | bfdedeehgigfaa |
+  Fila 129 | 18_faed            | iggagbeiichied |
+  Fila 130 | 18_faed            | ifbehgbccahhbi |
+  Fila 131 | 18_faed            | ibibbibdcbahai |
+  Fila 132 | 18_faed            | dhfahiihic.... |
+
+[Componente: 19_agda (len=63, 5 filas de 14)]
+  Fila 133 | 19_agda            | agdafaoaheiecg |
+  Fila 134 | 19_agda            | gchgicbbhcgbeh |
+  Fila 135 | 19_agda            | cfcoabicfdhhcd |
+  Fila 136 | 19_agda            | bbcagbdaiobbgb |
+  Fila 137 | 19_agda            | eadedde....... |
+
+[Componente: 20_cfob (len=29, 3 filas de 14)]
+  Fila 138 | 20_cfob            | cfobfdhgdobdgo |
+  Fila 139 | 20_cfob            | oiigdocdaoofid |
+  Fila 140 | 20_cfob            | h............. |
+
+[Componente: 21_abba2 (len=40, 3 filas de 14)]
+  Fila 141 | 21_abba2           | abbaabababbabb |
+  Fila 142 | 21_abba2           | baabbbabaaabba |
+  Fila 143 | 21_abba2           | abababbbaaba.. |
+
+[Componente: 22_hint_29 (len=29, 3 filas de 14)]
+  Fila 144 | 22_hint_29         | ourfirsthintis |
+  Fila 145 | 22_hint_29         | yourlastcomman |
+  Fila 146 | 22_hint_29         | d............. |
+
+[Componente: 23_shabef (len=6, 1 filas de 14)]
+  Fila 147 | 23_shabef          | shabef........ |
+
+[Componente: 24_shabefanstoo (len=12, 1 filas de 14)]
+  Fila 148 | 24_shabefanstoo    | shabefanstoo.. |
+
+[Componente: 25_h1_b64 (len=63, 5 filas de 14)]
+  Fila 149 | 25_h1_b64          | U2FsdGVkX186tY |
+  Fila 150 | 25_h1_b64          | U0hVJBXXUnBUO7 |
+  Fila 151 | 25_h1_b64          | C0+X4KUWnWkCvo |
+  Fila 152 | 25_h1_b64          | ZSxbRD3wNsGWVH |
+  Fila 153 | 25_h1_b64          | efvdrd9....... |
+
+[Componente: 26_h2_b64 (len=64, 5 filas de 14)]
+  Fila 154 | 26_h2_b64          | QvX0t8v3jPB4ok |
+  Fila 155 | 26_h2_b64          | pspxebRi6sE1BM |
+  Fila 156 | 26_h2_b64          | l5HI8Rku+KejUq |
+  Fila 157 | 26_h2_b64          | TvdWOX6nQjSpep |
+  Fila 158 | 26_h2_b64          | XwGuN/jJ...... |
+
+
+----------------------------------------------------------------------------------------------------
+LIENZO 2: EL TABLERO GLOBAL (1 EN CADA FILA TODO JUNTO)
+----------------------------------------------------------------------------------------------------
+  Fila 00 | 01_genesis_tablero     | WWKKWBWWKWKKWYKKBKWWKKKWBWKKKKWKKKWBWWKWWKWKKWBWWWWKKKWKWBKWWWKK ... (len=196)
+  Fila 01 | 02_theseedisplanted    | theseedisplanted 
+  Fila 02 | 03_matrixsumlist       | 6108766549978798108108736759668 
+  Fila 03 | 04_yellowblueprimes    | 479484 
+  Fila 04 | 05_fase1_flower        | theflowerblossomsthroughwhatseemstobeaconcretesurface 
+  Fila 05 | 06_fase2_causality     | causality 
+  Fila 06 | 07_fase3_ans227        | causalitySafenetLunaHSM111100x736B6E616220726F662074756F6C696162 ... (len=227)
+  Fila 07 | 08_fase32_jacque       | jacquefrescogiveitjustonesecondheisenbergsuncertaintyprinciple 
+  Fila 08 | 09_m91_plain           | incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhal ... (len=91)
+  Fila 09 | 10_vigenere_vic        | FUBCDORA.LETHINGKYMVPS.JQZXW 
+  Fila 10 | 11_vigenere_vic14      | FUBCDORA.LETHI 
+  Fila 11 | 12_payload_91          | VOZIJBDTIQBRGVEOMZNBCYOUWONXCPKWGBNAXDGJGDUNNVMPABTAFPAAXMJYLZBU ... (len=91)
+  Fila 12 | 13_tail_64             | XCPKWGBNAXDGJGDUNNVMPABTAFPAAXMJYLZBUWERDNXYDESKUOBXCAMVDJLQTSGA 
+  Fila 13 | 14_s0_youwon_desk      | vozijbdtiqbrgveomznbcyouwonxcpkwgbnaxdgjgdunnvmpabtafpaaxmjylzbu ... (len=91)
+  Fila 14 | 15_ciaobellao          | ciaobellao 
+  Fila 15 | 16_dbbi                | dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbf ... (len=91)
+  Fila 16 | 17_abba1               | abbabbababbaaaababbbabaaabbbaabaabbabaababbbbaaaabbbaabbabbbabab ... (len=104)
+  Fila 17 | 18_faed                | faedggeedfcbdabhhggcadcfeddgfdgbgigaaedggiafaecghggcdaihehahbahi ... (len=570)
+  Fila 18 | 19_agda                | agdafaoaheiecggchgicbbhcgbehcfcoabicfdhhcdbbcagbdaiobbgbeadedde 
+  Fila 19 | 20_cfob                | cfobfdhgdobdgooiigdocdaoofidh 
+  Fila 20 | 21_abba2               | abbaabababbabbbaabbbabaaabbaabababbbaaba 
+  Fila 21 | 22_hint_29             | ourfirsthintisyourlastcommand 
+  Fila 22 | 23_shabef              | shabef 
+  Fila 23 | 24_shabefanstoo        | shabefanstoo 
+  Fila 24 | 25_h1_b64              | U2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9 
+  Fila 25 | 26_h2_b64              | QvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJ 
+  Fila 26 | 27_sopa_1075           | dbbibfbhccbegbihabebeihbeggegebebbgehhebhhfbabfdhbeffcdbbfcccgbf ... (len=1075)
+
+
+----------------------------------------------------------------------------------------------------
+LIENZO 3: MOSAICOS BIDIMENSIONALES CON FILTROS DE DENSIDAD HALFTONE Y YIN-YANG
+----------------------------------------------------------------------------------------------------
+
+--- TABLERO GÉNESIS 14x14 EN SOMBREADO HALFTONE (Negro='█', Blanco='.', Azul='#', Amarillo='*', F='@') ---
+  Fila 00: WWKKWBWWKWKKWY   |   ..██.#..█.██.*
+  Fila 01: KKBKWWKKKWBWKK   |   ██#█..███.#.██
+  Fila 02: KKWKKKWBWWKWWK   |   ██.███.#..█..█
+  Fila 03: WKKWBWWWWKKKWK   |   .██.#....███.█
+  Fila 04: WBKWWWKKWYWKKW   |   .#█...██.*.██.
+  Fila 05: KWWKKWYWKWYWKK   |   █..██.*.█.*.██
+  Fila 06: KWWBKKWWWKWYWW   |   █..#██...█.*..
+  Fila 07: BKKWFWWWWWKWYW   |   #██.@.....█.*.
+  Fila 08: WWWKKBWKKKKKWB   |   ...██#.█████.#
+  Fila 09: KKBKKKYWKKWWWK   |   ██#███*.██...█
+  Fila 10: KKWKWWWYWKKWKK   |   ██.█...*.██.██
+  Fila 11: KKKKWWKWBWKKWW   |   ████..█.#.██..
+  Fila 12: WBWKKKWKWYWKKW   |   .#.███.█.*.██.
+  Fila 13: WKBWKKWKKWBWKK   |   .█#.██.██.#.██
+
+--- tail_64 (8x8) EN SOMBREADO HALFTONE (Romano='█', Cero='0', Letra='.') ---
+  Fila 00: X C P K W G B N   |   █ █ . . . . . .
+  Fila 01: A X D G J G D U   |   0 █ █ . . . █ .
+  Fila 02: N N V M P A B T   |   . . █ █ . 0 . .
+  Fila 03: A F P A A X M J   |   0 . . 0 0 █ █ .
+  Fila 04: Y L Z B U W E R   |   . █ . . . . . .
+  Fila 05: D N X Y D E S K   |   █ . █ . █ . . .
+  Fila 06: U O B X C A M V   |   . . . █ █ 0 █ █
+  Fila 07: D J L Q T S G A   |   █ . █ . . . . 0
+
+--- tail_64 (8x8) INVERTIDO DE ATRÁS HACIA DELANTE [::-1] ---
+  Fila 00: A G S T Q L J D   |   0 . . . . █ . █
+  Fila 01: V M A C X B O U   |   █ █ 0 █ █ . . .
+  Fila 02: K S E D Y X N D   |   . . . █ . █ . █
+  Fila 03: R E W U B Z L Y   |   . . . . . . █ .
+  Fila 04: J M X A A P F A   |   . █ █ 0 0 . . 0
+  Fila 05: T B A P M V N N   |   . . 0 . █ █ . .
+  Fila 06: U D G J G D X A   |   . █ . . . █ █ 0
+  Fila 07: N B G W K P C X   |   . . . . . . █ █
+
+--- tail_64 REORDENADO VERTICALMENTE POR PERMUTACIÓN sigma = [3, 4, 6, 0, 7, 1, 2, 5] ---
+  Pos 00 (Orig 03): A F P A A X M J   |   0 . . 0 0 █ █ .
+  Pos 01 (Orig 04): Y L Z B U W E R   |   . █ . . . . . .
+  Pos 02 (Orig 06): U O B X C A M V   |   . . . █ █ 0 █ █
+  Pos 03 (Orig 00): X C P K W G B N   |   █ █ . . . . . .
+  Pos 04 (Orig 07): D J L Q T S G A   |   █ . █ . . . . 0
+  Pos 05 (Orig 01): A X D G J G D U   |   0 █ █ . . . █ .
+  Pos 06 (Orig 02): N N V M P A B T   |   . . █ █ . 0 . .
+  Pos 07 (Orig 05): D N X Y D E S K   |   █ . █ . █ . . .

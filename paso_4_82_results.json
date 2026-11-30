@@ -1,0 +1,18 @@
+{
+  "paso": "4.82",
+  "descripcion": "Criba Romana Nativa {c, d, i} en a..i, dbbi (17/74), faed, agda y cfob",
+  "total_candidatos_base": 754,
+  "total_evaluaciones_openssl": 22620,
+  "total_evaluaciones_secp": 1277,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "m91_cdi_17": "iaumekondterelson",
+  "m91_nocdi_74": "ncseyoanagtocracthistheprivatekeysbelongthalfabethalfandthyaneedfudstolive",
+  "tiempo_segundos": 1.72
+}

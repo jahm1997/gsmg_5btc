@@ -1,0 +1,224 @@
+{
+  "paso": "6.05",
+  "demostracion": 136,
+  "fase": "Fase 6: La Resolución Final de YinYang y el Baúl de Claves Privadas",
+  "fecha": "2026-11-23 14:19:21",
+  "num_candidatos": 895,
+  "total_openssl_ops": 10740,
+  "total_secp_ops": 960,
+  "duracion_segundos": 0.6923539638519287,
+  "ops_por_segundo": 16898.870535682003,
+  "hits_openssl_count": 47,
+  "hits_secp_count": 0,
+  "hits_openssl": [
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "sswordmatrixsumlistenterHANDY000",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "OÊ´x¾(' Üx\f\u0000¢ÿ)\u001eì6]#;\u001e\u000b\u000eFD\u0012\u0017\u0003"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "B´}Ð±b­©·6X4«$1ÀK\u0004£|nq-ó@\nü}",
+      "racha": 7,
+      "valid_pad": true,
+      "preview": "B9d1½âãôï\u000f°Â\b3ÿ;s¿Ò\u00110q^A§´{wUaQ"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "f7a01bda1d87a4153a8a14020055d0c2a2a22114f0687e500ddbee1b214427b2",
+      "racha": 6,
+      "valid_pad": true,
+      "preview": "ëÌ¿ó°(¸1¨u!\u000b1\u0018¾¾ýB¢RïI¤ÂüÆ|V"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "331 yellowblueprimes 6108766549978798108108736759668 ciaobellao",
+      "racha": 4,
+      "valid_pad": true,
+      "preview": "foå^\nþ$ÉH¼³~¿,-EvÉ\\ûk\u0017ÿDOÁvÅ!"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "yellowblueprimes 6108766549978798108108736759668 ciaobellao MMMD",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "RKÅ7\u0017´¬»,K\u0014e\u0004YüÂ&\røØ¥Ôk4âü\\"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "d887b62de5967623bbe4c0388f261e2025594e3a93dc412708c7f70622917bf6",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": "õRL<f<ó<ùÿ\u0010ÂX§ý]K¶ü\rp)J¯g¦t2ýé"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "qF$&>\b/m4\u0010\rlÔ\u000b0V\u0005$±BM¢\u0014<Qkì$",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "÷k<Mû3\u0018\rØ§©±Mµ^9%ñqíÂ\u001c\u001fûé"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "1fa777ed7b9297854c1039a5074d37dc281662a4e29eeb48f019dd593072519d",
+      "racha": 7,
+      "valid_pad": true,
+      "preview": "ª1hZüWL3]p\u001bQä$iÇ\u0011?Ø\u001ekN¼â\nß÷"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "fe0f02265950aec1f5bb0f40cb54eb266f96c44c7d28522e27aef12e13789a45",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": ":aQÁüÓ»¥ÆÔ\u000fv¿íÕ\nk,; þ+0n­I%"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": ",\t¼g+E=ú»?»µ{/üÅ53\u0016ù&±Á\u0010\u0015\u0000÷r\td",
+      "racha": 4,
+      "valid_pad": true,
+      "preview": "qSÕËÅ\u000fÚ&µ\u0014Ö¡»å~­g÷$QV mzù\\"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "7·\bçÇ\u0016´JÜÛnR@È½98 gAs7W²Ñ\u001bÏ",
+      "racha": 19,
+      "valid_pad": true,
+      "preview": "zÌ\u001f½åg\u0005á¥Wö0t&PqucxEsN4jP^Z2uS"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "479484matrixsumlistciaobellaodesk",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "Î³\tr<§¾¯\u0003¬Á¬tÂÀDç Õ\u0013¨Ê,\nµq¯Î´Â"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "b2f49bf9fbc0de05d8b3fb49d014e77e5d74f0b72d3782622afd29f4b4f4d30c",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "#ó¹°%\u000bæJÖÅ§\u0007[OØ/c¬/\u0014'ë\u0011\u0012âo\u000f©"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "`¦$L|\u001a¼½Á§\u0010ig\u0012ÏPµ»2×jk,Ly\u0017À3©I",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": "­¼w±ü¼ð²ñõ\u0001\u001cEØ\u0011$×ðnm\u0019\\UpûxLnòõß"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": "09a9eeb702b9ed4ede025d1c881315d42dea2e28fb1488128f7788a2d29eb145",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "lZh²Æñfv\u0018°ÌíÄyJ\u0013ß@Å\byÕ%B÷Í"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "479484matrixsumlistciaobellao2238",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "Òô¿|pcÏ\u000eh\u000e¤\u0006ÿ\u000b;\u000e¾\u0001äp¢¼@×®þK"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "fd04eebfd306afa11f71b80386123936c84086b68e1164a328dcf4f3170c090d",
+      "racha": 16,
+      "valid_pad": false,
+      "preview": "\u0005W\u0014b\u0004n\u0010BÊ\u0013vÈÙB\u0000é^§z\u001aa-³Ñ\u000b$§Ø·"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "yellowblueprimesmatrixsumlistciaobellaoeskuaqetggjuoefenuqyheutq",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": "fòf\u0014h5¶¶GÜÊ½f[\u000bå¯ÍÕ\u0004ªIu¡½ö ="
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "è¾\u001båf\u000e²\u0010[\u0006Ì¾_QI ­±\u0002:«E!\u000bUæµ\u000fÓ¹",
+      "racha": 4,
+      "valid_pad": true,
+      "preview": "3Ö¨hj\u0015mÄ\u0004û\u000fèÇ{b\\Á.ûv\u001c\u000169£7V"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "\\ý`PbHÿä\u000f6 [ó)Ù3? ÇÁ\u0001!ô¾\u00023",
+      "racha": 7,
+      "valid_pad": true,
+      "preview": "\u0019Ù[Ì\u0002õ\nq\u0003á\u0007Ñ}¤\u0013TÒ¬ËK"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "candidato": "479484 6108766549978798108108736759668 ciaobellao 24289753339614",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "E\u0007ëõò$ò.o1M£µ|\u001cÜÝ¥ÔÅàÉÃ\u000eªqfÜ"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "à`\u00165\u0004\u001dAl²\b\fÚE¨\u0005è)N\u00020-\u000f Ì\u0012",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "É\b3Ge\u001fÛ« ð(\u001aÒ\u0012\u0017\u0003;Ï½È²$\r©\u0005ä¸m6"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "candidato": "6728756f867c75146da0334a74e23d5a5f5329524c2f853f595e9b2b39949c12",
+      "racha": 3,
+      "valid_pad": true,
+      "preview": "9c\u0004:±iÈý\u0019yªÄFÅµ­à)lTßì6ßz\u001aL"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "0686d8a40d1eea2af9becfa68a64796dac1a05ab9699791188174ede305f54a0",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": "ï÷Í¹>ä²\u000b%VÂØ\u0001râLlÏzáú6ý¿!¡pè"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "d1a63fcb22a3c5c079ca82786b4b9566d537e4096918f26debdde023fb1e92ce",
+      "racha": 5,
+      "valid_pad": true,
+      "preview": "T¾»XIO\u0006>\u0011\u0019k©ßÃï,AÇ²Ù8'®\u001bP{"
+    }
+  ],
+  "hits_secp": [],
+  "controles_positivos": {
+    "control_1_canonicos": "OK (Phase 2 racha 648, Phase 3.2 racha 447)",
+    "control_2_longitud_faed_y_primos": "OK (len(faed)=570, pi(570)=104 == len(abba1)=104)",
+    "control_3_bloque_yang_86_y_83": "OK (len(yang_86)=86 'goodesk'..'handy', len(yang_83)=83)",
+    "control_4_isomorfismo_romano_19": "OK (19 romanos en Yang_83, 64 no-romanos == tail_64)",
+    "control_5_octal_dbbi": "OK (3 'a's en [16, 44, 88], 88 chars octales = 264 bits = 33B)",
+    "control_6_contenedores_autenticos": "OK (ct_salphaseion 96B, ct_p32 96B, ct_cosmic 1344B)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "paso": "4.98",
+  "descripcion": "Triada del Arquitecto (23, 16, 7) en 4 Ceros de Orbitas, Particion Romana [4, 14; 6, 12] de O_36 y Bloque 16B de C_55",
+  "total_candidatos_base": 700,
+  "total_evaluaciones_openssl": 8160,
+  "total_evaluaciones_secp": 1315,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "triada_arquitecto": {
+    "indices_0b_ceros": [
+      0,
+      2,
+      5,
+      16
+    ],
+    "suma_indices_0b": 23,
+    "letras_primas": [
+      "b",
+      "b",
+      "e",
+      "g"
+    ],
+    "suma_digitos_letras": 16,
+    "diferencia_triada": 7,
+    "suma_indices_1b_pivote": 27,
+    "ancho_no_nulo": 14
+  },
+  "particion_romana_O36": {
+    "pay_yin_18": "JGVZYPXGNTAYDYKAMS",
+    "yin_romanos": "VXDM",
+    "yin_rom_indices": [
+      2,
+      6,
+      12,
+      16
+    ],
+    "yin_rom_val": 1515,
+    "yin_no_romanos": "JGZYPGNTAYYKAS",
+    "pay_yang_18": "ZDBOUXWAGAFMEXEXDT",
+    "yang_romanos": "DXMXXD",
+    "yang_rom_indices": [
+      1,
+      5,
+      11,
+      13,
+      15,
+      16
+    ],
+    "yang_rom_val": 2030,
+    "yang_no_romanos": "ZBOUWAGAFEET",
+    "O36_romanos": "VXDMDXMXXD",
+    "O36_rom_val": 3545,
+    "O36_no_romanos": "JGZYPGNTAYYKASZBOUWAGAFEET"
+  },
+  "bloque_C55": {
+    "c55_rom_16": "VIIMCCDDVMXLDCVL",
+    "c55_rom_val": 3927,
+    "c55_norom_39": "OBTQRENBOWONKGBNJUNPBAPAJZBUWRNSUOBJQGA"
+  },
+  "tiempo_segundos": 2.44
+}

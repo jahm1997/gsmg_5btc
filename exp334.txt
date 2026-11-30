@@ -1,0 +1,6 @@
+recetas base 39 · reglas 12 -> candidatos 422
+controles reales: 3/3
+descifrados 10128 | padding-ok 43 (esp ~40)
+control visto: True
+ACIERTOS REALES: 0
+4.6s

@@ -1,0 +1,103 @@
+{
+  "paso": "6.61",
+  "demostracion": 192,
+  "timestamp": "2026-11-24 10:20:34",
+  "controles_positivos": {
+    "control_1_phase2_phase32": true,
+    "control_2_preimagen_decentraland": true,
+    "control_3_decodificacion_bigint_agda_cfob": true,
+    "control_4_beaufort_p32_mid": true,
+    "control_5_dimension_base9_tail80": true,
+    "control_6_candados_y_oraculo": true
+  },
+  "num_candidatos": 749,
+  "total_aes_ops": 8988,
+  "elapsed_seconds": 1.48,
+  "hits_openssl_count": 37,
+  "racha_max": 9,
+  "secp_checks": 2010,
+  "secp_hits_count": 0,
+  "secp_hits": [],
+  "muestras_hits_openssl": [
+    {
+      "candado": "ct_p32_trailing",
+      "password": "146dd47d24d8168efe5fc852d1f072671c12ddb06e8e5de10611b59ef8ee4c9b",
+      "hash": "sha1",
+      "racha": 9,
+      "pad_len": 1,
+      "preview": "a02969e72bf1bf685ab0b3bf9776fceb655562266279782324a8162989608ac0"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "19f183aa4b1895266f84755f5798bea0",
+      "hash": "md5",
+      "racha": 5,
+      "pad_len": 1,
+      "preview": "e32a86375f3f5a36b2d2ca00578a0e07068606a034dab615eea301db10a88f5d"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "21423e08c9d190c3231f381e89c4cc29c30bf3062bba449db409866acf7656c8",
+      "hash": "md5",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "94a1b8418ba5eb10c119e62f70932ef1d6eee410bfa04716203d7fc718c80cf1"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "239d5788944926e7bfa71cec9498e422",
+      "hash": "sha256",
+      "racha": 4,
+      "pad_len": 1,
+      "preview": "d8a85b8cb68acf83cec1ae874151497bea8f39867812e893da8aa866b898fcb9"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "2ade568ea4a7acee034c350180135f86a7fe6e892321c0e6830af0997afb7e6c",
+      "hash": "sha1",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "bdeee962216f90295e6a8f852f5fef6c76ea657266db8310867562fd8abc05c0"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "5d8c8725108ca5d1628563b813ba2ef40384314621cd73b65cb215c8d03d14df",
+      "hash": "md5",
+      "racha": 4,
+      "pad_len": 1,
+      "preview": "d747edf909b63a81b73884e5f2d9545a51660b06f7ae26750be0f588179d3fe6"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "60bf0fbc794bec607881fa0ab3cfcebb2dda2ca4940187dd43ae3be807a2f7e8",
+      "hash": "ripemd160",
+      "racha": 4,
+      "pad_len": 1,
+      "preview": "0c3f3d5044a738e207997c0733fcef5ebe08ea42f4c87fc79e7489acf1c92f61"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "a8ec96d33a0cabac37276d716da673cd0229d33928d70c692cc14db3ee0e0a94",
+      "hash": "ripemd160",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "1f02e28ab2d5544b7f538e5ec521ec6315d9b6969a28aa2421ee9093373392f1"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "d82ffc48e6418839a62221458b9ef10a6fcfaeac1b02d93c86df265db0fb7ab0",
+      "hash": "sha256",
+      "racha": 6,
+      "pad_len": 1,
+      "preview": "004f88bd918c6eac822d542a9f10249f9d8dc8e2d36991a638878da30b326949"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "enoehteruoyepohyllaeri",
+      "hash": "sha1",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "ba0eef51759c9346cf1e70332a1498f01bc14de59e8092e739687688190cd9eb"
+    }
+  ]
+}

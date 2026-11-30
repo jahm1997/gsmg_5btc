@@ -1,0 +1,11 @@
+{
+  "exp_id": 617,
+  "script": "exp617_alineacion_13x7_7bit_ascii_exp601.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

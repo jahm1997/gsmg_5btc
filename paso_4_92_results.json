@@ -1,0 +1,16 @@
+{
+  "paso": "4.92",
+  "descripcion": "Matriz 14x14 Genesis, Puntos Sombreados (matrixsumlist), Acoplamiento 224=7x32=16x14, 57==57==57 y 112=8x14",
+  "total_candidatos_base": 631,
+  "total_evaluaciones_openssl": 7572,
+  "total_evaluaciones_secp": 629,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 0.49
+}

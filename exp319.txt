@@ -1,0 +1,54 @@
+espiral: 196 celdas | sin el nucleo 2x2: 192
+celdas de color encontradas: 24
+
+=== A. AUDITORIA de "todas son A007522 (primos = 7 mod 8)" ===
+ idx0  celda   color  ?=7mod8  ?primo   caracter de la URL
+    7  ( 7, 0)  B     True    True    g (car 0)
+   15  (13, 2)  B     True    False   s (car 1)
+   23  (13,10)  B     True    True    m (car 2)
+   31  ( 8,13)  B     True    True    g (car 3)
+   39  ( 0,13)  Y     True    False   . (car 4)
+   47  ( 0, 5)  B     True    True    i (car 5)
+   55  ( 4, 1)  B     True    False   o (car 6)
+   63  (12, 1)  B     True    False   / (car 7)
+   71  (12, 9)  Y     True    True    t (car 8)
+   79  ( 7,12)  Y     True    True    h (car 9)
+   87  ( 1,10)  B     True    False   e (car 10)
+   95  ( 1, 2)  B     True    False   s (car 11)
+  103  ( 9, 2)  B     True    True    e (car 12)
+  111  (11, 8)  B     True    False   e (car 13)
+  119  ( 6,11)  Y     True    False   d (car 14)
+  127  ( 2, 7)  B     True    True    i (car 15)
+  135  ( 6, 3)  B     True    False   s (car 16)
+  143  (10, 7)  Y     True    False   p (car 17)
+  151  ( 5,10)  Y     True    True    l (car 18)
+  159  ( 3, 4)  B     True    False   a (car 19)
+  167  ( 9, 6)  Y     True    True    n (car 20)
+  175  ( 4, 9)  Y     True    False   t (car 21)
+  183  ( 8, 5)  B     True    False   e (car 22)
+  191  ( 5, 6)  Y     True    True    d (car 23)
+
+  == 7 mod 8: 24/24
+  == PRIMOS : 11/24  <-- la afirmacion del walkthrough exige 24/24
+  VEREDICTO: FALSA — no todas son primas
+  primos  : [7, 23, 31, 47, 71, 79, 103, 127, 151, 167, 191]
+  NO primos: [15, 39, 55, 63, 87, 95, 111, 119, 135, 143, 159, 175, 183]
+
+=== B. "some characters need to be zeroed out", leido literal ===
+ Si la regla es: de las 24 celdas de color, sobreviven las de posicion PRIMA
+ y el resto se pone a 0, entonces:
+   sobreviven: 11   se anulan: 13
+   las 24       azules 15  amarillas  9  | caracteres URL: gsmg.io/theseedisplanted
+   sobreviven   azules  6  amarillas  5  | caracteres URL: gmgitheilnd
+   se anulan    azules  9  amarillas  4  | caracteres URL: s.o/esedspate
+
+   el bit 8 (color) de cada caracter: azul=1 amarillo=0
+   sobreviven -> 11110011000  (11 bits, valor 1944)
+   se anulan  -> 1011111010101  (13 bits, valor 6101)
+
+=== C. CONTROL: es trivial este reparto? ===
+ posiciones 0-based == 7 mod 8 en 0..191: 24  -> primas: 11 ([7, 23, 31, 47, 71, 79, 103, 127, 151, 167, 191])
+ => el reparto 11/13 es FORZADO por la aritmetica: no depende del tablero.
+    cualquier tablero con las 24 de color en 7 mod 8 da exactamente estas 11.
+ en 1-based (pos = 8k): primas 0  -> []
+    (ninguna, los multiplos de 8 nunca son primos)

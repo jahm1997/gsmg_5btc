@@ -1,0 +1,149 @@
+{
+  "paso": "6.57",
+  "demostracion": 188,
+  "timestamp": "2026-11-24 08:59:52",
+  "n_candidatos": 778,
+  "total_ops": 14040,
+  "secp_evals": 508,
+  "pkcs7_hits_count": 53,
+  "secp_hits_count": 0,
+  "elapsed_seconds": 1.1461207866668701,
+  "pkcs7_sample": [
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "068d3424da1548be5979f389018c3e4248b34a49",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "308f7df3e4c26a7d100d39477a114c92a5870be4ab6f5c039d68cce020f47b08"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "0b039821aa3491099a7b4bb5cfc1ec540ebb188b",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "d745d29e551ef09975b64a6d640c515b5a8bfba46b091eb90d4aa58b372c992d"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "1c1a4b3d59709cea0084cdc77c7c4c76c9acefc5",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "33492651ba1bcfd227e18b012390f580a181bc032e720b0791a3d8aec69e0c2a"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "440bbf42db276654d80a6ae4b854e3ec0d9cf153",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "accb6ff5fecfdcbe02e198ea8adec9ee6e293212b61186900f2cd09c8939c631"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "55df25913ed5333bc9b8584bebb85ee0aca2fd51",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "8355da3c7e656e02b989adbbe8c055da7776403dc3a41d6f4956a7830a867251"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "55df25913ed5333bc9b8584bebb85ee0aca2fd51",
+      "md": "ripemd160",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "ed9e5bc8cd30ec06eace1a210da3b57d3c8669499382b50f8595a0e1a002fad2"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "74c1d7592daf4f89b0a7ba5e368bb59cc9e19c6a",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "31290924209e474d96e811eca20bd0d5e9c8e4eb27fbadeb3fc8ca81f4fb82c2"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "96ed4bd68dfb48691743294959160b83573855d9",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "ff5d0397a5ae9f38ea27482f34ede7734b9f19bdd6bdc4fb1b0c2a714bd71f52"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "99f09ac77e10e5883a950fff27154192fe1cf142",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 9,
+      "pt_sample": "c2d121568cb5b34557d33826df005ef83259c8d471c9326bfc8b0d72f9633004"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "CAUSALITY MATRIXSUMLIST",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 5,
+      "pt_sample": "4a5d4c6979f2144a3da9461461004fcf97134eaa234aa16af1b371e3fbfdd5b8"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "Shabef",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 6,
+      "pt_sample": "1edb5d28994a4ca97d7227798c6139f9f507de9ff2a392aa3130eecbbc7710c9"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "THESEEDISPLANTEDENTERMATRIXSUMLIST",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "d47ae1c832b166be39dca877bc2875ae4f86e85527ada1160fdd7c3e6ee269d3"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "bb0ea39e0492335b18ca9848bfe347f7dc16d001",
+      "md": "sha1",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "67a567731ccc80745478d4ede273ee9d7efe5802c4d9b42560670eb4d502a9e7"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "betterhalf",
+      "md": "md5",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 4,
+      "pt_sample": "896b92d6c3a7f8ec75757649dc2decd1f772985e6fcc67c6daa096834377e4b8"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "candidato": "bf67d11e327c628b9956e7d1bc44604caea933a2",
+      "md": "sha256",
+      "pad_len": 1,
+      "pt_len": 79,
+      "racha": 3,
+      "pt_sample": "ea222ef10ccafd1b9e5f4a7d94defed4793c2ac444a991439be47603c7f73584"
+    }
+  ],
+  "secp_hits": []
+}

@@ -1,0 +1,89 @@
+==============================================================================================
+EXP 598 — PERIODIC-91 & dbbi-SPACED ZERO-INSERTION ON faed + VIA 2 NON-ENGLISH TARGETS
+==============================================================================================
+==============================================================================================
+=== [0] POSITIVE & ABLATION CONTROLS (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648B (racha=648) | ct_phase3=4090B (racha=4090) | ct_phase32=2422B (racha=447)
+    Soup tokens: faed(g,i)=436 (u=25 fwd/rev) | dbbi(b,e)=63 (u=19 fwd / u=16 rev) | S661(b,e)=532 (u=25)
+  [CTRL 2 PASS] AGDA_no_o (60->63): exact=b'lastwordsbeforearchichoice' (26/26 ASCII) | shift+1=12/26 (<15), shift-1=14/26 (<15) | periodic-91(off=17) roundtrip OK
+  [CTRL 3 PASS] Detected ct_salphaseion (['B64_U2FSD_LITERAL', 'UTF8_PRINTABLE', 'B64_DEC_SALTED(96B)']), planted WIF-5 (51c) & WIF-K (52c), 0x+64hex (64c), & Salted__-hex iso!
+  [ABL 1 PASS] Mutated B64/WIF rejected cleanly; 50x random 240B FP=0/50, 50x random 436-tok Salted__-hex iso FP=0/50.
+
+==============================================================================================
+=== [1] PART A — PERIODIC-91 & dbbi-SPACED ZERO-INSERTION/REPLACEMENT ON faed (570) ===
+==============================================================================================
+  [A1] Periodic periods=(91, 90, 92, 13, 7, 63, 70, 19, 30, 57, 10) (all offsets 0..P-1, ins_in/ins_out/rep, 1..9 & 0..8, fwd/rev): 6520 variants (13040 BE/LE buffers)
+  [A2] dbbi run-length & 91-mask projections: 752 variants (1504 BE/LE buffers)
+  [Part A Totals] Variants=7276 | BE/LE Buffers=14552 | Non-English Structural Hits=0 | Valid UTF-8=0
+  Top 5 Part A by Printable ASCII Ratio:
+    ratio=48.13% run= 5 len=241B [A1:ins_out:P63:off2:faed_19:BE] -> b"@I\xa7q\x1c$\xcc\x92\xd7\xf5z,\xc1G\xd6\xb4'\x0c\x8e\xbaZ>T\xf8"
+    ratio=48.13% run= 5 len=241B [A1:ins_out:P63:off2:faed_19:LE] -> b'u,5\x9dK1\xd4</g\x9f\x08w\xc6\x95\x15\x86H\xadK\xfdCa*'
+    ratio=47.50% run= 5 len=240B [A1:ins_in:P70:off59:faed_rev_19:BE] -> b'k\x8d[CF]z\x1b\x1d"?\x947=6\xa6\xf5\x9bC\xab\xb5\x1c\r\xf1'
+    ratio=47.50% run= 5 len=240B [A1:ins_in:P70:off59:faed_rev_19:LE] -> b'4)\xde[\x08L\xbf+_\x05@%[Rd\xa9X\xcb\x8e\x1f\xf6\xcc\xf4S'
+    ratio=47.08% run= 8 len=240B [A1:ins_out:P91:off77:faed_rev_19:BE] -> b'\x01\x13Ud\x83C~\xa9;+\xdc\xcb\xb8\xdfU\x06\xca"\xd5(\x1d\xf8\x99\xbd'
+  Top 5 Part A by Max Printable Streak:
+    run=14 ratio=34.60% len=237B [A1:rep:P91:off67:faed_08:BE] -> b'\x16\xcf6\x97\x8e\x15\x16\x9d\x96$\x8fS\x17\xf4\xaf\xd1\xac\x11\x84\xe6\x81\xe1a('
+    run=14 ratio=34.60% len=237B [A1:rep:P91:off67:faed_08:LE] -> b'\xaeN\x9f\x00J\xb5\xc0\x94\xb4\x8c\x0c\xf4\x08\xd1\xca\xa2\xf86`ng|I='
+    run=13 ratio=37.92% len=240B [A1:ins_out:P90:off38:faed_rev_19:BE] -> b'\x01\x13Ud\x83C~\xa9;+\xdc\xcb\xb8\xdfU\x06\xc6W\x08X\xc8p\xbf\x93'
+    run=13 ratio=37.92% len=240B [A1:ins_out:P90:off38:faed_rev_19:LE] -> b'4)\x9e\xc4\xef\xfe\x8cp\xc33\xd39\xfd\x11vV\xdd\x13yb\x9b\xcb]2'
+    run=12 ratio=41.35% len=237B [A1:rep:P92:off17:faed_rev_19:BE] -> b'\x12\x0bT\xa8.\xc2t\xad1\x88b\xabm\xdf\x1c\\\xf2\xde\x06\x8f\xa0\xe7C\xa9'
+
+==============================================================================================
+=== [2] PART B (VIA 2) — NON-ENGLISH TARGETS (B64 / B32 / WIF / HEX / 2-3 DIGIT) ===
+==============================================================================================
+  [B1] Alphabet/IC/Entropy Profile & Pattern-Isomorphism Scan:
+    faed_gi_fwd(436)    | n=436 u=25 IC=0.07429 H=4.0496b | u10_exact= 4 w52_u=14..21 w64_u=16..21 w128_u=18..25
+    faed_gi_rev(436)    | n=436 u=25 IC=0.07436 H=4.0575b | u10_exact= 5 w52_u=14..21 w64_u=16..21 w128_u=21..24
+    dbbi_be_fwd(63)     | n= 63 u=19 IC=0.06708 H=3.8611b | u10_exact= 0 w52_u=17..18 w64_u=-      w128_u=-
+    dbbi_be_rev(63)     | n= 63 u=16 IC=0.07220 H=3.7305b | u10_exact= 0 w52_u=16..16 w64_u=-      w128_u=-
+    dbbi_raw(91)        | n= 91 u= 9 IC=0.15092 H=2.8819b | u10_exact= 0 w52_u=8..9   w64_u=9..9   w128_u=-
+    s661_be_fwd(532)    | n=532 u=25 IC=0.09233 H=3.8615b | u10_exact= 0 w52_u=11..19 w64_u=13..20 w128_u=16..24
+    ct_salph_b64(128)   | n=128 u=57 IC=0.01636 H=5.5933b | u10_exact=69 w52_u=35..40 w64_u=40..46 w128_u=57..57
+    ct_p32t_b64(128)    | n=128 u=52 IC=0.01858 H=5.4575b | u10_exact=40 w52_u=30..36 w64_u=33..40 w128_u=52..52
+    MC_Base64(436)      | u=63..64 (mean=64.0) | IC=0.01567 | H=5.8905b
+    MC_Base64(128)      | u=49..60 (mean=55.1) | IC=0.01581 | H=5.5843b
+    MC_Base32(436)      | u=32..32 (mean=32.0) | IC=0.03122 | H=4.9489b
+    MC_Base58_WIF(52)   | u=30..40 (mean=34.5) | IC=0.01712 | H=4.9583b
+    MC_Hex64(64)        | u=14..16 (mean=15.8) | IC=0.06212 | H=3.8242b
+  Pattern-isomorphism hits (excl. generic U2FsdGVkX1 10-distinct): 16 -> [('faed_gi_fwd(436)', 'Salted__', 86), ('faed_gi_fwd(436)', 'Salted__', 94), ('faed_gi_fwd(436)', 'Salted__', 242), ('faed_gi_fwd(436)', 'Salted__', 282), ('faed_gi_fwd(436)', 'Salted__', 327), ('faed_gi_fwd(436)', 'Salted__', 405), ('faed_gi_rev(436)', 'Salted__', 38), ('faed_gi_rev(436)', 'Salted__', 79), ('faed_gi_rev(436)', 'Salted__', 102), ('faed_gi_rev(436)', 'Salted__', 140), ('faed_gi_rev(436)', 'Salted__', 187), ('faed_gi_rev(436)', 'Salted__', 295), ('faed_gi_rev(436)', 'Salted__', 325), ('dbbi_be_fwd(63)', 'Salted__', 47), ('s661_be_fwd(532)', 'Salted__', 47), ('s661_be_fwd(532)', 'Salted__', 70)]
+    MC null expected 'Salted__' pattern (0..6,6): 436tok(25sym)=7.00 | 63tok(19sym)=0.74; dbbi_be_fwd[47:] has 16=16 toks=['g', 'ec', 'be', 'd', 'c', 'i', 'bf', 'bf', 'f', 'g', 'i', 'g', 'be', 'ee', 'a', 'be']
+  10-distinct (`U2FsdGVkX1`) windows: 9
+    faed_gi_fwd(436)@ 49: ['b', 'a', 'h', 'ig', 'c', 'e', 'if', 'gb', 'f', 'ge'] (u in [off:off+128]=21)
+    faed_gi_fwd(436)@396: ['a', 'ig', 'ga', 'gb', 'e', 'ii', 'c', 'h', 'ie', 'd'] (u in [off:off+128]=16)
+    faed_gi_fwd(436)@397: ['ig', 'ga', 'gb', 'e', 'ii', 'c', 'h', 'ie', 'd', 'if'] (u in [off:off+128]=16)
+    faed_gi_fwd(436)@398: ['ga', 'gb', 'e', 'ii', 'c', 'h', 'ie', 'd', 'if', 'b'] (u in [off:off+128]=15)
+    faed_gi_rev(436)@ 32: ['ih', 'c', 'ii', 'e', 'b', 'ga', 'gg', 'ia', 'a', 'f'] (u in [off:off+128]=22)
+    faed_gi_rev(436)@ 33: ['c', 'ii', 'e', 'b', 'ga', 'gg', 'ia', 'a', 'f', 'gi'] (u in [off:off+128]=22)
+    faed_gi_rev(436)@ 34: ['ii', 'e', 'b', 'ga', 'gg', 'ia', 'a', 'f', 'gi', 'gh'] (u in [off:off+128]=22)
+    faed_gi_rev(436)@255: ['c', 'd', 'gf', 'gc', 'gg', 'h', 'f', 'if', 'ii', 'ic'] (u in [off:off+128]=23)
+    faed_gi_rev(436)@310: ['e', 'ga', 'id', 'b', 'f', 'd', 'a', 'ge', 'c', 'h'] (u in [off:off+128]=22)
+  64-token windows with u <= 16 (Hex-feasible alphabet): 279 (sample: [('faed_gi_fwd', 53, 16), ('faed_gi_fwd', 54, 16), ('faed_gi_fwd', 55, 16), ('faed_gi_fwd', 56, 16), ('faed_gi_fwd', 57, 16), ('faed_gi_fwd', 58, 16)])
+
+  [B2] 64-char Hex & 51/52-char WIF Checks in `dbbi` (63 tokens & 91 chars):
+    dbbi_rev 64-hex padded keys queued for SECP256K1: 192 | 63-token WIF feasibility: u_fwd=19 (typical 52c WIF has u=28..41, min_u(random)=~27)
+
+  [B3] 2-Digit & 3-Digit Base-10 / Base-9 ASCII & Byte Encodings (`faed` 570 & `dbbi` 91):
+    B3 variants evaluated=1440 | New Non-English hits=0
+  [Part B Totals] Non-English Structural Hits=0 | Pattern-Iso Hits=16
+  Top 8 Part B Buffers by Printable ASCII Ratio:
+    ratio=83.33% run=15 len= 30B [B3:dbbi_rev:1..9:3d_suff90_b9:mod128] -> b'Ui4C&Ag R\t9]TT!\x0ew\n{v~ \x18QX\x17Ob'
+    ratio=83.33% run=15 len= 30B [B3:dbbi_rev:0..8:3d_suff90_b9:mod128] -> b'Ui4C&Ag R\t9]TT!\x0ew\n{v~ \x18QX\x17Ob'
+    ratio=82.11% run=19 len=285B [B3:faed_30x19c:1..9:2d_b10:mod256] -> b'?0\x0b:I9_[T\x11D"7\x1dc\x0bGa]\x11%EE\x18S1*a'
+    ratio=82.11% run=19 len=285B [B3:faed_30x19c:1..9:2d_b10:mod256_rev] -> b'\x17JQ_\rNbL98)U49K\x1dUA7)NH&\x171?I\x18'
+    ratio=82.11% run=19 len=285B [B3:faed_30x19c:1..9:2d_b10:mod128] -> b'?0\x0b:I9_[T\x11D"7\x1dc\x0bGa]\x11%EE\x18S1*a'
+    ratio=81.75% run=40 len=285B [B3:faed_19x30c:1..9:2d_b10:mod256] -> b'C\x17?MN.M8A\x1f\x15I3C9/N.Q9Raa6S%ba'
+    ratio=81.75% run=40 len=285B [B3:faed_19x30c:1..9:2d_b10:mod256_rev] -> b'!\x0f/NT-a\x12Q^*1]W15H3=NA$?&.@AW'
+    ratio=81.75% run=40 len=285B [B3:faed_19x30c:1..9:2d_b10:mod128] -> b'C\x17?MN.M8A\x1f\x15I3C9/N.Q9Raa6S%ba'
+
+==============================================================================================
+=== [3] FAST CRYPTOGRAPHIC ORACLE (`gsmg_oracle.py`, <= 2,500 PASSPHRASES) ===
+==============================================================================================
+  Pool stats: {'tier1': 244, 'tier2': 164, 'total_raw': 408, 'oracle_unique': 789, 'dropped_raw': 0, 'secp_32b': 954} | workers=16 | Planned AES evals = 789 x 3 x 2 = 4734 | SECP checks = 1908
+  Oracle finished in 3.75s | Unique_PWs=789 | AES_Evals=4734 | SECP_Checks=1908
+  Results: Real_AES_Hits=0 | LowEnt_Stochastic=0 | SECP_Direct_Hits=0
+  [Timings] sec0=3.56s | sec1=0.80s | sec2=0.31s | sec3=3.75s | total=8.42s
+
+==============================================================================================
+EXP 598 FINISHED in 8.42s | Oracle=3.75s | Unique_PWs=789 | AES_Evals=4734 | SECP_Checks=1908 | PartA_Bufs=14552 | PartB_B3_Vars=1440 | Real_Hits=0 | LowEnt=0 | SECP_Hits=0
+==============================================================================================

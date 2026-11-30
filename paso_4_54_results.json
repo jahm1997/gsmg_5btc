@@ -1,0 +1,16 @@
+{
+  "paso": "4.54",
+  "descripcion": "Criptoan\u00e1lisis de la Ley pi(570)=104, pi(91)=24 y la Bipartici\u00f3n 104 - 40 = 64 de faed",
+  "total_candidatos_base": 826,
+  "total_evaluaciones_openssl": 8260,
+  "total_evaluaciones_secp": 1652,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 1.62
+}

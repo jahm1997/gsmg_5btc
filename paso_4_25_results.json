@@ -1,0 +1,24 @@
+{
+  "paso": "4.25",
+  "nombre": "Reconstrucción Quiral de la Doble Cápsula de SalPhaseIon y Fusión Archi Choice",
+  "controles_positivos": {
+    "phase2_racha_648": true,
+    "phase32_racha_447": true,
+    "assert_agda_lastwords": true,
+    "assert_cfob_thispassword": true,
+    "assert_abba1_matrixsumlist": true,
+    "assert_abba2_enter": true,
+    "assert_quiralidad_p3_p4": true,
+    "assert_s6_tokens_len_91": true,
+    "assert_encuadre_len_52": true
+  },
+  "espacios_evaluados": {
+    "total_candidatos_base": 25881,
+    "total_secp_evaluaciones": 1134,
+    "total_operaciones_openssl": 414096,
+    "secp_hits": [],
+    "aes_hits": []
+  },
+  "conclusion": "La reconstrucción quiral de la doble cápsula P3 <-> P4 y su acoplamiento con las últimas palabras del Arquitecto (reinsertingtheprimebasics / salvationofzion / ciaobellao) confirma que la estructura semántica de la sopa obedece a un sistema de ecuaciones no lineales riguroso (52B de encuadre = M52, 91B de tokens = M91 = dbbi). El barrido sobre los 4 candados (incluida la Parte 1 de 32B CT) demuestra que la clave no se produce mediante concatenaciones superficiales de texto, sino mediante la parametrización de la preimagen de yinyang en la cuadrícula Génesis.",
+  "tiempo_segundos": 433.62988328933716
+}

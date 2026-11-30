@@ -1,0 +1,152 @@
+================================================================================================
+=== [0] CONTROLES POSITIVOS, ROUNDTRIPS TRIFID/BIFID Y MONTE CARLO 200X (/strict-compliance) ===
+================================================================================================
+  [CTRL 1 PASS] Oraculo AES: p2=648 | p3=4090 | p32=447 | ablaciones raw/MD5 -> None
+  [CTRL 2 PASS] Sopa 1075B: dbbi=91 (182 trits), faed=570 (1140 trits = 380 Base-27), S661=661, clean70=70 (b=8/5)
+  [CTRL 3 PASS] Roundtrip Trifid P=19: raw_IC27=0.0386 -> rec_IC27=0.0691 (QG=-5.07, exact=380/380; abl P=15 -> 0.0372) | Bifid P=15: raw=0.0384 -> rec=0.0712 (abl P=10 -> 0.0350)
+  [MC 200x] Theo random IC_27=0.0370 | faed_dir=0.0381+/-0.0008 (max=0.0402), faed_maxP=0.0389 (max=0.0418), faed_QG=-8.714 (max=-8.473)
+            dbbi60_dir=0.0464+/-0.0055 (max=0.0633), dbbi60_maxP=0.0534 (max=0.0644), c70=0.0451 (max=0.0609), s661=0.0378 (max=0.0401), gf3_90=0.0368 (max=0.0542)
+
+================================================================================================
+=== [1] AGRUPACION DIRECTA DE TRITS (3 TRITS -> BASE-27) SOBRE faed, dbbi, clean70, S661 ===
+================================================================================================
+
+  [faed] Evaluadas 208 configs | MC_200x IC_27=0.0381+/-0.0008 (max=0.0402) | Random=0.0370 | Ingles~0.0650:
+    IC27=0.0415 (z=+4.43) | p10=0.0454 | uniq=27/27 | QG= -8.67 [ETAOIN_      ] faed_19x30_col:divmod_inv_hi         -> 'PHZ_AAEFAEQW_HSIOFBJJAEFFEAQGCBMF_AT'
+    IC27=0.0415 (z=+4.43) | p10=0.0454 | uniq=27/27 | QG= -8.61 [_AZ          ] faed_19x30_col:divmod_inv_hi:rev3    -> 'HPR_AAMVAMQO_PCYWVJBBAMVVMAQGSJEV_AL'
+    IC27=0.0415 (z=+4.43) | p10=0.0454 | uniq=27/27 | QG= -8.69 [MATRIXSUMLIST_] faed_19x30_col:divmod_inv_lo         -> 'LTBA__WV_WKEATISMVZRR_WVVW_KUYZOVA_H'
+    IC27=0.0415 (z=+4.43) | p10=0.0454 | uniq=27/27 | QG= -8.61 [ZA_          ] faed_19x30_col:divmod_inv_lo:rev3    -> 'TLJA__OF_OKMALYCEFRZZ_OFFO_KUIRWFA_P'
+    IC27=0.0404 (z=+2.89) | p10=0.0432 | uniq=27/27 | QG= -8.58 [_ZA          ] faed_3x190_col:moddiv_inv_hi         -> 'EKSHNEVIZRYZOIMSVCEOBIL_WIU_J_QOPG_Q'
+    IC27=0.0404 (z=+2.89) | p10=0.0432 | uniq=27/27 | QG= -8.64 [_ZA          ] faed_3x190_col:moddiv_inv_hi:rev3    -> 'MKCPNMFYRZIRWYECFSMWJYT_OYU_B_QWHG_Q'
+    Top QG [faed]: QG=-8.453 [LASTWORDS_] IC27=0.0399 (faed_row:divmod_inv_hi) -> 'MWELIHMZCDTESYCXITAUSERRPHLSPYGNTLZRRIOAXARB'
+
+  [dbbi] Evaluadas 308 configs | MC_200x IC_27=0.0464+/-0.0055 (max=0.0633) | Random=0.0370 | Ingles~0.0650:
+    IC27=0.0621 (z=+2.87) | p12=0.0917 | uniq=18/27 | QG= -8.06 [ETAOIN_      ] dbbi_col_drop90:moddiv_inv_hi        -> 'WIJNKCNSMMRXXTIEEIZDKDMTNPDIKDJDKWJJ'
+    IC27=0.0621 (z=+2.87) | p12=0.0917 | uniq=18/27 | QG= -8.27 [_LASTWORDS   ] dbbi_col_drop90:moddiv_inv_hi:rev3   -> 'OYBNKSNCEEZXXLYMMYRDKDELNHDYKDBDKOBB'
+    IC27=0.0621 (z=+2.87) | p12=0.0917 | uniq=18/27 | QG= -8.86 [_ZA          ] dbbi_col_drop90:moddiv_inv_lo        -> 'ESRNQYNIOOJDDHSWWSBXQXOHNLXSQXRXQERR'
+    IC27=0.0621 (z=+2.87) | p12=0.0917 | uniq=18/27 | QG= -8.55 [_MATRIXSUMLIST] dbbi_col_drop90:moddiv_inv_lo:rev3   -> 'MCZNQINYWWBDDPCOOCJXQXWPNTXCQXZXQMZZ'
+    IC27=0.0617 (z=+2.80) | p12=0.1000 | uniq=20/27 | QG= -8.41 [VIC149_KW_   ] dbbi_col:moddiv:padE1                -> 'ECLNKINYOMPXDZYEWCHDKDOZNJXCKDLDKWLP'
+    IC27=0.0617 (z=+2.80) | p12=0.1000 | uniq=20/27 | QG= -8.11 [VIC_EMBED    ] dbbi_col:moddiv:padE1:rev3           -> 'MSTNKYNIWEHXDRIMOSPDKDWRNBXSKDTDKOTH'
+    Top QG [dbbi]: QG=-7.714 [VIC_EMBED] IC27=0.0497 (dbbi_row:moddiv:mid180) -> 'HTSJOPCHSXMEHNQETATIDEBIQIOYHUADSNKMHTGPBTHI'
+
+  [clean70] Evaluadas 432 configs | MC_200x IC_27=0.0451+/-0.0063 (max=0.0609) | Random=0.0370 | Ingles~0.0650:
+    IC27=0.0555 (z=+1.64) | p 8=0.0750 | uniq=21/27 | QG= -8.24 [_ZA          ] c70_canon_col:moddiv:padE1           -> 'ECLNKINYOMPXDZYEWCINMHSXNHTNUUFBOFNU'
+    IC27=0.0555 (z=+1.64) | p 8=0.0750 | uniq=21/27 | QG= -8.22 [_VIC_ALPHA   ] c70_canon_col:moddiv:padE1:rev3      -> 'MSTNKYNIWEHXDRIMOSYNEPCXNPLNUUVJWVNU'
+    IC27=0.0555 (z=+1.64) | p10=0.0933 | uniq=19/27 | QG= -8.22 [_CAUSALITY   ] c70_canon_col:moddiv:padS2           -> 'TJVWMLWREWFHTIRBQJUWNCPHWLPNPYTSNTWP'
+    IC27=0.0555 (z=+1.64) | p10=0.0933 | uniq=19/27 | QG= -8.08 [_AZ          ] c70_canon_col:moddiv:padS2:rev3      -> 'LBFOETOZMOVPLYZJQBUONSHPOTHNHILCNLOH'
+    IC27=0.0555 (z=+1.64) | p10=0.0933 | uniq=19/27 | QG= -7.94 [_ETAOIN      ] c70_canon_col:moddiv_inv_both:padS0  -> 'HRFEOPEJWEVTHSJZKRGENYLTEPLNLCHINHEL'
+    IC27=0.0555 (z=+1.64) | p10=0.0933 | uniq=19/27 | QG= -8.05 [MATRIXSUMLIST_] c70_canon_col:moddiv_inv_both:padS0:rev3 -> 'PZVMWHMBOMFLPCBRKZGMNITLMHTNTSPYNPMT'
+    Top QG [clean70]: QG=-7.182 [VIC_EMBED] IC27=0.0464 (c70_bexact:divmod_inv_both:mid138) -> 'XSCORHXFYILDTATITHENED_EVICVSPRAAIT_DYFECRBI'
+
+  [S661] Evaluadas 156 configs | MC_200x IC_27=0.0378+/-0.0007 (max=0.0401) | Random=0.0370 | Ingles~0.0650:
+    IC27=0.0407 (z=+3.96) | p 8=0.0439 | uniq=27/27 | QG= -8.64 [VIC149_KW_   ] s661:divmod:padE0                    -> 'JKYOFLGNSRVBMN_KOGOEEKFEXNFQPJEVVNQU'
+    IC27=0.0407 (z=+3.96) | p 8=0.0439 | uniq=27/27 | QG= -8.54 [_ZA          ] s661:divmod:padE0:rev3               -> 'BKIWVTGNCZFJEN_KWGWMMKVMXNVQHBMFFNQU'
+    IC27=0.0407 (z=+3.96) | p 8=0.0439 | uniq=27/27 | QG= -8.92 [_ETAOIN      ] s661:divmod_inv_both:padE2           -> 'RQCMVPUNIJFZONAQMUMWWQVWDNVKLRWFFNKG'
+    IC27=0.0407 (z=+3.96) | p 8=0.0439 | uniq=27/27 | QG= -8.54 [AZ_          ] s661:divmod_inv_both:padE2:rev3      -> 'ZQSEFHUNYBVRWNAQEUEOOQFODNFKTZOVVNKG'
+    IC27=0.0406 (z=+3.78) | p 8=0.0441 | uniq=27/27 | QG= -8.64 [VIC149_KW_   ] s661_drop660:divmod                  -> 'JKYOFLGNSRVBMN_KOGOEEKFEXNFQPJEVVNQU'
+    IC27=0.0406 (z=+3.78) | p 8=0.0441 | uniq=27/27 | QG= -8.54 [_ZA          ] s661_drop660:divmod:rev3             -> 'BKIWVTGNCZFJEN_KWGWMMKVMXNVQHBMFFNQU'
+    Top QG [S661]: QG=-8.473 [LASTWORDS_] IC27=0.0390 (s661_drop90:divmod_inv_hi) -> 'CKBGUM_ISCODGIRKHLHWVKUWTIUFMJVUOIK_CKM_YDMI'
+
+================================================================================================
+=== [2] BIFID CLASICO (BASE-9) Y TRIFID FRACCIONADO (DELASTELLE) SOBRE dbbi, faed, clean70, S661 ===
+================================================================================================
+
+  [2.1] Top 10 Bifid Base-9 -> Re-emparejado Base-9 & Base-27 (por z-score IC_27 vs MC nulo):
+    IC27=0.0406 (z=+3.23) | IC9=0.1134 | QG= -8.55 [_ZA          ] faed:v19_divmod:P3:dec             -> b9='hbcefhfhegafedciihgdedfd'
+    IC27=0.0400 (z=+2.38) | IC9=0.1117 | QG= -8.59 [ZA_          ] faed:divmod:P95:dec                -> b9='dibcdfdaibgadfffebeibgaf'
+    IC27=0.0400 (z=+2.38) | IC9=0.1117 | QG= -8.57 [CAUSALITY_   ] faed:divmod_inv_both:P95:dec       -> b9='fahgfdfiahcifdddeheahcid'
+    IC27=0.0395 (z=+2.37) | IC9=0.1137 | QG= -8.55 [_ZA          ] s661_drop91:v19_divmod:P3:dec      -> b9='fdcccachgfbcidahgcfhccai'
+    IC27=0.0593 (z=+2.35) | IC9=0.1302 | QG= -8.15 [_ETAOIN      ] dbbi_row:moddiv:P14:dec            -> b9='bffafahgebgfeaiieibaebdf'
+    IC27=0.0397 (z=+2.06) | IC9=0.1117 | QG= -8.65 [ZA_          ] faed:divmod:P57:dec                -> b9='fhacddecgcicdddddbehaiaf'
+    IC27=0.0397 (z=+2.06) | IC9=0.1117 | QG= -8.50 [THISPASSWORD_] faed:divmod_inv_both:P57:dec       -> b9='dbigffegcgagfffffhebiaid'
+    IC27=0.0560 (z=+1.73) | IC9=0.1296 | QG= -7.97 [_VIC_ALPHA   ] c70_bexact:divmod:P14:dec          -> b9='dcbecdghfiieageefdhhhefd'
+    IC27=0.0560 (z=+1.73) | IC9=0.1296 | QG= -7.99 [_VIC_ALPHA   ] c70_bexact:divmod_inv_both:P14:dec -> b9='fghegfcbdaaeiceedfbbbedf'
+    IC27=0.0390 (z=+1.65) | IC9=0.1119 | QG= -8.83 [_CAUSALITY   ] s661_drop91:divmod:P220:dec        -> b9='dabdafhibeegbdidbibgcdde'
+
+  [2.2] Resumen Bifid por periodo pedido (divmod, dec vs enc):
+    dbbi_row   (MC=0.0464, max=0.0633): P7:0.0379/0.0407 | P13:0.0446/0.0446 | P14:0.0446/0.0480 | P21:0.0407/0.0486 | P91:0.0429/0.0497
+    dbbi_col   (MC=0.0464, max=0.0633): P7:0.0441/0.0401 | P13:0.0458/0.0441 | P14:0.0548/0.0435 | P21:0.0418/0.0458 | P91:0.0463/0.0418
+    faed       (MC=0.0381, max=0.0402): P3:0.0387/0.0375 | P5:0.0378/0.0371 | P6:0.0372/0.0375 | P10:0.0380/0.0374 | P15:0.0371/0.0375 | P19:0.0367/0.0381 | P30:0.0387/0.0375 | P38:0.0377/0.0372 | P57:0.0397/0.0375 | P95:0.0400/0.0378 | P190:0.0394/0.0369 | P570:0.0375/0.0375
+
+  [2.3] Top 10 Trifid Base-27 (por z-score IC_27 vs MC max-over-periods):
+    IC27=0.0406 (z=+3.20) | QG= -8.55 [_ZA          ] faed:v19_divmod:P2:enc             -> 'VLNZRNSFNC_ZTEKVONTQZTDHHNWGBHLWXZME'
+    IC27=0.0395 (z=+2.37) | QG= -8.55 [_ZA          ] s661_drop91:v19_divmod:P2:enc      -> 'QCGSIPPLZAXCRLGIOZORIFFR_RI_YBCQ_LSP'
+    IC27=0.0398 (z=+1.60) | QG= -8.73 [_ZA          ] faed:divmod:P15:enc                -> 'KEQHZVWSFAFDDPAV_PFCNDYDSVJGLVRAXATQ'
+    IC27=0.0398 (z=+1.60) | QG= -8.52 [MATRIXSUMLIST_] faed:divmod_inv_both:P15:enc       -> 'QWKTBFEIV_VXXL_FALVYNXCXIFRUPFJ_D_HK'
+    IC27=0.0588 (z=+1.39) | QG= -8.04 [_MATRIXSUMLIST] dbbi_drop0:divmod:P5:dec           -> 'GKFNYWF_CKFCFNMPKNVHOQCNEQDMYKNUNFVU'
+    IC27=0.0588 (z=+1.39) | QG= -7.59 [_ZA          ] dbbi_drop0:moddiv:P2:enc           -> 'JXMPLYMFPRANMXLNIKFMKMFOOMRWJJWLMWTH'
+    IC27=0.0388 (z=+1.31) | QG= -8.68 [THISPASSWORD_] s661_drop0:moddiv:P2:enc           -> 'JXMPLYMFPRANMXLNIKFMKMFOOMRWJJWLMWTH'
+    IC27=0.0396 (z=+1.28) | QG= -8.80 [_MATRIXSUMLIST] faed:divmod:P3:enc                 -> 'KVFEWDQSDHFPZAAVNV_DJPYGFDLCSVRQCAYD'
+    IC27=0.0396 (z=+1.28) | QG= -8.76 [_VIC149_KW   ] faed:divmod:P6:enc                 -> 'KEVWFDQHSFDPZVANAV_PDYJGFCDSLVRAQYCD'
+    IC27=0.0396 (z=+1.28) | QG= -8.73 [_MATRIXSUMLIST] faed:divmod:P9:enc                 -> 'KEQVWSFDDHZVFANPAV_PFDYDJGLCRASQYVCD'
+
+  [2.4] Barrido completo Trifid sobre faed (380 Base-27, divmod dec/enc; MC maxP=0.0389, max=0.0418):
+    P2:0.0375/0.0387 | P3:0.0396/0.0396 | P4:0.0371/0.0380 | P5:0.0381/0.0373 | P6:0.0376/0.0396
+    P7:0.0365/0.0374 | P8:0.0364/0.0377 | P9:0.0367/0.0396 | P10:0.0374/0.0369 | P12:0.0380/0.0395
+    P15:0.0363/0.0398 | P19:0.0379/0.0375 | P20:0.0367/0.0376 | P30:0.0374/0.0391 | P38:0.0375/0.0376
+    P57:0.0387/0.0389 | P76:0.0372/0.0381 | P95:0.0364/0.0376 | P190:0.0380/0.0376 | P380:0.0391/0.0372
+
+  [2.5] Top 5 Trifid por Quadgram Score across alfabetos:
+    QG=-7.583 [CAUSALITY_   ] IC27=0.0452 (dbbi_drop90:divmod:P30:dec) -> 'KLAECHRVUGHVBM_HAVSVBENEVITERRUNKPEIRMAJHJJRNQBO'
+    QG=-7.588 [_ZA          ] IC27=0.0588 (dbbi_drop0:moddiv:P2:enc) -> 'RDOLPCOVLJ_NODPNSQVOQOVMMOJERREPOEHTREICYEONSQIN'
+    QG=-7.665 [VIC_EMBED    ] IC27=0.0508 (dbbi_col90:divmod:P15:dec) -> 'NA_HQADLYSIN_TCUHLIPCNQRZDRICIRTASDICTWKKKBITARV'
+    QG=-7.682 [VIC_EMBED    ] IC27=0.0446 (dbbi_drop45:divmod:P14:enc) -> 'NEOGHATTEE_VREJCCAOOIDIXPIQKIUGTQ_NIMLIMRPOUGQVE'
+    QG=-7.793 [CAUSALITY_   ] IC27=0.0475 (dbbi_drop0:divmod:P30:dec) -> 'AECHRVUGHVBM_HAVSVBENEVITERROHKPEIRMAJHJJRNQBOGL'
+
+================================================================================================
+=== [3] ARITMETICA TERNARIA GF(3) ENTRE dbbi (182 trits), faed (1140 trits) Y M91 / K91_soup ===
+================================================================================================
+  [3.1] Barrido deslizante dbbi(182 trits) vs faed(1140 trits) | MC_90=0.0368+/-0.0040 (max=0.0542) | Max zero-trit=46.2% (toff=689(moddiv/moddiv):add3)
+    IC27=0.0599 (z=+5.76) | IC9=0.1267 | z0=41.8% | QG= -7.93 [VIC149_KW_  ] toff=672(char):divmod/moddiv:add3      -> 'DRBNHIRG_PPZEAARDSNYARABAVROONRZ'
+    IC27=0.0582 (z=+5.34) | IC9=0.1177 | z0=26.9% | QG= -8.51 [_AZ         ] toff=873(odd):moddiv/moddiv:add3       -> 'WMTWMBOYOTTSZOKGRPVSSRZSEBRPMWYP'
+    IC27=0.0582 (z=+5.34) | IC9=0.1101 | z0=34.1% | QG= -8.22 [_CAUSALITY  ] toff=945(odd):moddiv/moddiv:add3       -> 'PDINCEICOWFKCKOKKQEEMVOTPY_EE_KK'
+    IC27=0.0576 (z=+5.19) | IC9=0.1199 | z0=28.0% | QG= -8.38 [ZA_         ] toff= 68(char):moddiv/moddiv:sub3      -> 'UT_MAWUZCBHEFVHFAVAVAGIAVAVBJAFA'
+    IC27=0.0576 (z=+5.19) | IC9=0.1199 | z0=28.0% | QG= -7.96 [_VIC_ALPHA  ] toff= 68(char):moddiv/moddiv:rev3      -> 'RBIWNOR_KHLGEALENANANTJNANAHQNEN'
+    IC27=0.0576 (z=+5.19) | IC9=0.1324 | z0=35.2% | QG= -8.03 [M91_        ] toff=675(odd):moddiv/moddiv:sub3       -> 'VFVARRAATAORHDSRRGKJGSLAGGRWASI_'
+    IC27=0.0576 (z=+5.19) | IC9=0.1324 | z0=35.2% | QG= -8.34 [VIC149_KW_  ] toff=675(odd):moddiv/moddiv:rev3       -> 'XKXEYYEESEDYZJGYYT_OTGHETTYPEGVM'
+    IC27=0.0571 (z=+5.05) | IC9=0.1284 | z0=22.0% | QG= -8.43 [AZ_         ] toff=160(char):divmod/divmod:sub3      -> 'XNOZJXDOMIRERSY__WZXOOCNXRINKSTJ'
+
+  [3.2] GF(3) Ciclico sobre faed completo (MC=0.0381+/-0.0008, max=0.0402):
+    IC27=0.0391 (z=+1.28) | QG= -8.72 | faed_vs_dbbi_bestph141:add3      -> 'HRKVYQCJGFGSTEKZFJISKUY_KQAK_WSQCJLD'
+    IC27=0.0391 (z=+1.24) | QG= -8.69 | faed_570_vs_dbbi_cyc90:sub3      -> 'GVXWLEJPSXCRPRWNCGRU_IVIRCYTWJLDCXSK'
+    IC27=0.0391 (z=+1.24) | QG= -8.72 | faed_570_vs_dbbi_cyc90:rev3      -> 'DPQRTISVJQBWVWR_BDWKNEPEWBMLRSTGBQJU'
+    IC27=0.0388 (z=+0.81) | QG= -8.58 | faed_570_vs_dbbi_cyc90:add3      -> 'YOILPXMFAPRQDEIDYADZWZTEVZWMQAQJRKOU'
+    IC27=0.0383 (z=+0.25) | QG= -8.78 | faed_570_vs_dbbi_cyc91:sub3      -> 'GVXWLEJPSXCRPRWNCGRU_IVIRCYTWJLDCXSK'
+    IC27=0.0383 (z=+0.25) | QG= -8.69 | faed_570_vs_dbbi_cyc91:rev3      -> 'DPQRTISVJQBWVWR_BDWKNEPEWBMLRSTGBQJU'
+    Autokey GF(3) faed max (lag 1..182): IC27=0.0397 (lag=1, add)
+
+  [3.3] Acoplamiento GF(3) y mod 27: dbbi(91) / faed(380) <-> M91(91) & K91_soup(91):
+    QG=-8.029 [CAUSALITY_   ] IC27=0.0459 | K91_soupm27:a0_d08:sub27     -> 'D_ODYONHEDYJHEPFPREM_ERSABFCRHASYAAEAVCOCAHJ'
+    QG=-8.029 [CAUSALITY_   ] IC27=0.0459 | K91_soupm27:a1_d19:sub27     -> 'D_ODYONHEDYJHEPFPREM_ERSABFCRHASYAAEAVCOCAHJ'
+    QG=-8.075 [_CAUSALITY   ] IC27=0.0356 | K91_soup182:mod9_182:sub3    -> '_NABTGAMFGJFLEGULPCSSTUDSB_CVNYDVERORS_IBXQU'
+    QG=-8.198 [THISPASSWORD_] IC27=0.0379 | M91182:head182:add3          -> 'LX_GXEUYCQUGEBMIZRNPSQUINPUGBYDQJFRUNGSCWA_Y'
+    QG=-8.230 [ETAOIN_      ] IC27=0.0381 | M91273:pad0hi:add3           -> 'AWERBSZDBWTYSHE_WEDTOF_REQZATLFEJTZRYABBRAMU'
+    QG=-8.243 [_ETAOIN      ] IC27=0.0447 | K91_soup273:pad0hi:sub3      -> 'RTYRSYBKURSZKDOJPVDFTKAAEGL_AUEASEEDEO_Y_EQG'
+    Top IC27 en acoplamientos M91/K91: IC27=0.0469 (K91_soupm27:a0_d08:add27) -> 'JCPXBCO_HGBRXFYXOVNNTZYLBPVYIQUEBUGNJBYP'
+
+================================================================================================
+=== [2.6/3.4] VERIFICACION MONOALFABETICA (QUADGRAM SA DETERMINISTA SOBRE TOP IC_27) ===
+================================================================================================
+  IC27=0.0621 | len= 60 | SA_QG=-5.164 | sec1:dbbi:dbbi_col_drop90:moddiv_inv_hi -> 'AILEOVESGGUPPRITTIN_O_GREM_IO_L_OALLELINVECA'
+  IC27=0.0621 | len= 60 | SA_QG=-4.943 | sec1:dbbi:dbbi_col_drop90:moddiv_inv_hi:rev3 -> 'EATISHIMOORPPLANNAC S OLIF AS T SETTITACHIVE'
+  IC27=0.0621 | len= 60 | SA_QG=-5.266 | sec1:dbbi:dbbi_col_drop90:moddiv_inv_lo -> 'AOTINGIH__CBBSOLLORENE_SIZEONETENATTITORGIVA'
+  IC27=0.0621 | len= 60 | SA_QG=-5.295 | sec1:dbbi:dbbi_col_drop90:moddiv_inv_lo:rev3 -> 'IEPARMATOONUUSELLEG R OSAD ER P RIPPAPEGMAKI'
+  IC27=0.0617 | len= 61 | SA_QG=-5.768 | sec1:dbbi:dbbi_col:moddiv:padE1        -> 'XPIASMAEYCLU_NEXTPO_S_YNAKUPS_I_STILALERWART'
+  IC27=0.0617 | len= 61 | SA_QG=-5.575 | sec1:dbbi:dbbi_col:moddiv:padE1:rev3   -> 'EUMANFARCH_POIRETUVONOCIALPUNOMONTM_A_RSBAST'
+  IC27=0.0599 | len= 60 | SA_QG=-5.580 | gf3sl:toff=672(char):divmod/moddiv:add3 -> 'T RIPC HDUUSFEE TAIME EREO LLI SHCARNOGRANLA'
+  IC27=0.0588 | len= 60 | SA_QG=-5.724 | tri:dbbi_drop0:divmod:P5:dec           -> 'VT ECH YLT L EISTERGNALEXAFICTEME RMI VUDW I'
+  IC27=0.0588 | len= 60 | SA_QG=-5.842 | tri:dbbi_drop0:moddiv:P2:enc           -> 'RO DLI NDBCS OLSTUN U NFF BERREL EYWREMIGE S'
+  IC27=0.0582 | len= 60 | SA_QG=-5.218 | gf3sl:toff=873(odd):moddiv/moddiv:add3 -> 'ENCENDARACC LAMBIST  IL ODISNERSUEC  AL TRIC'
+  IC27=0.0582 | len= 60 | SA_QG=-5.767 | gf3sl:toff=945(odd):moddiv/moddiv:add3 -> 'BACKL CLONSELEOEET  HMODBZF  FEEDINGO RIEUCI' words=['THEY']
+  IC27=0.0555 | len= 47 | SA_QG=-5.536 | sec1:clean70:c70_canon_col:moddiv:padE1 -> 'YAKOMBOTERDIC_TYLABORNGIONHOPPSWESOPHOOLIGUL'
+
+================================================================================================
+=== [4] ORACULO CRIPTOGRAFICO (`gsmg_oracle.py`) Y VERIFICACION SECP256K1 ===
+================================================================================================
+  Pool priority=13122 | extra=55902 | bytes=0
+  Passphrases unicas evaluadas: 2500 -> 15000 evals AES (3 CTs x 2 KDFs)
+  Oraculo finalizado en 28.67s | AES Hits=0 | SECP256K1 Hits=0
+
+================================================================================================
+EXP 590B FINALIZADO en 128.58s | Passphrases=2500 | Evals=15000 (28.67s) | AES_Hits=0 | SECP_Hits=0
+================================================================================================

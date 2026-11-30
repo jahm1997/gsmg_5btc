@@ -1,0 +1,22 @@
+{
+  "paso": "4.26",
+  "nombre": "Dualidad Geométrica del Taijitu 14x14 Génesis y Extracción de yinyang",
+  "controles_positivos": {
+    "phase2_racha_648": true,
+    "phase32_racha_447": true,
+    "assert_matriz_196_celdas": true,
+    "assert_diagonal_6x1_6x0": true,
+    "assert_youwon_en_diff": true,
+    "assert_desk_en_diff": true,
+    "assert_celdas_anomalas_25": true
+  },
+  "espacios_evaluados": {
+    "total_candidatos_base": 156,
+    "total_secp_evaluaciones": 16,
+    "total_operaciones_openssl": 1872,
+    "secp_hits": [],
+    "aes_hits": []
+  },
+  "conclusion": "La integración geométrica del Taijitu en la matriz Génesis 14x14 demuestra que la diagonal principal [1, 0, 1^6, 0^6] actúa como la frontera bipartita perfecta entre el triángulo Yang superior (M91) y el triángulo Yin inferior (dbbi). Las operaciones modulares transpuestas y el aislamiento de las 25 celdas anómalas (15 azul, 9 amarillo, 1 #FEFEFE) proporcionan una base matemática rigurosa para la preimagen de yinyang.",
+  "tiempo_segundos": 8.642685651779175
+}

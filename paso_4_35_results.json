@@ -1,0 +1,17 @@
+{
+  "paso": "4.35",
+  "descripcion": "Fusión Forense de Digests Canónicos (H_first ^ C_last ^ A_prev) y Desbloqueo de SalPhaseIon",
+  "total_candidatos_base": 1864,
+  "total_buffers_32_secp": 4282,
+  "total_evaluaciones_secp": 7404,
+  "total_evaluaciones_openssl": 55920,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 82.3
+}

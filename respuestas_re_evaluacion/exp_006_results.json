@@ -1,0 +1,13 @@
+{
+  "exp_id": "6A_6B",
+  "scripts_originales": [
+    "experimento_6a_ataque_a.py",
+    "experimento_6b_ataque_b_y_morse.py"
+  ],
+  "total_candidatos": 3027,
+  "total_evaluaciones": 54486,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

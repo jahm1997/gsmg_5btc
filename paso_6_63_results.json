@@ -1,0 +1,103 @@
+{
+  "paso": "6.63",
+  "demostracion": 194,
+  "timestamp": "2026-11-24 10:47:41",
+  "controles_positivos": {
+    "control_1_phase2_phase32": true,
+    "control_2_preimagen_decentraland": true,
+    "control_3_directiva_monologo": true,
+    "control_4_beaufort_p32_mid": true,
+    "control_5_las_7_contrasenas": true,
+    "control_6_candados_y_oraculo": true
+  },
+  "num_candidatos": 719,
+  "total_aes_ops": 8628,
+  "elapsed_seconds": 1.39,
+  "hits_openssl_count": 29,
+  "racha_max": 9,
+  "secp_checks": 1904,
+  "secp_hits_count": 0,
+  "secp_hits": [],
+  "muestras_hits_openssl": [
+    {
+      "candado": "ct_p32_trailing",
+      "password": "12ee103d72a6258490562609b8f3af05f185fb590caecbf02b1d7fac260d0bfd",
+      "hash": "md5",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "5907f2904b7016d20cc2d9b95ce49d18d22c7fca302972a7c349b5aa08766870"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "5d8c8725108ca5d1628563b813ba2ef40384314621cd73b65cb215c8d03d14df",
+      "hash": "md5",
+      "racha": 4,
+      "pad_len": 1,
+      "preview": "d747edf909b63a81b73884e5f2d9545a51660b06f7ae26750be0f588179d3fe6"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "67e567c44588a2295ac374a6c4b533e8bd89c228907b454471cffa941f7ae9ad",
+      "hash": "md5",
+      "racha": 6,
+      "pad_len": 1,
+      "preview": "80c19ab439da13094a2845532dddcd8674626ff130974b26473f8dea7bee93e6"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "8a8a6b80e12e0baa1a4c9d9e8eeb47e8397c92d75a24dbde0c8dbfc82e1b80be",
+      "hash": "md5",
+      "racha": 5,
+      "pad_len": 1,
+      "preview": "2c9c09e349bd126c33caf7ceee918658170850603b4c5a91416d7b82387da1e3"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "a0cd47793aa0ff8a0a1d4730badbb531fce4c44c6953012bc5cda10418b5e055",
+      "hash": "ripemd160",
+      "racha": 7,
+      "pad_len": 1,
+      "preview": "b78de91dde5204809a1829fc9150eff6042c2f86366cc1d0c0192ca40a2af0da"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "aa137054f90f15cf79c263bdd550a4faf88951b8",
+      "hash": "sha1",
+      "racha": 4,
+      "pad_len": 1,
+      "preview": "49233d581a9b29a3e1a69eb219aa6bfe2a763d1e5b6128e908b7d80fde4d19f7"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "ab05900c309139fcb31a5a70c4a807ff8919b55d50b160cbff99ca2318fa5ea1",
+      "hash": "sha1",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "5826201abef76b090cae7834bec6ea5c6a0468b1f8bd7caaa2f7c5847588ff31"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "b6b319d5224950410bf12ddeff6e1c231b103dde3574e78369caaad7316a895f",
+      "hash": "sha1",
+      "racha": 3,
+      "pad_len": 1,
+      "preview": "89bf0510961c78811b035dce33b015a0c35aafb12f30a8e90f7cebbb92863502"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "cad9cc5cde62301c738a08e325c2a1892a6b6c1b5d221cab9dad92f24a98e69f",
+      "hash": "ripemd160",
+      "racha": 5,
+      "pad_len": 1,
+      "preview": "81a39a07b92861b485e06fe6b81dc1158b5c2c3e1cc2a2e20cc7864bf74dc83a"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "password": "fyjdylbzcrrcpfyjd",
+      "hash": "md5",
+      "racha": 2,
+      "pad_len": 1,
+      "preview": "a8ccfa7011b43441e177d405350867dd711560b6269cd8f34008c5fb2ac500dd"
+    }
+  ]
+}

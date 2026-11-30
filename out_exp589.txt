@@ -1,0 +1,118 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACIONES (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447 (VIC149 ok)
+  [CTRL 2 PASS] Sopa 1075B decodificada | sum(6 bloques)=91==len(dbbi) | S661=661 -> 2-esc(b,e)=532 (25 unicos), 4-esc=429
+  [ABL 1 PASS] Ablacion AGDA/shabef ok | MC 200x: K91_QG=-8.670+/-0.172 (max=-8.071) | 532_AZ=-9.145 (max=-9.007), 532_ETA=-7.181 (max=-6.833), 532_IC19=0.0922 (max=0.1007) | 570_QG=-8.774 (max=-8.551)
+
+==============================================================================================
+=== [1] K91_soup (6 BLOQUES DE LA SOPA = 91 == len(dbbi)) Y 720 PERMUTACIONES ===
+==============================================================================================
+    Bloque 1: 'matrixsumlist'                  len=13 | acum=13
+    Bloque 2: 'lastwordsbeforearchichoice'     len=26 | acum=39
+    Bloque 3: 'thispassword'                   len=12 | acum=51
+    Bloque 4: 'shabef'                         len= 6 | acum=57
+    Bloque 5: 'ourfirsthintisyourlastcommand'  len=29 | acum=86
+    Bloque 6: 'enter'                          len= 5 | acum=91
+  K91_soup   = matrixsumlistlastwordsbeforearchichoicethispasswordshabefourfirsthintisyourlastcommandenter
+  K91_sha256 = matrixsumlistlastwordsbeforearchichoicethispasswordsha256ourfirsthintisyourlastcommandenter
+
+  [1.1] Grilla 7x13 dbbi vs K91_soup (muros C04, C06, C10 marcados entre []):
+    R0: dbbi=dbbi[b]f[b]hcc[b]eg  |  K91=matr[i]x[s]uml[i]st
+    R1: dbbi=biha[b]e[b]eih[b]eg  |  K91=last[w]o[r]dsb[e]fo
+    R2: dbbi=gege[b]e[b]bge[h]he  |  K91=rear[c]h[i]cho[i]ce
+    R3: dbbi=bhhf[b]a[b]fdh[b]ef  |  K91=this[p]a[s]swo[r]ds
+    R4: dbbi=fcdb[b]f[c]ccg[b]fb  |  K91=habe[f]o[u]rfi[r]st
+    R5: dbbi=eegg[e]c[b]edc[i]bf  |  K91=hint[i]s[y]our[l]as
+    R6: dbbi=bffg[i]g[b]eee[a]be  |  K91=tcom[m]a[n]den[t]er
+
+  [1.2] Proyeccion de K91_soup sobre las mascaras estructurales de dbbi:
+    walls_c4610_row(21) : dbbi='bbbbbbbbhbbbbcbebiiba'      -> K91='isiwreciipsrfuriylmnt' | sha='isiwreciipsr6uriylmnt'
+    walls_c4610_col(21) : dbbi='bbbbbeibbbbcbbbbhbbia'      -> K91='iwcpfimsrisuynieirrlt' | sha='iwcp6imsrisuynieirrlt'
+    eichia_col(6)       : dbbi='eichia'                     -> K91='imuilt' | sha='imuilt'
+    eichia_row(6)       : dbbi='hceiia'                     -> K91='iuilmt' | sha='iuilmt'
+    walls_b15(15)       : dbbi='bbbbbbbbbbbbbbb'            -> K91='isiwrecipsrfryn' | sha='isiwrecipsr6ryn'
+    all_b_cells(25)     : dbbi='bbbbbbbbbbbbbbbbbbbbbbbbb'  -> K91='atisilwrecictpsrefrtyatne' | sha='atisilwrecictpsr56rtyatne'
+    non_b_cells(66)     : dbbi='difhccegihaeeiheggegeegehhehhfafdheffcdfcccgfeeggecedcifffgigeeeae' -> K91='mrxumlstastodsbforearhhoicehisaswodshabourfishintisourlscommadentr' | sha='mrxumlstastodsbforearhhoicehisaswodsha2ourfishintisourlscommadentr'
+    all_e_cells(18)     : dbbi='eeeeeeeeeeeeeeeeee'         -> K91='sodferhoedhiiodenr' | sha='sodferhoedhiiodenr'
+    clean70_c4610(70)   : matrxumlstlastodsbforearhchocethisaswodshabeorfisthintsourastcomadener
+    clean70_canon(70)   : matrxumlstlastodsbforearhhoicethisaswodshabeorfisthintsourlscommadentr
+
+  [1.3] Acoplamientos deterministicos K91_soup / K91_sha256 <-> dbbi (mod 26 y ASCII +/-/^):
+    K91_soup:add26_08     | pr=91/91 run=91 QG= -8.88 | b'pbuzjctbonjwzmiztxsshaifjuxigvdljdnspjiuopxqatxz'
+    K91_soup:sub26_08     | pr=91/91 run=91 QG= -8.69 | b'jzsjhsrnkjhonksltvkqzkudbilaunbdhbbkbvasabnoarnt'
+    K91_soup:rev26_08     | pr=91/91 run=91 QG= -8.72 | b'rbirtijnqrtmnqiphfqkbqgxzspagnzxtzzqzfaiaznmajnh'
+    K91_soup:add26_19     | pr=91/91 run=91 QG= -8.80 | b'qcvakducpokxanjauyttibjgkvyjhwemkeotqkjvpqyrbuya'
+    K91_soup:sub26_19     | pr=91/91 run=91 QG= -8.73 | b'iyrigrqmjignmjrksujpyjtcahkztmacgaajauzrzamnzqms'
+    K91_soup:rev26_19     | pr=91/91 run=91 QG= -8.73 | b'scjsujkorsunorjqigrlcrhyatqbhoayuaaragbjbaonbkoi'
+    K91_soup:ord_add_08   | pr=91/91 run=91 QG= -8.97 | b'pbuzj}t|onjwzmiztxssh{ifjuxigvdljdnspjiuopxqatxz'
+    K91_soup:ord_sub_08   | pr=91/91 run=91 QG= -8.40 | b'j`sjhsrnkjhonkYltvkq`k[dbila[nbdhbbkb\\asabnoarnt'
+    K91_soup:ord_xor_08   | pr=91/91 run=91 QG= -8.67 | b'n`uzh}rronhwrmittvks`{edbitagvblhbnkndauonvqarvt'
+    K91_soup:ord_xor_19   | pr=91/91 run=91 QG= -8.75 | b'icv{k~q}nokvsnh{uujpazjgchu`fwamkaojak`v`aur`qus'
+    K91_soup:ord_xor_dbbi | pr= 0/91 run= 2 QG=-99.00 | b'\t\x03\x16\x1b\x0b\x1e\x11\x1d\x0e\x0f\x0b\x16\x13\x0e\x08\x1b\x15\x15\n\x10\x01\x1a\n\x07\x03\x08\x15\x00\x06\x17\x01\r\x0b\x01\x0f\n\x01\x0b\x00\x16\x00\x01\x15\x12\x00\x11\x15\x13'
+
+  [1.4] 720 Permutaciones x acoplamientos vs MC nulo (mean=-8.670+/-0.172, max=-8.071):
+    Max match directo K91_perm == dbbi: 10/91 (shabef|ourfir|enter|lastwo|thispa|matrix)
+    QG= -8.190 (z=+2.79) [perm#400[sha+las+our+ent+mat+thi]:sub26_08  ] -> 'pgztdaktqrvklckueekqaskbdcwdiebantlbbkosabisirtl' words=[]
+    QG= -8.203 (z=+2.72) [perm#335[thi+our+ent+sha+las+mat]:sub26_08  ] -> 'qghkovrlumqzitjyiqosdagsemskonkwrswkffwmwxiseqne' words=[]
+    QG= -8.205 (z=+2.71) [perm#370[sha+mat+thi+ent+las+our]:sub26_08  ] -> 'pgztdaltrphtmteeirpsdalowmmsincamsynetosphmcsazc' words=[]
+    QG= -8.205 (z=+2.70) [perm#425[sha+thi+our+ent+las+mat]:sub26_08  ] -> 'pgztdasagqowmrohrcktnxbqonbehphoxnonetosvhhlamyb' words=[]
+    QG= -8.231 (z=+2.56) [perm#305[thi+sha+our+ent+las+mat]:sub26_08  ] -> 'qghkovrlumqzmgsueektnxbqonbehphoxnonetosvhhlamyb' words=[]
+    Top 3 ASCII Byte Ops (720 perms):
+      QG= -7.882 run=91 [permSha#425:ord_sub_08          ] -> b'pg`*41sagqo]mrohrcktn^bqonbehphoxnoneZos\\hhlam_b'
+      QG= -7.902 run=91 [permSha#305:ord_sub_08          ] -> b'qghko\\rlumq`mgY+55ktn^bqonbehphoxnoneZos\\hhlam_b'
+      QG= -7.926 run=91 [permSha#400:ord_sub_08          ] -> b'pg`*41kZqrvklck[eekqaYkbdc]diebantlbbkosabisirtl'
+
+==============================================================================================
+=== [2] REGLA `shabef` = `sha256` (b=2,e=5,f=6) Y TRADUCCION `0..9 <-> o,a..i` ===
+==============================================================================================
+  Verificacion literal: 'sha256'->'shabef' | 'shabefanstoo' -> 'sha256anstoo' / 'sha256anst00' | '479484'->'dgidhd' | MSL_DEC(31d)->'faohgffediighgihaohaohgcfgeiffh'
+  Terminos canonicos procesados: 42 | Coincidencias exactas dbbi/faed en dec_d2l: 0
+  Combinaciones (hint, ans) con `0..9 <-> o,a..i` generadas: 11550
+  Muestra sha_hex('479484').translate(D2L)  = ocfbbdahaaegdbcdhgbgdbbbagoecfofecdfcdaceffacohfeabebabadhooobdd
+  Muestra sha_hex('dgidhd')                 = 8934e0c6fc16c2f479f7b560e43b972c164846c243b13949b475c07b637f8196
+  Muestra dec_d2l('479484')[:64]            = aghdhcofdeafhbgbdhfeidgiddfddhdiffadbaibibgffadfhiedbibaacfeigii
+
+==============================================================================================
+=== [3] S661: 532 TOKENS (POLYBIUS 5x5), 429 (33x13) Y faed <-> 6*K91 / H576_d2l ===
+==============================================================================================
+  [3.1] IC estructural en grillas exactas de tokens (sin sobreajuste):
+    2-esc(b,e) S661=532    | 14x38:col=0.0972/row=0.1014 | 38x14:col=0.0874/row=0.1041 | 28x19:col=0.1005/row=0.1007 | 19x28:col=0.0888/row=0.1016 | 7x76:col=0.0865/row=0.0981 | 76x7:col=0.0905/row=0.1153
+    4-esc(begi) S661=429   | 33x13:col=0.0494/row=0.0544 | 13x33:col=0.0482/row=0.0545
+    4-esc(begi) S640=416   | 32x13:col=0.0513/row=0.0553 | 13x32:col=0.0545/row=0.0512 | 16x26:col=0.0506/row=0.0538 | 26x16:col=0.0527/row=0.0474
+  [3.2] Polybius 5x5 sobre 532 tokens (112 alfabetos x 12 lecturas = 1344): IC19_obs=0.1005 vs MC=0.0922+/-0.0031 (z=+2.66)
+    [A] Alfabetos Keyword/AZ (MC_AZ=-9.145+/-0.050, max=-9.007):
+      QG= -7.548 (z=+31.95) [fdesc:causality_J:7x76_bou      ] -> 'TOADRIIYCHSLYYASYCCBVVPGSVSSUNDTSYUUITOUIIICDYBCEYTI' words=[]
+      QG= -7.552 (z=+31.87) [fdesc:causality_J:14x38_bou     ] -> 'TOADRIIYCHSLYYASYCCBVVPGSVSSUNDTSYUUITSRLZIUTKCCFLUY' words=[]
+      QG= -7.558 (z=+31.74) [fdesc:causality_J:14x38_col     ] -> 'TOCNCTCYCUBAUYOUCSUUPMSCCCSAAIIAIZACSUTUBADILCTAEXIR' words=[]
+      QG= -7.562 (z=+31.66) [fdesc:causality_J:38x14_bou     ] -> 'TOADRIIYCHSLYYSSVSGPVVBCCYSAUNDTSYUUITOUIIUDDAITYECB' words=[]
+    [B] Alfabetos ETAOIN (MC_ETA=-7.181+/-0.116, max=-6.833):
+      QG= -7.041 (z=+1.21) [fdesc:ETAOIN_J:14x38_col        ] -> 'SYEGESEHEARTAHYAEOAAPFOEEEOTTNNTNQTEOASARTDNIESTLZNV' words=[]
+      QG= -7.050 (z=+1.13) [fdesc:ETAOIN_Q:14x38_bou        ] -> 'SYTDVNNHEMOIHHTOHEERKKPUOKOOAGDSOHAANSOVIZNASWEECIAH' words=[]
+      QG= -7.054 (z=+1.10) [fdesc:ETAOIN_Q:14x38_col        ] -> 'SYEGESEHEARTAHYAEOAAPFOEEEOTTNNTNZTEOASARTDNIESTLXNV' words=[]
+      QG= -7.060 (z=+1.05) [fdesc:ETAOIN_J:14x38_bou        ] -> 'SYTDVNNHEMOIHHTOHEERKKPUOKOOAGDSOHAANSOVIQNASWEECIAH' words=[]
+
+  [3.3] Acoplamiento faed (570) <-> 6*K91_soup (546+24) y cadenas H576 (`0..9->o,a..i`):
+    Max match exacto posicional contra faed: 71/570 (soup9_shabef:pred2l[0:])
+    Top 5 mod-26 (MC mean=-8.774+/-0.086, max=-8.551):
+      QG= -8.600 (z=+2.02) [soup9_sha256:hex_d2l[0:]:add26      ] -> 'jgiglkgsjkdjgipnljhcohefelfihrlclnkfofemiodheeck'
+      QG= -8.613 (z=+1.87) [soup9_479484:hex_d2l[0:]:add26      ] -> 'jgiglkgsjkdjgipnljhcohefelfihrlclnkfofemiodheeck'
+      QG= -8.629 (z=+1.68) [soup9_shabef:hex_d2l[0:]:add26      ] -> 'jgiglkgsjkdjgipnljhcohefelfihrlclnkfofemiodheeck'
+      QG= -8.649 (z=+1.46) [soup9_shabef:pred2l[0:]:add26       ] -> 'jgiglkgsjkdjgipnljhcohefelfihrlclnkfofemiodheeck'
+      QG= -8.649 (z=+1.46) [soup9_sha256:pred2l[0:]:add26       ] -> 'jgiglkgsjkdjgipnljhcohefelfihrlclnkfofemiodheeck'
+    Top 4 byte ops:
+      100.0% run=661 alpha=519 [S661_vs_8xK91soup:sub_val           ] -> b'XbOXZOPTWXZSTWiVNLWQbWg^`YVagT`^Z``W`faOa`TS'
+      100.0% run=570 alpha=537 [soup9_phases:dec_d2l[6:]:xor_val    ] -> b'eidjiocfcgdgbccmicoadlmnegdebeaaogeaogl`ilad'
+      100.0% run=570 alpha=531 [soup9_479484:hex_d2l[0:]:xor_val    ] -> b'bgagbcgkbcbjgilnldfco`afelfedjbcblcdodeaeobd'
+      100.0% run=570 alpha=529 [soup9_shabef:pred2l[0:]:xor_val     ] -> b'bgagbcgkbcbjgilnldfco`afelfedjbcblcdodeaeobd'
+
+==============================================================================================
+=== [4] ORACULO CRIPTOGRAFICO (`gsmg_oracle.py`) Y VERIFICACION SECP256K1 ===
+==============================================================================================
+  Pool str=9479 | bytes=161 | primary=2385
+  Passphrases unicas evaluadas: 4723 -> 28338 evals AES (3 CTs x 2 KDFs)
+  Oraculo finalizado en 32.68s | AES Hits=0 | SECP256K1 Hits=0
+
+==============================================================================================
+EXP 589 FINALIZADO en 61.81s | Passphrases=4723 | Evals=28338 (32.68s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

@@ -1,0 +1,28 @@
+{
+  "paso": "4.99",
+  "descripcion": "Particion Exacta 2+2+3=7 de Ceros de Anulacion, Despiece Maestro 16B+16B+16B+32B=80B y Particion 24B+14B de tail_64",
+  "total_candidatos_base": 688,
+  "total_evaluaciones_openssl": 7716,
+  "total_evaluaciones_secp": 1024,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "cadenas_clave": {
+    "pay_yin_nozero_16": "JGVZYPXGNTYDYKMS",
+    "pay_yang_nozero_16": "ZDBOUXWGFMEXEXDT",
+    "o36_nozero_32": "JGVZYPXGNTYDYKMSZDBOUXWGFMEXEXDT",
+    "c55_rom_16": "VIIMCCDDVMXLDCVL",
+    "c55_pref_8": "OBTQRENB",
+    "c55_yw_4": "OWON",
+    "c55_tail_24": "KGBNJUNPBPJZBUWRNSUOBJQG",
+    "c55_core_32": "OBTQRENBKGBNJUNPBPJZBUWRNSUOBJQG",
+    "tail_c55_norom_nozero_24": "KGBNJUNPBPJZBUWRNSUOBJQG",
+    "tail_o36_norom_nozero_14": "PWGGNTFYEYEKTS"
+  },
+  "tiempo_segundos": 0.79
+}

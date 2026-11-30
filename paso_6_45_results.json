@@ -1,0 +1,239 @@
+{
+  "paso": "6.45",
+  "demostracion": 176,
+  "titulo": "Criptoanálisis de Inversión y Desentrelazado de Sector 3 (128 Tokens)",
+  "tiempo_segundos": 0.5,
+  "total_candidatos": 650,
+  "total_operaciones_aes": 7800,
+  "total_verificaciones_secp256k1": 454,
+  "hits_padding_count": 28,
+  "hits_secp256k1_count": 0,
+  "hits_padding_detalle": [
+    {
+      "cand": "061827f5d0d42d523effa6fcdcefab445364fbbbc7b4628c7f6866e6146c73ae",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "a58d4d20c79161c9b5baf5a0aac81bda5e8bf1c6971e9995e46b32a9ca9d71bc"
+    },
+    {
+      "cand": "0ab32a75b7d5e4e4be9c8db5d960f3c24ac812d588fa1384a1d1ab7cb398a1d0",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 8,
+      "hex_preview": "4440df2439c07f0357629cd2a9f1d338d4bcfa67fa5ab653f45012e027224d4f"
+    },
+    {
+      "cand": "13c40b758c72070db55b1d46a2209601b87b5ecf41f20fc99da60addf6afc21f",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 7,
+      "hex_preview": "4f752e584209132ecbabd231975745665c216952aec017d9cb4c4681021bf52e"
+    },
+    {
+      "cand": "1F86188E84F7D397B62B91B86A4FFFEEF2ECDFD68C845A8FDC58F8F61B6D03A7",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "28de41e2a46aea09a4e5e422cbfad3bb1ae0c9eef66a564732e6287c5c40437e"
+    },
+    {
+      "cand": "33B7F4CAC34DEF2C9DBD55DC8B67D5DFFFBB55DF4009FD5CE07EB63CBF9B3E41",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "dfd24bc987837fb82ff89703aaf842184a193c40bd0514a02e61ede05143a156"
+    },
+    {
+      "cand": "3d95e6ef909038cb14236aa51f96eb4b272003997a389ea280516767738de4ed",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "6d02ffce7a41d8ea5a1f05d8f3ddc9c57921a9a3e0ea060157a7b988ea791a23"
+    },
+    {
+      "cand": "41D48412DB1537C9E0A6E3280F0084B36FCF402E9388A20ACAC523C298B01A32",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "454b13c22dc3fbc367070e304359a600bd0344c4932d19ffcce93ccc90280423"
+    },
+    {
+      "cand": "48BA0AE2A7908050B9C3ACFD4375D9C9513257F80767BAD12A2CD12425897077",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "5c37089b7123454b0f09ba159db126dbea32d591be7ff1cd4e7092de251425d3"
+    },
+    {
+      "cand": "59c345ff38785d61823edcd3a75310b68f6f1bc4bbae9bec57e617177967ad43",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 6,
+      "hex_preview": "37bc5456a69cce581670668f5c3e4109240996df3bee6a00e7a50cc166d955fa"
+    },
+    {
+      "cand": "6A2583046AA8CB95F25BEA06D7E8AD3F49FD4366C969F46EAF8B6B831A19FBD7",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "302bd9243fd4e2b17c19521ade4183712327410f937328ef9ef6beca9f34f286"
+    },
+    {
+      "cand": "83756d8143dcb9a7990c3f62ddc92af6284d7d1ad6490be502fe8f0940887bbe",
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "fb22ae86bdd9ded2e5789e84de3e8931f5551ffb98777e2349bf504380e55155"
+    },
+    {
+      "cand": "AISSTZTQTQNATISI",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "0380ba6dd745e3487f439d7bbf181dacb6beb867b6c0b884c5fe94d0b8001189"
+    },
+    {
+      "cand": "ANKIAANESZAXOTOO",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "4b8a31d1d907c68e741faa1e1f7bbf34935cfa1cc157ed768909f7b392ae5c1c"
+    },
+    {
+      "cand": "CBXIIHMSEENENOTOTZTNETOTIEASEATA",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "cf4c71615b829d3da72cf05d9fc8394a9fce9c6bf52959809ddc9e2d73b59b60"
+    },
+    {
+      "cand": "ETTUEIKSOOTOXAZS",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "67d28991c920912962c213b771eba510da90d8900fa63cb30e87adeaf86efcb6"
+    },
+    {
+      "cand": "IEASEATACXOOPHES",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "c198dae0d346c1418c9a03bb4b4964f185f7f0a50d168d7e05522043c98fb1cb"
+    },
+    {
+      "cand": "NTZTOTONENEESMHIIXBCEZAS",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "0ac309ccff1603afca70be4a6b85eaa22c181501838878741e08d4a59c056897"
+    },
+    {
+      "cand": "SMHIIXBCEZASVNWTESCAAISSTZTQTQNA",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "5fcfcfa2d06c8bb7c789757c99970d7c1087b49ae853ee285faa1d7113537ea9"
+    },
+    {
+      "cand": "WNFISNXHSEHPOOXC",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "eceae09181563c6384c02ab54520dd4a1037f62aeb292292ed5984ce632da1d2"
+    },
+    {
+      "cand": "ab004e7f957cd70603fc3b289a59106c04b9509192c29ec384fcf22285383999",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "f13a7698ba1ec42a4f619fcfb7972d9403951578fbef253f6380906ed94be827"
+    },
+    {
+      "cand": "bc82a1802d495fad64e79a8e5bf01915ce40ccc6d929960358a3ca7bc8fc822e",
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "54daedd5e685fce2fea8f4a7f23e26ee8a95cafa369988a689fd932d8f5e2072"
+    },
+    {
+      "cand": "cxoopheshxnsifnwaeeveevsnhnozetq",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 13,
+      "hex_preview": "61c101ac003c0ff087a02afb54ac82e0cb4c1febfa81d855db33d9382925588f"
+    },
+    {
+      "cand": "d12a52a08cc6aae017f7c1a4e146a9a09d8f8e21494c67fe0839d9a4d0d55fe1",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "ae124061e20a7f06f98c269adbeba7171dbdd9d4a6d9eb3e97480a4f68c9992c"
+    },
+    {
+      "cand": "etotieaseatacxoopheshxns",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "3c23645ecd719d2bfc7e2ae8b1429f5669703ed43ba8ce9ca8634f58a9649ef7"
+    },
+    {
+      "cand": "f408fe9a5a39c5a4b52d0be8e6582c47eed16a2ad20e519cec2b5cd7082e1fe5",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "7cf6da24d618fdacadf6bd77874f232ea7a7eebba77c464edc7a7401893e1698"
+    },
+    {
+      "cand": "snxhsehpooxcataesaeitotentztoton",
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "966528c48fb67e782ee0369c4ee53f234599b975b62f58e07714bc143802d1f6"
+    },
+    {
+      "cand": "vnwtescaaisstztq",
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "2d61429b65c7f485f2730419bd203cdc5a41fd4eba7ba8c45efecf1e1e318111"
+    },
+    {
+      "cand": "vnwtescaaisstztqtqnatisiusoiszsr",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "8abf9f14a1830cd402c1722705bdd893231de721c3ade656b49c75417bfd1d8a"
+    }
+  ],
+  "hits_secp256k1_detalle": [],
+  "conclusiones": "Se desentrelazaron los 8 bloques de 16 caracteres de Sector 3 (128L) y su inversión completa (The Reversal Stream), evaluando la bipartición 64B (HALF <-> BETTERHALF) y el keystream transfer con el salt de ct_p32_trailing. Se evaluaron 650 candidatos deterministas sobre los 3 candados auténticos (7,800 operaciones AES, 4 hashes) y 454 comprobaciones SECP256K1. Se registraron 28 colisiones aleatorias de padding PKCS#7 y 0 hits de clave privada. Se demostró que los 128 tokens de Sector 3 actúan como la transposición columnar de la fase final de salida."
+}

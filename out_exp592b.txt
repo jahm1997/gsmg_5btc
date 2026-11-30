@@ -1,0 +1,116 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACIONES (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 (HEXG[::-1]='The Times 03/Jan/2009 Chance'...) | ct_phase32=447
+  [CTRL 2 PASS] Sopa 1075B ok | dbbi(91)+faed(570)=S661(661) | clean70(70) | VIC149->M91(91, QG=-5.133)
+  [CTRL 3 PASS] Roundtrip stream reverso + espejo a..i<->i..a: 74 chars -> OURFIRSTHINTISYOURLASTCO... (100% exacto; sin revertir tok=56)
+  [ABL 1 PASS] SHA[::-1] falla ct_phase2 | MC 200x: tok(b,e)=531.4+/-3.5, IC13=0.1170, tokIC19=0.0903(max=0.0987), PolyAZ=-9.099, PolyETA=-7.123(max=-6.903), Cpl91=-8.751, VIC45_max(50x)=-7.804(max=-7.356)
+
+==============================================================================================
+=== [1] TOKENIZACION LEFT-ABSORBING (`s[::-1]`) SOBRE P0, dbbi, faed, S661 Y clean70 ===
+==============================================================================================
+  Empalme S661[::-1][565:575] = 'gdeaf' + 'ebaee' = 'gdeafebaee'
+    dbbi_rev     len= 91 | (b,e): n= 63 u=16 IC=0.0722 | (g,i): n= 79 u=16 IC=0.1386 | 4esc: n= 58 u=21 | ltr_abs(b,e)=63(u=21)
+    c70_canon_r  len= 70 | (b,e): n= 53 u=17 IC=0.0733 | (g,i): n= 58 u=15 IC=0.1041 | 4esc: n= 46 u=20 | ltr_abs(b,e)=53(u=17)
+    c70_4610_r   len= 70 | (b,e): n= 50 u=18 IC=0.0604 | (g,i): n= 60 u=13 IC=0.1158 | 4esc: n= 45 u=21 | ltr_abs(b,e)=50(u=20)
+    faed_rev     len=570 | (b,e): n=469 u=25 IC=0.0976 | (g,i): n=436 u=25 IC=0.0744 | 4esc: n=371 u=41 | ltr_abs(b,e)=469(u=25)
+    S661_rev     len=661 | (b,e): n=532 u=25 IC=0.0907 | (g,i): n=515 u=25 IC=0.0800 | 4esc: n=429 u=41 | ltr_abs(b,e)=532(u=27)
+    P0_rev       len=765 | (b,e): n=599 u=25 IC=0.0840 | (g,i): n=619 u=25 IC=0.0989 | 4esc: n=496 u=41 | ltr_abs(b,e)=599(u=27)
+
+  [1.1] Pares clave entre las 36 combinaciones (c1, c2) sobre dbbi[::-1], faed[::-1], S661[::-1]:
+    (b,d): dbbi_r=66(u=18) + faed_r=484(u=25) -> S661_r=550(u=26, d=+0, IC=0.1004, dims=[5x110,10x55,11x50,22x25], maxGridIC=0.1182@110x5)
+    (b,e): dbbi_r=63(u=16) + faed_r=469(u=25) -> S661_r=532(u=25, d=+0, IC=0.0907, dims=[4x133,7x76,14x38,19x28], maxGridIC=0.1216@133x4)
+    (b,f): dbbi_r=66(u=18) + faed_r=484(u=26) -> S661_r=549(u=25, d=+1, IC=0.0986, dims=[9x61,61x9], maxGridIC=0.1116@61x9)
+    (c,f): dbbi_r=78(u=15) + faed_r=476(u=26) -> S661_r=553(u=25, d=+1, IC=0.0995, dims=[7x79,79x7], maxGridIC=0.1212@79x7)
+    (c,g): dbbi_r=78(u=17) + faed_r=448(u=24) -> S661_r=526(u=24, d=+0, IC=0.0842, dims=[-], maxGridIC=-)
+    (d,f): dbbi_r=81(u=14) + faed_r=483(u=26) -> S661_r=563(u=26, d=+1, IC=0.1033, dims=[-], maxGridIC=-)
+    (e,g): dbbi_r=71(u=15) + faed_r=440(u=25) -> S661_r=511(u=25, d=+0, IC=0.0775, dims=[7x73,73x7], maxGridIC=0.0900@73x7)
+    (f,g): dbbi_r=75(u=16) + faed_r=449(u=26) -> S661_r=523(u=25, d=+1, IC=0.0833, dims=[-], maxGridIC=-)
+    (f,h): dbbi_r=77(u=14) + faed_r=472(u=26) -> S661_r=548(u=25, d=+1, IC=0.0982, dims=[4x137,137x4], maxGridIC=0.1029@4x137)
+    (f,i): dbbi_r=78(u=14) + faed_r=464(u=26) -> S661_r=541(u=25, d=+1, IC=0.0950, dims=[-], maxGridIC=-)
+    (g,h): dbbi_r=77(u=17) + faed_r=448(u=25) -> S661_r=525(u=25, d=+0, IC=0.0847, dims=[5x105,7x75,15x35,21x25], maxGridIC=0.1060@75x7)
+    (g,i): dbbi_r=79(u=16) + faed_r=436(u=25) -> S661_r=515(u=25, d=+0, IC=0.0800, dims=[5x103,103x5], maxGridIC=0.0874@103x5)
+    (h,i): dbbi_r=82(u=14) + faed_r=469(u=25) -> S661_r=551(u=25, d=+0, IC=0.1002, dims=[19x29,29x19], maxGridIC=0.1083@29x19)
+  [1.2] Top 6 ICs por dimension de grilla exacta en S661[::-1] (36 pares):
+    IC=0.1376 [S661r(a,d)    81x7  ] len=567 uniq=26 globalIC=0.1056
+    IC=0.1323 [S661r(c,d)    81x7  ] len=567 uniq=26 globalIC=0.1056
+    IC=0.1319 [S661r(a,c)    93x6  ] len=558 uniq=25 globalIC=0.1029
+    IC=0.1316 [S661r(a,b)   138x4  ] len=552 uniq=25 globalIC=0.1001
+    IC=0.1312 [S661r(a,h)   141x4  ] len=564 uniq=25 globalIC=0.1047
+    IC=0.1298 [S661r(a,h)    94x6  ] len=564 uniq=25 globalIC=0.1047
+    CharIC dbbi_rev(91) : p=26:0.2244, p=13:0.2015, p=39:0.1880, p=33:0.1818
+    CharIC c70_rev(70)  : p=27:0.1975, p=20:0.1750, p=28:0.1667, p=21:0.1667
+    CharIC faed_rev(570): p=37:0.1274, p=32:0.1246, p=35:0.1235, p=42:0.1233
+    CharIC S661_rev(661): p=33:0.1228, p=32:0.1227, p=35:0.1225, p=22:0.1219
+  [1.3] Polybius 5x5 sobre S661[::-1] (240 evals | MC_AZ=-9.099(max=-8.942) | MC_ETA=-7.123(max=-6.903)):
+    [AZ/KW ] QG= -7.677 (z=+26.11) [rev_cg_526:first:K91_J:back     ] -> 'XSSTSISALSHSTARSOSOTASOBHOSOSKOAAOSAAISRSIXA' words=[]
+    [AZ/KW ] QG= -7.691 (z=+25.85) [rev_cg_526:first:K91_Q:back     ] -> 'XSSTSISALSHSTARSOSOTASOBHOSOSJOAAOSAAISRSIXA' words=[]
+    [ETAOIN] QG= -7.026 (z=+0.99) [rev_be_532:fdesc:ETAOIN_J:fwd   ] -> 'ITATTASOANTSASWNMBTMTVASIILAHOTNFAITTHESEETS' words=[]
+    [ETAOIN] QG= -7.045 (z=+0.79) [rev_be_532:fdesc:ETAOIN_Q:fwd   ] -> 'ITATTASOANTSASWNMBTMTVASIILAHOTNFAITTHESEETS' words=[]
+  [1.4] Top 4 VIC Straddling Checkerboard sobre streams `[::-1]` (36 pares x 1..9/0..8):
+    QG= -7.276 [dbbi_rev(08):z10(1,9)         ] -> 'C.CCCNAODDIKUBCECOOCCINUUUDLBUDDCGBD.IRRHRRCOLCHOCOOCG'
+    QG= -7.383 [dbbi_rev(19):z10(5,8)         ] -> 'EUIERAROOBOBACDECGRIBOBRCCCOBBDCOOE.OBUBOXBKJRBBEGGREW'
+    QG= -7.551 [dbbi_rev(19):z9(2,9)          ] -> 'CACCCI.DDHGUBCLCOOCCHIUUUD.BUDDCNBDAHRRTRRCO.CTOCOOCNP'
+    QG= -7.563 [dbbi_rev(19):z10(5,9)         ] -> 'EUIERZOOBOBSDECGRIBOBRCCCOBBDCOOEADOBUBOAABKAGBBEGGREA'
+
+==============================================================================================
+=== [2] ESPEJO DE VALORES (9..1 / 8..0), ROTACIONES 180/90 Y DIFERENCIAS INVERSAS ===
+==============================================================================================
+  [2.1] Espejo de valores (`a=9..i=1`, `a=8..i=0`, `e=5` centro fijo) + `[::-1]`:
+    dbbi_fwd_mir: len(h,e)=63(u=19) | len(c,a)=79(u=13) | d91[:18]=688184827785381298
+    dbbi_rev_mir: len(h,e)=63(u=16) | len(c,a)=79(u=16) | d91[:18]=589555831344848176
+    Top 3 BigInt->bytes en espejos: [('50.0%', 3, 'c70_canon_fwd:8..0_b9', b'&\xc5/\xdc}\x9a\xc5\x91\xba\x8a]M9\x06_\x9ez\xf48O\xfaTpU'), ('48.3%', 3, 'c70_canon_fwd:9..1_b10', b'\xff?\x10<\x8c-\x8a\xcd\xf12\x17\xc9hB \xfa>\xeby<\xe19\xdfb'), ('48.3%', 3, 'c70_4610_rev:8..0_b10', b'\xaf\xfa\xfb\xd5\x03\x11\xe0Ui\xf5\xfc3--\x18\xa7!3i\x9a%\xa5C\x80')]
+    Top 3 VIC en espejos:          [('-7.503', 'dbbi_rev:8..0:vic(2,5)', 'CORCCCO.TBOBOFD.ODCECCOBONDDBOOQBBCO'), ('-7.856', 'dbbi_fwd:8..0:vic(2,5)', 'ZOFOBOUDDOCGFUROCOCFUOCECHOCOOHUUCOU'), ('-7.902', 'c70_4610_rev:8..0:vic(2,5)', 'COCCCEBBOBOD.DECCOBNDBOQBBCUSRBUUOCU')]
+
+  [2.2] Rotaciones matriciales (`rot180`, `T[::-1]`, `[::-1].T`, `fliplr`, `flipud`) + `matrixsumlist`:
+    Top 4 matrixsumlist sobre dbbi rotado:
+      100.0% run=13 [dbbi(7x13):rot180:19:msl:sub            ] -> b'G@ZKFVdTUG?MX'
+      100.0% run=13 [dbbi(7x13):rot180:19:msl:xor            ] -> b'K@nUJZ|TuICUh'
+      100.0% run=13 [dbbi(7x13):rot180:19:msl_rev:sub        ] -> b'NROEJSdWQMJ;Q'
+      100.0% run=13 [dbbi(7x13):rot180:19:msl_rev:xor        ] -> b'RRsKNW|YqW^Gq'
+    Top 3 VIC sobre matrices rotadas:
+      QG= -7.744 [faed(30x19):rev_T:vic19         ] -> 'AAAUCCSRDOHRYCAOCBORCLRSDUDODOAUWSRPADADOBOTAOAGLP'
+      QG= -7.759 [faed(15x38):T_rev:vic19         ] -> 'COUCNODRRBCHBNSBABRURICCAIBRCAUODCOABAROODORADZAOR'
+      QG= -7.793 [faed(15x38):rev_T:vic19         ] -> 'AUCBDKAACOCHDDDA.RUDDBYAOEUCCCCAXUQDOCCCCROYCOBDDY'
+
+  [2.3] Diferencias adyacentes inversas y sumas acumuladas desde el final (cumsum[::-1]):
+    QG= -7.608 [dbbi:08:rev_cum:vic               ] -> 'KODROUHUFACARFBBUROBCROBOGGDU.MBDUHOULFCUCMCFRCSRD'
+    QG= -7.821 [dbbi_rev:08:fwd_cum:vic           ] -> 'JCABORPRBRAJBCRUBCACIAFCDUQRBJRFCFJUCFLUOVUDBFMEDO'
+    QG= -8.035 [faed_rev:08:rev_cum:vic           ] -> 'AOAUQAAZQDAARDBUSUSCODAUUFROHFAQBAHUQUICABCCCFQFBA'
+    QG= -8.038 [faed_rev:19:fwd_cum:vic           ] -> 'BUFARDOBIJBQABCQROAROAOCDAUVAQUIFAOFARBCUBFODORVFO'
+
+==============================================================================================
+=== [3] ACOPLAMIENTOS INVERSOS (`VIC149[::-1]`, `M91[::-1]`, `K91[::-1]`) Y CTs INVERTIDOS ===
+==============================================================================================
+  [3.1] VIC149[::-1] (len=149, tok(1,4)=92, uniq=23) | Scan 578 decodes (MC45_max=-7.804+/-0.235, max=-7.356):
+    vic32(VIC149_rev): QG=-8.231 -> 'ULJLGBTQDEFDUENGBVYAEHTNDYFLAVRUTTETDDYFLAVOBGNGLUTBWE'
+    tok[::-1](1,4):    QG=-7.980 -> 'UL?L?B??D?FDU???BH?A?V??D?FLAHRU????DD?FLAHOB???LU?B??'
+    Top QG= -7.011 (z=+3.38) [VIC149_mir9:VIC28(7,9)          ] -> 'ADACDFORAKFBIMACFABAKRBDUFDAUARAOADORARAOAIL' words=[]
+    Top QG= -7.133 (z=+2.86) [VIC149_mir10_rev:VIC28(1,5)     ] -> 'RAADWAABOAODCCARFCRARACABODAALARADAOACCA.AAN' words=[]
+    Top QG= -7.142 (z=+2.82) [VIC149_mir10_rev:VIC28(1,8)     ] -> 'WAODAAABRAROCCAMCWWCABROAALAWOARACCA.AANAUWR' words=[]
+    Top QG= -7.189 (z=+2.62) [VIC149_mir10_rev:VIC28(1,6)     ] -> 'RAAJAAABOAO.CARFCRARACABOWALARAWOACCA.AANAUR' words=[]
+  [3.2] Couplings 91/570 invertidos (max match=7/91 en dbbi<->M91 | MC91=-8.751+/-0.171, max=-8.238):
+    QG= -8.347 (z=+2.37) [dbbi_rev(19):rev26:K91sha       ] -> 'tcioxiknxwyojvcrkirlangdarlccqbwvevowbcnyuqp' words=[]
+    QG= -8.417 (z=+1.95) [dbbi(08):sub26:K91_rev          ] -> 'odsfdymtkknynrsertkxoammebnoleentnzautdrwkjv' words=[]
+    QG= -8.444 (z=+1.80) [dbbi_rev(08):sub26:M91          ] -> 'emcwoaximgvizbdlmznzagnbeoscdjpgtvsdhctnxdel' words=[]
+    QG= -8.453 (z=+1.75) [dbbi(08):sub26:K91sha_rev       ] -> 'odsfdymtkknynrsertkxoammebnoleentnabvtdrwkjv' words=[]
+    Byte 100.0% run=91 [dbbi:xor_08:M91             ] -> b'jobir`xhwo`jgfmsobv`gcsimurlctsmw`ralb}rebin'
+    Byte 100.0% run=91 [dbbi:sub_08:M91             ] -> b'fmbYr`xhsk`j[f]mobn`_cmgemnd_lqeu`nad^ur[^gn'
+    Byte 100.0% run=91 [dbbi:xor_08:M91_rev         ] -> b'fwhdnqrclwg`cdfhsmexa`sejg`hglsauucfciegkfmn'
+
+  [3.3] Estructura Base64 / Bytes / Bloques de CTs y Variantes Invertidas (`H2+H1`, `blk_rev`, `byte_rev`):
+    ct_salphaseion.txt  : len=  96B ( 5 blks, rep=0, ent=5.972) | salt=3ab585348552415d | b64_rev_dec=True (Salted=False)
+    ct_p32_trailing.txt : len=  96B ( 5 blks, rep=0, ent=5.928) | salt=b45a5e3d827593ca | b64_rev_dec=True (Salted=False)
+    ct_cosmic.txt       : len=1344B (83 blks, rep=0, ent=7.864) | salt=2d3f6fe06dc950e6 | b64_rev_dec=True (Salted=False)
+    Cruce salph vs p32t (ambos 128B b64 con 'z' en idx 63): H1_salph[:10]=U2FsdGVkX1 | H1_p32t[:10]=U2FsdGVkX1 | b64(H2+H1) == swap ok
+
+==============================================================================================
+=== [4] ORACULO CRIPTOGRAFICO (`gsmg_oracle.py`) + VARIANTES INVERTIDAS Y SECP256K1 ===
+==============================================================================================
+  Pool: str=1089 | bytes=114 | primary=325 | core_rev=480
+  Evaluando 3550 passphrases unicas en 3 CTs estandar + CTs invertidos (total=32100 evals)
+  Oraculo finalizado en 33.90s | AES Hits=0 | SECP256K1 Hits=0
+
+==============================================================================================
+EXP 592B FINALIZADO en 42.83s | Passphrases=3550 | Evals=32100 (33.90s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

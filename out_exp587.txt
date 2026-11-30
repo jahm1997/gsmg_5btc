@@ -1,0 +1,109 @@
+============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACION (/strict-compliance) ===
+============================================================================================
+  [CTRL 1 PASS] ct_phase2 racha=648 | ct_phase32 racha=447 (contiene VIC149 exacto) | ct_phase3 racha=4090
+  [CTRL 2 PASS] Bloque exacto de 15 lineas ejecutado: agda->'lastwordsbeforearchichoice', cfob->'thispassword', abba1->'matrixsumlist', abba2->'enter', p3_hint->'ourfirsthintisyourlastcommand', salph_ct==ct_salphaseion.txt (96B), VIC149->M91 (len=91, QG=-5.133)
+  [ABL 1 PASS] Mutacion abba2[0] rompe 'enter'->b'\xe5nter'; shuffle VIC149 cae QG -5.133 -> -7.741; Baseline aleatorio VIC (200x): L=91 mean=-8.057 max=-7.245 | L=570 mean=-8.052 max=-7.706
+
+============================================================================================
+=== [1] INSPECCION FORENSE EXACTA DE P3 Y P4 + CODIGO EXACTO DE 15 LINEAS ===
+============================================================================================
+  sopa_salphaseion_cruda.txt total=1075 chars | splits('z')=5:
+    - P0 (dbbi+abba1+faed)  : len=765 | alpha( 9)='abcdefghi'
+    - AGDA (P1)             : len= 63 | alpha(10)='abcdefghio'
+    - CFOB (P2)             : len= 29 | alpha( 9)='abcdfghio'
+    - P3                    : len= 98 | alpha(49)='+012346789BCDFGHJKNORSUVWXYZabcdefhiklmnorstuvwxy'
+      RAW P3: 'shabefourfirsthintisyourlastcommandU2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9'
+    - P4                    : len=116 | alpha(47)='+/0134568BEGHIJKMNOPQRSTUWXabdefhijklnopqstuvwx'
+      RAW P4: 'abbaabababbabbbaabbbabaaabbaabababbbaabaQvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJshabefanstoo'
+
+  Descomposicion verificada de P3 y P4 (y aclaracion sobre M91):
+    P3 (len=98): P3[0:6]='shabef' | P3[6:35]='ourfirsthintisyourlastcommand' (ASCII plano, sin cifrar) | P3[35:98]='U2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9' (H1[:-1], el char #64 es 'z' separador)
+    P4 (len=116): P4[0:40]=abba2 (a=0,b=1 -> 'enter') | P4[40:104]='QvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJ' (H2, 64B Base64) | P4[104:116]='shabefanstoo' (ASCII plano)
+    Union Base64: len(H1[:-1] + 'z' + H2) = 128 -> b64decode == ct_salphaseion.txt (96B: Salted__ + salt 3ab585348552415d + 80B CT)
+    ACLARACION FORENSE CRITICA: P4 en sopa_salphaseion_cruda.txt NO mide 91 chars (mide 116) y NO contiene M91.
+      'incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive' (91 chars)
+      proviene exclusivamente de ct_phase32.txt (linea 6: VIC149, 149 digitos) mediante Straddling Checkerboard VIC (FUBCDORA.LETHINGKYMVPS.JQZXW, escapes 1 y 4).
+
+  --- EXACTAS 15 LINEAS DE PYTHON (DECODER P0..P4 + M91) ---
+  01: P0, AGDA, CFOB, P3, P4 = RAW_SOUP.split("z")                       # lens: 765, 63, 29, 98, 116
+  02: trans = str.maketrans("abcdefghio", "1234567890")                   # a..i->1..9, o->0
+  03: agda_txt = bytes.fromhex(hex(int(AGDA.translate(trans)))[2:]).decode()  # -> lastwordsbeforearchichoice
+  04: cfob_txt = bytes.fromhex(hex(int(CFOB.translate(trans)))[2:]).decode()  # -> thispassword
+  05: abba_dec = lambda s: bytes(int(s.replace("a","0").replace("b","1")[j:j+8],2) for j in range(0,len(s),8)).decode()
+  06: abba1_txt, abba2_txt = abba_dec(P0[91:195]), abba_dec(P4[:40])      # -> matrixsumlist, enter
+  07: p3_tag, p3_hint, h1_63 = P3[:6], P3[6:35], P3[35:]                  # -> shabef, ourfirsthintisyourlastcommand, H1[:-1]
+  08: h2_64, p4_tag = P4[40:104], P4[104:]                                # -> H2 (64B B64), shabefanstoo (literal)
+  09: salph_ct = base64.b64decode(h1_63 + "z" + h2_64)                    # == ct_salphaseion.txt (96B OpenSSL)
+  10: # M91 NO esta en P4 (116B): se decodifica de VIC149 (149 digs en ct_phase32.txt) con tablero VIC:
+  11: vic = {'0':'F','2':'U','3':'B','5':'C','6':'D','7':'O','8':'R','9':'A',
+  12:        '10':'.','11':'L','12':'E','13':'T','14':'H','15':'I','16':'N','17':'G','18':'K','19':'Y',
+  13:        '40':'M','41':'V','42':'P','43':'S','44':'.','45':'J','46':'Q','47':'Z','48':'X','49':'W'}
+  14: i, m91 = 0, []
+  15: while i < len(VIC149): k = VIC149[i:i+2] if VIC149[i] in "14" else VIC149[i]; m91.append(vic[k]); i += len(k)
+
+============================================================================================
+=== [2] MECANISMOS DE P3/P4/M91 APLICADOS A dbbi (91) Y faed (570) + CRUCES ===
+============================================================================================
+
+  [2.1] Comparacion Estructural P0 vs P3+P4 vs VIC149 (M91):
+    P0=765 (dbbi=91, abba1=104, faed=570) | P3+z+P4=215 (shabef=6, hint=29, H1=64, abba2=40, H2=64, shabefanstoo=12)
+    Espejos de longitud: len(dbbi)=len(M91)=len(S91)=91 | len(H1[:-1])=len(agda)=len(tok63)=63 | len(cfob)=len(p3_hint)=29
+    Longitudes al codificar piezas con VIC Fase 3.2: {'VIC(ourfirsthint)': 45, 'VIC(fourfirsthint)': 46, 'VIC(lastwords)': 38, 'VIC(thispassword)': 20, 'VIC(matrixsumlist)': 23, 'VIC(enter)': 9, 'VIC(anstoo)': 9, 'VIC(S91_A)': 144}
+
+  [2.2] VIC Straddling Checkerboard (FUBCDORA.LETHINGKYMVPS.JQZXW) sobre dbbi y faed:
+    Total decodificaciones VIC evaluadas: 648 | Top 8 por Quadgram Score:
+      QG= -7.141 [dbbi_19:vic10(6,8)        ] -> 'DBBABESCBORBAVBOBOAPORROROBOBBROXOBXEUBHPONCDBBTCCRBEOORROCBODCA'
+      QG= -7.383 [dbbi_19_rev:vic10(5,8)    ] -> 'EUIERAROOBOBACDECGRIBOBRCCCOBBDCOOE.OBUBOXBKJRBBEGGREWEEUWBRECCP'
+      QG= -7.471 [dbbi_col19:vic10(2,9)     ] -> 'CGNDEJABDOKRACROVDOGREEIQDDUOBREEBEADNBDDBZCBCDBADARBDEAEVDDADOE'
+      QG= -7.507 [dbbi_19:vic10(6,9)        ] -> 'DBBPEACCBORBXUBOBOXBORROROBOBBROAAOBAAEUBHABONCDBBTCCRBEOORROCBO'
+      QG= -7.515 [dbbi_08:vic9(1,9)         ] -> 'UARTIFFEDNO?EEROEDDBDBEADBOOBIOC?TUOECCFUACFFFDTEBDDBFEUFRTTCDRD'
+      QG= -7.551 [dbbi_19_rev:vic9(2,9)     ] -> 'CACCCI.DDHGUBCLCOOCCHIUUUD.BUDDCNBDAHRRTRRCO.CTOCOOCNPTARYOCLURH'
+      QG= -7.556 [dbbi_08:vic9(1,3)         ] -> 'KNTIFFECND?EEODECCUCUEACUDDUIDB?T.EBBFKTFFFCTEUCCUFEYOTTBCOCEUU?'
+      QG= -7.563 [dbbi_19_rev:vic10(5,9)    ] -> 'EUIERZOOBOBSDECGRIBOBRCCCOBBDCOOEADOBUBOAABKAGBBEGGREAJBEUAPRECC'
+
+  [2.3] Running-Key (P3, P4, H1+H2, M91, S91, abba2, claves) sobre dbbi y faed:
+    Top 6 Running-Key mod 26:
+      QG= -8.098 [dbbi(08):add26:vic_alpha        ] -> 'ivcketshngulooorynzqwrxabclyhgessbriaomonrdnvqxmxabbkwedettcnkum'
+      QG= -8.324 [dbbi(19):add26:msl_digits       ] -> 'ngfumplqkpopsmvtffqgiusiorprqonogfsprrnjuuqnlorilnjjrnklmopmmslk'
+      QG= -8.378 [dbbi(08):rev26:vic_alpha        ] -> 'ctaucjqtjcsdcmydylroobjytqzqvyckqzfamaemzdtlvongjytrasybcjpyjysc'
+      QG= -8.396 [faed(19):add26:479484           ] -> 'nlrlsompqnojlloptoonnlonmoqorlomtqsiipqosqiqnmooprtkpiqsrpmpjluq'
+      QG= -8.409 [dbbi(19):sub26:lastwords        ] -> 'tckqgslflcyatlfikayudcuuddwfpmgrlzpeedrleipauuexuudcvdmjgsmalgyb'
+      QG= -8.474 [dbbi(08):sub26:abba2            ] -> 'daaibebgcbaefahhaadaehhbeffegdbdbafdhhdbhgebaafchadfebcbbebbcfbf'
+    Top 6 Running-Key mod 10/9 -> VIC:
+      QG= -7.315 [dbbi(19):sub9p1:fhint:vic25         ] -> 'CXCBBOB.BAROARCROLCDNRODCJNBCUBUDBBAEUSDROACDCPBBBDATBOAORRACO.D'
+      QG= -7.382 [win332:faed-dbbi_m10:vic14          ] -> 'ADTAFCRACABRARODBRANFCRAFUFUNCVBAFOA.BURBUXUFLTGU.MCUAADEUDCOBUJ'
+      QG= -7.399 [win62:dbbi-faed_m10:vic14           ] -> 'DBCDOODLOCFIRACTBARLFFU.RFBO.ALFOLCDATOUAHHRDIOFSKC.UKCPODROARHA'
+      QG= -7.412 [dbbi(08):sub9p1:thematrixhasyou:vic79] -> 'TRVZACDUQUBBBROUAOABRRBDRIRRBRADAOCTOUCOKAUABRCOUROBORARRUAUGRBR'
+      QG= -7.423 [dbbi(19):sub9p1:H12:vic14           ] -> 'ANCRADUCBWUBCABDUGUSSRRCDAOROBRAURAKOAUINBOUADRZIAASCUOORUOCAACU'
+      QG= -7.448 [dbbi(19):add10:msl_digits:vic14     ] -> 'FBUOAURBOUECARDUUBBCOCCHUS.TUCU.FDOOBFRHCRFDDMORAEAACROUBUBBFOHL'
+
+  [2.4] Proyecciones Binarias (mecanismo abba1/abba2: 8b, 7b, 6b-Base64) sobre dbbi y faed:
+    Top 6 lecturas binarias 7b/8b:
+      100.0% run=13 lo= 6 len=13 [dbbi:eq_b:inv:7b                  ] -> b'Jvuoi{W>>_^_='
+       92.3% run=12 lo= 6 len=13 [dbbi:primes:pos^salph:7b          ] -> b'\x1cg"X\\Y`:pq#}R'
+       92.3% run=11 lo= 9 len=13 [dbbi:gt4:inv^abba2:7b             ] -> b'GbTV=Mp)g9C\x06m'
+       92.3% run= 9 lo= 7 len=13 [dbbi:par%2:pos^abba1:7b           ] -> b'>n{\x08zm`W$D{Av'
+       92.3% run= 9 lo= 7 len=13 [dbbi:par08%2:inv^abba1:7b         ] -> b'>n{\x08zm`W$D{Av'
+       92.3% run= 9 lo= 7 len=13 [dbbi:in_gi:pos^abba1:7b           ] -> b'>Zn\x01R%ps8]/AK'
+
+  [2.5] Cruces Byte/XOR/Base64 (P0 vs P3+P4, dbbi vs P4/H12/CT, faed vs P3+P4/dbbi):
+    Cruces byte evaluados: 66 | Top 6:
+       61.5% run=12 lo=13 len= 91 [dbbi_raw vs H12[:91]:xor        ] -> b"1P$\x1a\x06!4\x03;RZS\x13;<X\t4/ =1=\x0c'2(R$UI=V)22\x06?\x0e!\x1e\x07<1"
+       61.4% run=19 lo=81 len=570 [faed_raw vs H12*:xor            ] -> b'3S#\x17\x03 3\x0e<W[T\x1087X\x001-!9<6\x08\'1+P%TL:S"26\x0f2\x0f$\x11\x06;5'
+       60.1% run=23 lo=104 len=765 [P0_raw vs H12*:xor              ] -> b"1P$\x1a\x06!4\x03;RZS\x13;<X\t4/ =1=\x0c'2(R$UI=V)22\x06?\x0e!\x1e\x07<1"
+       46.2% run=19 lo=10 len= 91 [dbbi_raw vs P3[:91]:xor         ] -> b'\x17\n\x03\x0b\x07\x00\r\x1d\x11\x05\x0b\x17\x14\x16\x01\x01\x0f\x16\x0c\x11\x1c\x06\x1d\x10\t\x06\x14\x11\x04\n\x0f\x08\x03\x0c\x030Z.\x16\x06/>\r:'
+       43.7% run=23 lo=50 len=570 [faed_raw vs P3*:xor             ] -> b'\x15\t\x04\x06\x02\x01\n\x10\x16\x00\n\x10\x17\x15\n\x01\x06\x13\x0e\x10\x18\x0b\x16\x14\t\x05\x17\x13\x05\x0b\n\x0f\x06\x07\x034S#\x17\x03 ?\n>'
+       37.5% run= 3 lo=17 len= 80 [salph_ct vs dbbi[:80]:sub       ] -> b"\x11\xc5\xa3\xdaY\xa5\xed/}B\xb48\x02\xa0U\x1e\xf1cO\xe1z\x9a\x04\xb7\x00\xe0\x12\x96vH}\x0e\xe0\x93\x8dRc\x8f'\x8e\x10:\xe4\n"
+
+============================================================================================
+=== [3] VERIFICACION CRIPTOGRAFICA EN ORACULO AES (gsmg_oracle.py) Y SECP256K1 ===
+============================================================================================
+  Strings unicos: 2170 | Bytes unicos: 104 | Primary: 24
+  Passphrases unicas en oraculo: 3968
+  Evaluaciones AES totales: 23808 (3 CTs x 2 KDFs sha256/md5)
+  Oraculo completado en 24.72s | AES Hits=0 | SECP256K1 Hits=0
+
+============================================================================================
+EXP 587 FINALIZADO en 40.82s | Passphrases=3968 | Evals=23808 (24.72s) | AES_Hits=0 | SECP_Hits=0
+============================================================================================

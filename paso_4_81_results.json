@@ -1,0 +1,16 @@
+{
+  "paso": "4.81",
+  "descripcion": "Partici\u00f3n yang_int_74 (74=17+57=17+17+40), Suma 3888 y Bloques de 32B/64B",
+  "total_candidatos_base": 835,
+  "total_evaluaciones_openssl": 25050,
+  "total_evaluaciones_secp": 1494,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 1.36
+}

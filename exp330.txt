@@ -1,0 +1,14 @@
+==============================================================================
+IDEA 3 · PBKDF2 CONTRA EL ESPACIO COMPLETO
+==============================================================================
+  candidatos : 380
+  iteraciones: [10000, 1000, 100000, 1]
+  hashes     : ['sha256', 'sha1', 'sha512']
+  candados   : 4 (incluye el control PBKDF2)
+  total      : 18,240 descifrados
+
+  descifrados      : 18,240
+  padding-ok       : 76  (esperados por azar: 71.5)
+  control PBKDF2   : APARECE ✓ (el barrido es válido)
+  ACIERTOS reales  : 0
+    (ninguno)

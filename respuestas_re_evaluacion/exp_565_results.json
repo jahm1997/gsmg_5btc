@@ -1,0 +1,11 @@
+{
+  "exp_id": 565,
+  "script": "test_exp565_dbbi_88octal_40320_and_del127_42_44.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

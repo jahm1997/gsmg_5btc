@@ -1,0 +1,77 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACIONES (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447
+  [CTRL 2 PASS] Sopa 1075B + H1+H2==ct_salphaseion | Genesis_MSL=31d ok | clean70(70)+faed(570)=640 (64x10) | dbbi tok63=63 (19 unicos), 19 diags <-> faed 19x30
+  [ABL 1 PASS] shabef falsable (4/4) & sensibilidad 1-char ok | MC 200x: 64_QG=-8.906(max=-8.112), 64_ent=4.522, 32_QG=-8.891(max=-7.885), 19p_QG=-8.908(max=-7.748), 19d_QG=-8.839(max=-7.073)
+
+==============================================================================================
+=== [1] PARTE A: MATRIZ APILADA M_64x10 (clean70 [7x10] + faed [57x10] = 640) & SUBFORMAS ===
+==============================================================================================
+  [M64x10 c4610+faed (1..9)]
+    rsum_64[:16]=[49, 59, 56, 54, 42, 47, 50, 50, 45, 44, 50, 54, 54, 57, 50, 44] ... csum_10=[326, 342, 378, 323, 329, 347, 349, 351, 349, 342] (tot=3436)
+    hex64(rsum%16) = 1b86af22dc26692cfcb4bbaefdd38b88da311d51e15efc9da03ad31264cc3591
+    az64(rsum%26)  = xhecqvyytsyccfysvsrahhqkvttzexeejgzxnjrnuxbklifjqmzgjznymaiizbpn
+    d10(rsum%10)   = 9964270054044704743299227551656618195195693230712418115082001315
+    dir64_bytes    = b'1;86*/22-,26692,/,+4;;*>/--38K88=:31A=EA.15>?<9=*@3:=3A2&4<<35)A'
+    M32x20 rsum_32 = b'lnYdYho^[_vh\\`\x83pwd~\x86_s{vjmpsZxhj'
+  [M64x10 c4610+faed (0..8)]
+    rsum_64[:16]=[39, 49, 46, 44, 32, 37, 40, 40, 35, 34, 40, 44, 44, 47, 40, 34] ... csum_10=[262, 278, 314, 259, 265, 283, 285, 287, 285, 278] (tot=2796)
+    hex64(rsum%16) = 71ec0588328ccf82521a11045339e1ee309773b747b452f306903978ca229bf7
+    az64(rsum%26)  = nxusgloojiossvoilihqxxgaljjpunuuzwpndzhdknrabyvzgcpwzpdocqyyprfd
+    d10(rsum%10)   = 9964270054044704743299227551656618195195693230712418115082001315
+    dir64_bytes    = b'\'1., %((#"(,,/("%"!*11 4%##).A..30)\'73;7$\'+452/3 6)03)7(\x1c*22)+\x1f7'
+    M32x20 rsum_32 = b'XZEPET[JGKbTHLo\\cPjrK_gbVY\\_FdTV'
+
+  [Resumen Parte A] Salidas unicas msl_items=4011
+  Top 6 Quadgrams (mod26) [MC64 mean=-8.906 max=-8.112 | MC32 mean=-8.891 max=-7.885]:
+    QG= -7.395 (z=+6.03) len=80 [c4610:fc:80x8:F:mod2:rsum:az1         ] -> 'dfeeefhefeccededeefeededfddedfeedfffgeefdfechefc'
+    QG= -7.399 (z=+6.02) len=80 [canon:fc:80x8:F:mod2:rsum:az1         ] -> 'dfeeefhefeccededeefeededfddedfeedfffgeefdfechefc'
+    QG= -7.502 (z=+5.60) len=80 [c4610:cf:80x8:F:mod2:rsum:az1         ] -> 'ccededeefeededfddedfeedfffgeefdfechefcdfdddcfeff'
+    QG= -7.535 (z=+5.47) len=80 [canon:cf:80x8:F:mod2:rsum:az1         ] -> 'ccededeefeededfddedfeedfffgeefdfechefcdfdddcfeff'
+    QG= -7.646 (z=+3.41) len=20 [c4610:cf:32x20:F:primes:csum:az0      ] -> 'vrtpotspwrpmkrsporpl'
+    QG= -7.658 (z=+3.38) len=20 [canon:cf:32x20:F:primes:csum:az0      ] -> 'vqspotspwrpmkrsporpl'
+  Top 5 Menor Entropia Shannon (>=32B, MC64_ent=4.522+/-0.121):
+    ent=2.282 ascii=  0.0% run= 0 len=80 [c4610:cf:80x8:F:mod2:rsum:dirB        ] -> b'\x03\x03\x05\x04\x05\x04\x05\x05\x06\x05\x05\x04\x05\x04\x06\x04\x04\x05\x04\x06\x05\x05\x04\x06\x06\x06\x07\x05\x05\x06\x04\x06\x05\x03\x08\x05'
+    ent=2.282 ascii=  0.0% run= 0 len=80 [c4610:fc:80x8:F:mod2:rsum:dirB        ] -> b'\x04\x06\x05\x05\x05\x06\x08\x05\x06\x05\x03\x03\x05\x04\x05\x04\x05\x05\x06\x05\x05\x04\x05\x04\x06\x04\x04\x05\x04\x06\x05\x05\x04\x06\x06\x06'
+    ent=2.316 ascii=  0.0% run= 0 len=80 [canon:cf:80x8:F:mod2:rsum:dirB        ] -> b'\x03\x03\x05\x04\x05\x04\x05\x05\x06\x05\x05\x04\x05\x04\x06\x04\x04\x05\x04\x06\x05\x05\x04\x06\x06\x06\x07\x05\x05\x06\x04\x06\x05\x03\x08\x05'
+    ent=2.316 ascii=  0.0% run= 0 len=80 [canon:fc:80x8:F:mod2:rsum:dirB        ] -> b'\x04\x06\x05\x05\x05\x06\x08\x05\x06\x05\x03\x03\x05\x04\x05\x04\x05\x05\x06\x05\x05\x04\x05\x04\x06\x04\x04\x05\x04\x06\x05\x05\x04\x06\x06\x06'
+    ent=2.416 ascii=  0.0% run= 0 len=80 [canon:cf:80x8:C:mod2:rsum:dirB        ] -> b'\x03\x06\x07\x04\x02\x04\x06\x03\x07\x05\x03\x05\x04\x07\x06\x05\x05\x05\x05\x07\x05\x07\x04\x05\x05\x05\x04\x07\x04\x06\x06\x05\x06\x07\x06\x06'
+  Top XOR 80B vs CT:  50.0% run= 6 ent=6.028 [canon:cf:80x8:C:primes:col:inv^p32t80] -> b'\x87\xac&%?l\x1b6\xc8>\x05\x94\xd6\xa4\xa1rpb\x82\xa0\x03V.\xd6\xac4K\x04\xe7\xbcG\x8a'
+
+==============================================================================================
+=== [2] PARTE B: ACOPLAMIENTO DIMENSION 19 (dbbi 19 diags/tokens x faed 19x30 & 30x19) ===
+==============================================================================================
+  diag_19 (7x13, 1..9)      : [2, 11, 17, 19, 35, 29, 33, 30, 19, 30, 22, 32, 31, 36, 26, 19, 12, 12, 7]
+  anti_19 (7x13, 1..9)      : [5, 8, 5, 26, 20, 33, 38, 28, 38, 34, 26, 32, 26, 29, 24, 24, 18, 4, 4]
+  FAED_19x30 rsum_19 (1..9) : [139, 158, 151, 134, 170, 151, 141, 187, 175, 165, 195, 148, 185, 160, 173, 177, 140, 171, 159]
+  rsum_19 - diag_19         : [137, 147, 134, 115, 135, 122, 108, 157, 156, 135, 173, 116, 154, 124, 147, 158, 128, 159, 152]
+  diag_19 @ FAED_19x30[:10] : [2437, 2130, 2752, 2334, 2137, 1783, 2163, 2397, 2190, 2288] (len=30)
+  tok19_freq_first          : [4, 2, 4, 5, 1, 7, 9, 7, 1, 6, 2, 2, 3, 1, 1, 5, 1, 1, 1]
+
+  [Resumen Parte B] Total acumulado msl_items=8520
+  Top 6 Quadgrams en Dim 19 [MC_prod30 max=-7.748 | MC_diff19 max=-7.073]:
+    QG= -6.952 (z=+3.95) len=19 [Fc19(primes)_rsub_0..8:anti7x13:az1     ] -> 'rtmeakreplelbjdgall'
+    QG= -6.978 (z=+3.89) len=19 [Fr19(1..9)_add_0..8:diag13x7:az1        ] -> 'jkbsyonktoppaviluud'
+    QG= -7.028 (z=+3.79) len=19 [Fr19(1..9)_xor_tok19_sum19_first:az0    ] -> 'nycmesigirmwinebnht'
+    QG= -7.041 (z=+3.76) len=19 [Fr19(mod2)_rsub_1..9:anti7x13:az1       ] -> 'pljfblogsqiniggedio'
+    QG= -7.048 (z=+3.75) len=19 [Fc19(0..8)_rsub_tok19_freq_desc:az1     ] -> 'ghojuyanoommassllka'
+    QG= -7.094 (z=+3.65) len=19 [Fr19(1..9)_xor_0..8:diag13x7:az1        ] -> 'hungeanyxcnjevideqb'
+  Top 6 Salidas Byte/ASCII en Dim 19:
+    ascii=100.0% run=19 ent=3.682 len=19 [Fc19(1..9)_rsub_tok19_sum19_first:dirB  ] -> b'beqlz]dq]ul]gae=Trj'
+    ascii=100.0% run=19 ent=3.722 len=19 [Fc19(1..9)_rsub_tok19_freq_first:dirB   ] -> b'bcliqafqSsmScYY<Rka'
+    ascii=100.0% run=19 ent=3.787 len=19 [Fc19(1..9)_rsub_tok19_freq_desc:dirB    ] -> b'ghoju_anUomSaYY8Rka'
+    ascii=100.0% run=19 ent=4.037 len=19 [Fc19(1..9)_rsub_tok19_sum19_sorted:dirB ] -> b'_dlkxcguUqrYjde=Xri'
+    ascii=100.0% run=19 ent=4.143 len=19 [Fc19(1..9)_rsub_tok19_freq_sorted:dirB  ] -> b'`bjmu[^kYqnRaZY<Xpd'
+    ascii= 94.7% run=15 ent=4.037 len=19 [Fr19(1..9)_rsub_tok19_freq_sorted:dirB  ] -> b'wck\x83[jtFX_@mHbTT{[e'
+
+==============================================================================================
+=== [3] PARTE C: ENSAMBLAJE DE SOPA COMPLETA (`shabef`/`shabefanstoo`) + ORACULO AES ===
+==============================================================================================
+  Salidas matrixsumlist unicas: 8520 (nucleo extendido=1412)
+  Passphrases unicas en oraculo: 79360 -> 476160 evals AES (3 CTs x 2 KDFs)
+  Oraculo finalizado en 725.34s | AES_Hits=0 | SECP256K1_Hits=0
+
+==============================================================================================
+EXP 590C FINALIZADO en 786.61s | MSL_Items=8520 | Passphrases=79360 | Evals=476160 (725.34s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

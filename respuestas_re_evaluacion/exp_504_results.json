@@ -1,0 +1,11 @@
+{
+  "exp_id": 504,
+  "script": "experimento_504_exp504_desfase_delta_dbbi_m91",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

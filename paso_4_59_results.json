@@ -1,0 +1,16 @@
+{
+  "paso": "4.59",
+  "descripcion": "Criptoan\u00e1lisis de la Arquitectura de Desempaquetado Completo de los 6 Bloques de la Sopa y Ensamblaje Terminal",
+  "total_candidatos_base": 5800,
+  "total_evaluaciones_openssl": 58000,
+  "total_evaluaciones_secp": 11600,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 16.51
+}

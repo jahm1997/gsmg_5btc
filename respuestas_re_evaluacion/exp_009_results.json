@@ -1,0 +1,10 @@
+{
+  "exp_id": 9,
+  "script_original": "experimento_9_primos24_morse.py",
+  "total_candidatos": 1823,
+  "total_evaluaciones": 32814,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

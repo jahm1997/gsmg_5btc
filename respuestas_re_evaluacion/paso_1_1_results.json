@@ -1,0 +1,128 @@
+{
+  "paso": "1.1",
+  "descripcion": "Mapeo Hexadecimal y Base-16 de tail_64 a Claves Secp256k1",
+  "total_candidatos_probados": 17,
+  "hits_encontrados": 0,
+  "hits_detalle": [],
+  "evaluaciones": [
+    {
+      "variante": "nibbles_mod16_be",
+      "k_hex": "72fa661d07369634dd5cf01305f007c98b9146413d78342a4e1720c539b03260",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "nibbles_mod16_le",
+      "k_hex": "27af66d170636943ddc50f31500f709cb8196414d38743a2e471025c930b2306",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "nibbles_mod16_rev_be",
+      "k_hex": "06230b935c0271e4a24387d3146419b89c700f50310fc5dd43696370d166af27",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "nibbles_mod16_rev_le",
+      "k_hex": "6032b039c520174e2a34783d4146918bc907f00513f05cdd349636071d66fa72",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "nibbles_1_16_be",
+      "k_hex": "830b772e1847a745ee6d0124160118da9ca257524e89453b5f2831d64ac14371",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "nibbles_1_16_le",
+      "k_hex": "38b077e281747a54eed61042611081adc92a7525e49854b3f582136da41c3417",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "base26_0_bigint",
+      "k_hex": "c358620258cedb15428978deb11d96dbf4989a68f04260fa2a46c221fe5b3436",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "base26_1_bigint",
+      "k_hex": "bb82291c6091a689e8eb040a61d73442ce4391ca5dfd72ff423f03f434130360",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "base26_rev_bigint",
+      "k_hex": "ccd45211ba7425e299bcc339767c003c09cc1ebd0b066acd3810f093469155c5",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "hex_str_mod16",
+      "k_hex": "72fa661d07369634dd5cf01305f007c98b9146413d78342a4e1720c539b03260",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_ascii_upper",
+      "k_hex": "365d94b8d48fb8587cb3ad583f1b7f394ff2b28552ef098d023f6edec29a3ca2",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_ascii_lower",
+      "k_hex": "11236bd783be6dfaee194d3ac548ea7bff1d58cf401ce30ad1d6a269135a9c31",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_ascii_rev",
+      "k_hex": "6a471668acb804ce4e0d0cb784cf92d44c68559d6ca5c51a862b593675007c85",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_youwon_tail",
+      "k_hex": "ea734cbce5f5511d9ebdbc4e53d2ccde3c07f931fc0b925e0345db36103b3cc5",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_youwon_tail_lower",
+      "k_hex": "f3baf4c5d56d9d2a871d9808c952186b63424bf13dda09b3a8721a41d0c7a60e",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_diff91_upper",
+      "k_hex": "f17857308a886531637b33c9ddb92952206c286519412278ba9f836ffc69336e",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    },
+    {
+      "variante": "sha256_diff91_lower",
+      "k_hex": "6fed83870376879f19f89dd3e3323cde06ca55cb769d6f4f7264bc21110c99a3",
+      "in_secp_range": true,
+      "hit": false,
+      "address_matched": null
+    }
+  ]
+}

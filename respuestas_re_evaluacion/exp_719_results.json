@@ -1,0 +1,11 @@
+{
+  "exp_id": 719,
+  "script": "test_exp719_yinyang_duality_and_final_cosmic_combine.py",
+  "total_candidatos": 6,
+  "total_evaluaciones": 36,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

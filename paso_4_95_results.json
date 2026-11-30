@@ -1,0 +1,25 @@
+{
+  "paso": "4.95",
+  "descripcion": "Plegado Diagonal 91-24=67, Potencia Binaria 3072=48*64B, Numero Perfecto 496=16*31 y Antidiagonal 288=9*32B",
+  "total_candidatos_base": 762,
+  "total_evaluaciones_openssl": 8898,
+  "total_evaluaciones_secp": 960,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "puntos_antidiagonales_6": [
+    15,
+    23,
+    38,
+    57,
+    72,
+    83
+  ],
+  "suma_antidiagonal_6": 288,
+  "tiempo_segundos": 2.77
+}

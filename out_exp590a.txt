@@ -1,0 +1,84 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACIONES (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447 -> VIC149 (149d) extraido -> T_91 (91 tokens) == M91 (QG=-5.133)
+  [CTRL 2 PASS] Sopa 1075B ok | dbbi(91) & faed(570) sin 'o'(0) | T_91 filas: R0=33, R1=49, R4=9 | VIC_28=28, VIC_26=26
+  [ABL 1 PASS] Mutacion VIC149[0]: len=92!=91 | Shuffle VIC149 QG=-5.133->-8.136
+  [ABL 2 PASS] MC 200x: A_col: -8.464+/-0.264 (max=-7.716) | B_28: -8.737+/-0.221 (max=-8.040) | B_26: -8.797+/-0.198 (max=-8.293) | C_91: -8.246+/-0.291 (max=-7.318) | C_570: -8.284+/-0.114 (max=-7.970) | C_c4: -7.814+/-0.098 (max=-7.537)
+
+==============================================================================================
+=== [1] PARTE A: DESPLAZAMIENTO DE COLUMNA Z_10 / Z_8 SOBRE T_91 (VIC149) ===
+==============================================================================================
+  Variantes Parte A evaluadas: 162 | MC A_col: mean=-8.464+/-0.264, max=-7.716
+    QG= -7.923 (z=+2.04) [A1b_nodot_26:sub:dbbi_08                ] w=[] -> 'EIBAPNKRAXREUNTIOBBRAYITLZNYIXOLMRNGLHIPCHIDNNGBNRNCBHUULGLYDG'
+    QG= -7.966 (z=+1.88) [A1b_nodot_26:add:dbbi_19_rev            ] w=[] -> 'LKDDWGEDBXOTUHHTFACURHLELWILHMUKJOIHTINMAHYUTYHALAYBDIDAYIIGFY'
+    QG= -7.973 (z=+1.86) [A2_esc_c2:add:dbbi_col08_rev            ] w=[] -> 'YLD.ZKIRBJBTBLELRDCFDEI.EZ.NNJFKZOINEHH.OYERKKHRICTCA.FR.GHTAI'
+    QG= -7.992 (z=+1.78) [A2_esc_dnext:add:dbbi_col08_rev         ] w=[] -> 'YLD.ZKIRBJBTBLELRDCFDEI.EZ.NNJFKZOINEHH.OYERKKHRICTCA.FR.GHTAI'
+    QG= -8.006 (z=+1.73) [A3_carry_rowwrap:sub:dbbi_col19_rev     ] w=[] -> '..BBKCECFHWRWELSCBFOBT.OOKCLOKCLHF.OTATVXPACTILCEUR.RLNZBRL.DE'
+    QG= -8.010 (z=+1.72) [A2_esc_skip:add:dbbi_col08_rev          ] w=[] -> 'YLDCZKIRBJBTBLELRDCFDEI.EZ.NNJFKZOINEHH.OYERKKHRICTCA.FR.GHTAI'
+    QG= -8.038 (z=+1.61) [A1_row0_mod8:add:dbbi_col08_rev         ] w=[] -> 'YLDDZKIRBJCTCLELRDOFDEI.EZ.NNJFKZAINEHH.RYERKKHRIOTOA.FA.GHTAI'
+    QG= -8.039 (z=+1.61) [A2_esc_keepcol:add:dbbi_col08_rev       ] w=[] -> 'YLDWZKIRBJBTBLELRDCFDEI.EZ.NNJFKZOINEHH.OYERKKHRICTCA.FR.GHTAI'
+    QG= -8.039 (z=+1.61) [A2_esc_used:add:dbbi_col08_rev          ] w=[] -> 'YLDJZKIRBJBTBLELRDCFDEI.EZ.NNJFKZOINEHH.OYERKKHRICTCA.FR.GHTAI'
+    QG= -8.056 (z=+1.54) [A3_carry_rowwrap:sub:dbbi_19_rev        ] w=[] -> '.HJWKOGFSTB.OL.SZIBOUTDO.KLR.ICEKBL.HATGX.BB.IECRYBXWRXXCLLODA'
+    QG= -8.146 (z=+1.20) [A1b_nodot_26:add:dbbi_col08_rev         ] w=[] -> 'YEDDXKNRBQCHCEEERDOFDTILTXLNNQFKXAINTHIJRYERKKHRIOTOALFALGHTAI'
+    QG= -8.180 (z=+1.07) [A2_esc_c2:sub:dbbi_19_rev               ] w=[] -> '.H..XGGFBSB.OL.H.LBOUTNG.XLK.JCEXBL.HYTZR.TB.IECKLTR.KRRILLGDY'
+
+==============================================================================================
+=== [2] PARTE B: DESPLAZAMIENTO CONJUNTO EN TABLA VIC (28 CELDAS / 26 LETRAS) ===
+==============================================================================================
+  28-celdas evaluadas: 84 | MC B_28: mean=-8.737+/-0.221, max=-8.040
+    QG= -7.946 (z=+3.57) [VIC28_row:sub28:tok63_dec19_cyc91   ] w=[] -> 'LP.LSAN..YWIEMUC.QWRAPHEOZCDDW.LTEODIRJGWARXKMEXGEOZXKRQCBDIAT'
+    QG= -8.039 (z=+3.15) [VIC28_row:sub28:dbbi_col19_rev      ] w=[] -> '..UUKCECWHBRBELBCUXOUT.OOKCLOKCLHX.OTATVZBACTILCEFR.RLWQURL.DE'
+    QG= -8.298 (z=+1.98) [VIC28_row:sub28:dbbi_col08_rev      ] w=[] -> 'LLBBYDTDFICACTECDBWRBHLRRYDERYDEIWLRH.HPXC.DHNEDTUAJAEFZBAELOT'
+    QG= -8.349 (z=+1.75) [VIC28_row:sub28:tok63_b9_cyc91      ] w=[] -> 'L..TJANE.VWIHPUCEQWTHZNGOBCDDUELTHODIRZGWARXMPGXPHOZXM.QCBDGHT'
+    QG= -8.357 (z=+1.72) [VIC28_row:sub28:dbbi_08_rev         ] w=[] -> 'LICCYRKWSHBLRELCCFBRUHORLYEALNDTYBELI.HKXLBBLNTDAFBWCAZXDEERO.'
+    QG= -8.481 (z=+1.16) [VIC28_col:sub28:tok63_dec19_cyc91   ] w=[] -> 'SKVWSLKRY.NDFKA.REJXNWSTEI.LFIXSXFLFGMVVULF.OKB.IFWADOQMWFMTKS'
+    QG= -8.486 (z=+1.13) [VIC28_row:add28:dbbi_col08_rev      ] w=[] -> 'YVDHZKJRBJTSTVEVRDI.DPIMPZMNNJ.KZGINPH..RYERKKHRIITOAM.AMGHTAI'
+    QG= -8.496 (z=+1.09) [VIC28_row:add28:dbbi_08_rev         ] w=[] -> 'YGCTZNMTLQHV.PTVARE.OPYMYZHYTX.GSHHTVH.XRTK.VKTRYNKUTSTRKHHNAK'
+  26-letras evaluadas: 228 | MC B_26: mean=-8.797+/-0.198, max=-8.293
+    QG= -8.093 (z=+3.56) [VIC26_brief:add26:tok63_dec19_63    ] w=[] -> 'YLIAQNPDTSKGRNPYDENICKLMSSYPYGRYFRGYVGIFONIINNNIIRNCYNDTMMKLLI'
+    QG= -8.189 (z=+3.07) [VIC26_exact:sub26:dbbi_08           ] w=[] -> 'EIBWPDKXWKREUNUCOBBRWACTLGDACKOLMRDOLBIPJBCDNNOBDRDJBHUULOLADO'
+    QG= -8.226 (z=+2.88) [VIC26_exact:add26:tok63_dec19_63    ] w=[] -> 'YEIAQIPDLSKGRNVVDTNICKHMSSVPKGRYFRYKVNIFOIHINNKIIRICYNDLYPMLEI'
+    QG= -8.244 (z=+2.79) [VIC26_brief:sub26:tok63_b9_63       ] w=[] -> 'TPSLSANTSYWIEMUFTQWATSLEDWFCDFTTEEBDIRQGWARXKMTXKEOZXKRQCWUNTE'
+    QG= -8.253 (z=+2.75) [VIC26_exact:sub26:dbbi_col19_rev    ] w=[] -> 'AAUUKBECWHBOBELUCUXOUTADDKBLDKCLHXADTRTVZURCTILCEFOSRLWQFOLADE'
+    QG= -8.313 (z=+2.45) [VIC26_brief:sub26:tok63_b9_cyc91    ] w=[] -> 'TPSLSANTSYWIEMUFTQWATSLEDWFCDFTTEEBDIRQGWARXKMTXKEOZXKRQCWUNTE'
+    QG= -8.314 (z=+2.44) [VIC26_brief:sub26:tok63_dec19_cyc91 ] w=[] -> 'TMSAVANRSGWITKUFRQWBCKAODSFCDXRTETBDIRSGWARXNKCXETOZXNDQCWUHCE'
+    QG= -8.342 (z=+2.30) [VIC26_brief:add26:tok63_b9_63       ] w=[] -> 'YAIOSNPBTVKGDHPYBENAXEAISKYPYIDYFDGYVGEFONIIHHTIADNCYHBTMMKADI'
+
+==============================================================================================
+=== [3] PARTE C: RE-TOKENIZACION Z_10 (RESTAURANDO '0') -> TABLERO VIC149 ===
+==============================================================================================
+  Evaluaciones Z_10->VIC: cortas(91/149)=675, largas(570/661)=850
+  Top 10 Cortas (MC C_91: mean=-8.246+/-0.291, max=-7.318):
+    QG= -7.303 (z=+3.24) [dbbi_col19:add10:enter:ord08m10(0=7)        ] w=[] -> 'RCDDBACTUUDMAUFORMUFABDFDDADCYDFRJBOFNADDNCACCOUADRLOOZCAN'
+    QG= -7.448 (z=+2.74) [dbbi_19:add10:MSL_DEC:rawdig(0=7)           ] w=[] -> 'FBUOAURBOUECARDUUBBCOCCHUS.TUCU.FDOOBFRHCRFDDMORAEAACROUBU'
+    QG= -7.463 (z=+2.69) [dbbi_19:add10:const_4(0=10)                 ] w=[] -> 'RDDBDFDUOODANBUCDADABUDALAYDADDYUUADUUFDCDFRUDAFFORDDFOOON'
+    QG= -7.463 (z=+2.69) [dbbi_19:sub10:const_6(0=10)                 ] w=[] -> 'RDDBDFDUOODANBUCDADABUDALAYDADDYUUADUUFDCDFRUDAFFORDDFOOON'
+    QG= -7.463 (z=+2.69) [dbbi_08:add10:const_5(0=10)                 ] w=[] -> 'RDDBDFDUOODANBUCDADABUDALAYDADDYUUADUUFDCDFRUDAFFORDDFOOON'
+    QG= -7.463 (z=+2.69) [dbbi_08:sub10:const_5(0=10)                 ] w=[] -> 'RDDBDFDUOODANBUCDADABUDALAYDADDYUUADUUFDCDFRUDAFFORDDFOOON'
+    QG= -7.536 (z=+2.44) [dbbi_19:rev10:const_1(0=3)                  ] w=[] -> 'OAAUACABRRADWUBFADADUBAD.DQADAAQBBDABBCAFACOBADCCROAACRRRW'
+    QG= -7.538 (z=+2.43) [dbbi_08:add10:M91:sha256_dec(0=8)           ] w=[] -> 'CDUBUADQDBAYBROCDBUSHOSFOCBUBFCORDLARD.AVDDBROBQFUNCXBACGR'
+    QG= -7.548 (z=+2.40) [dbbi_19:add10:K91_soup:sha256_dec(0=12)     ] w=[] -> 'DOX..CRPNOABMCFARAPUXFOCTFBYFDUDAOADARURANBDBRHOWODMODDACR'
+    QG= -7.561 (z=+2.36) [dbbi_19:rev10:K91_soup:ord08m10(0=9)        ] w=[] -> 'RRORDODUARDBUA.RFACRABUFOFABUFUDFFAFWOAFUBADURDCRUGOUBROPI'
+  Top 10 Largas (MC C_570: mean=-8.284+/-0.114, max=-7.970):
+    QG= -7.621 (z=+5.81) [faed_col30_19:rev10:const_4(0=49)           ] w=[] -> 'ROUKGOODFROOARRATUBOYBROAOFOODFRDBAODUCOCOAFDLOCDCODFCCUFB'
+    QG= -7.809 (z=+4.16) [faed_19:rev10:const_4(0=49)                 ] w=[] -> 'RBAFOOAAFREFBUDDOOTFKAFFORFOUOCOBBAFOOCBRBAGDOO.BCDADBDUBD'
+    QG= -7.809 (z=+4.16) [faed_08:rev10:const_3(0=49)                 ] w=[] -> 'RBAFOOAAFREFBUDDOOTFKAFFORFOUOCOBBAFOOCBRBAGDOO.BCDADBDUBD'
+    QG= -7.818 (z=+4.08) [faed_col10_19:rev10:const_4(0=49)           ] w=[] -> 'RTOOOUUUYRRRFGFOAUORDOADDUAFIRUGUROCFARARACRDCAOAEFBUFUCTR'
+    QG= -7.850 (z=+3.80) [S661_19:rev10:const_4(0=53)                 ] w=[] -> 'FUUCURUDLUAOUCDBUAUACDUAOOAOAUAUUOADDAUDDRUBURFDUARR.UURLG'
+    QG= -7.900 (z=+3.36) [faed_col30_19:rev10:shabefanstoo:ord08m10(0=39)] w=[] -> 'UFRRRUBDLFR.CCRFOUDROTD.ARDDLFRFDCQBNAUAFFZJONFCCCDBARAAZF'
+    QG= -7.902 (z=+3.34) [faed_08:add10:const_1(0=0)                  ] w=[] -> 'DIZOCCQBUVURROOBHBDC.ODZUOAOLCZOANIBOROOBVARCRKUKAOBCADOUD'
+    QG= -7.902 (z=+3.34) [faed_08:sub10:const_9(0=0)                  ] w=[] -> 'DIZOCCQBUVURROOBHBDC.ODZUOAOLCZOANIBOROOBVARCRKUKAOBCADOUD'
+    QG= -7.906 (z=+3.31) [faed_08:add10:VIC149:rawdig(0=39)           ] w=[] -> 'DCCAIROZBFFUCODOULFBOCDFTUEWAHCRFAABDJMAZOOGRORURAYACDONRU'
+    QG= -7.906 (z=+3.31) [faed_08:add10:M91:vic32(0=39)               ] w=[] -> 'DCCAIROZBFFUCODOULFBOCDFTUEWAHCRFAABDJMAZOOGRORURAYACDONRU'
+
+==============================================================================================
+=== [4] VERIFICACION CRIPTOGRAFICA EN ORACULO AES (gsmg_oracle.py) Y SECP256K1 ===
+==============================================================================================
+  Strings unicos: 886 | Primary: 150 | Passphrases unicas: 2915
+  Evaluaciones AES totales: 17490 (3 CTs x 2 KDFs sha256/md5)
+  Oraculo completado en 33.21s | AES Hits=0 | SECP256K1 Hits=0
+
+==============================================================================================
+EXP 590A FINALIZADO en 54.86s | Passphrases=2915 | Evals=17490 (33.21s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

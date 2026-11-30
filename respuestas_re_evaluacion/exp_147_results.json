@@ -1,0 +1,10 @@
+{
+  "exp_id": 147,
+  "script_original": "experimento_147_dbbi_hex_zeroed + p32_ajedrez",
+  "total_candidatos": 21,
+  "total_evaluaciones": 378,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

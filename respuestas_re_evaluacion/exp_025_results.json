@@ -1,0 +1,10 @@
+{
+  "exp_id": 25,
+  "script_original": "experimento_25_keyed_checkerboard_salph.py",
+  "total_candidatos": 800,
+  "total_evaluaciones": 14400,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

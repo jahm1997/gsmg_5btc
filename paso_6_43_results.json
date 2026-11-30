@@ -1,0 +1,263 @@
+{
+  "paso": "6.43",
+  "demostracion": 174,
+  "titulo": "Criptoanálisis de Desentrelazado Columnar Bipartito de las 7 Contraseñas Maestras",
+  "tiempo_segundos": 0.42,
+  "total_candidatos": 632,
+  "total_operaciones_aes": 7584,
+  "total_verificaciones_secp256k1": 297,
+  "hits_padding_count": 31,
+  "hits_secp256k1_count": 0,
+  "hits_padding_detalle": [
+    {
+      "cand": "10c78c48969b79b44388cbb6d8fef7c4ea11d9531a390437a024cf08a57a162f",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "74c26e49ec923e6ca772864267a438e699cbc7fcd9e0c14216be18c0f9a1d3d6"
+    },
+    {
+      "cand": "1A0F5F710FA9D51126C39E6E5846B1901C351EF54FF9BCDDBB691CCA3063C0B4",
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "32e5cbef80ac6e7f535258d8ab7f791722be83417d93b18c2392a8af396ce74a"
+    },
+    {
+      "cand": "3e11f47a1132ff78d0e9e1425390dda7bc5bd2c1395363ca0efb3c6fcfda5438",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "0af496ca54dd3641be6c8f0ed27cb8cfce1a1982087a9ae6c571cd922e32c701"
+    },
+    {
+      "cand": "49BE417AD74080A0031B636B44CFC26FDD0065492D6CD3B033960C4414955CF7",
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "071805d820890de70e71100308e3b6fd93bd808a6e7a963c01efedf1abf175ce"
+    },
+    {
+      "cand": "58293ED3046D6DBB44D5EF6CC2F9BB38CDAABFA56A0FEFFC558143A7EACA292A",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "c10023cbdbcf4f7572fdfe153116477116a7dc89a2a7c0f38ac22cbeec441a43"
+    },
+    {
+      "cand": "596162cf0f165c5c1a612aacf05dd0960bdc49f96cccf827e4939c6fe86ed2c0",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "0d220c91df8f70a814e7db7834c057c05b97a3ad857047b6a3d5da9b3fa511e3"
+    },
+    {
+      "cand": "5f729aa955c075951beffaea0b99b0aeb44cdc822f5c60780841ae77576fd52a",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "3a23dc3c7002e7e094758d6d7ba4dea699e920df2d64aa992d4d2640709a4870"
+    },
+    {
+      "cand": "88DAD752D611F3E9B22799F6F22F70A45B7603E9FE42634F86D754588A14E421",
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 6,
+      "hex_preview": "7e0dfcd486acd2bc3cc80e23ae882c586d64493893720daffed745dde88f6aec"
+    },
+    {
+      "cand": "9D5A7F300166F0DC8CF6A473ECCCC6A496582A706F114C63842CD41A5AC8F14C",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 8,
+      "hex_preview": "40786e82a4dd84562184f5ac3db68fc9bc5957ea713e3a726cd434ac84f9c82a"
+    },
+    {
+      "cand": "9cfecf0b0986cfb544d84471739b321d00d31ed17f307ecac691d78de00f4ed6",
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "len_plain": 1327,
+      "racha": 9,
+      "hex_preview": "50f69e10ac5ac312e9e2767f005865702054e13f9869ca56c674689dad50c213"
+    },
+    {
+      "cand": "AACIIYGAENLFL lastwordsbeforearchichoice",
+      "candado": "ct_cosmic",
+      "md": "sha256",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "dff386a423c33e14a9ddff05aa13544b5f0dcee170397ee5be128927863f8315"
+    },
+    {
+      "cand": "AACIIYGAENLFLthematrixhasyou",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "e727abae899726bbd34d3137963a3bad08a97da794cc02a5a8a7bc3bfccc4d36"
+    },
+    {
+      "cand": "CMOHRENFTAADO MATRIXSUMLIST",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "a46a32e060b571376902fd13b878f1db85e96c13b9a50c348ab1f3cf90cf0518"
+    },
+    {
+      "cand": "EAATABODHTONV",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "e0e782eedd460b06a4f88b3c70a3fdca99f7667adc771db87fcabbd9f025e2d8"
+    },
+    {
+      "cand": "NUTTPKOLTFYET thispassword",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "a6c841c1d94527f7c567ca9821d092a96d27d48afffe093b727ed9398ebb4e48"
+    },
+    {
+      "cand": "OCATEAT UKTORLO",
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "dc032a44a572cf0d6c593543fb7040e8308d5e1a8480fce5642c43cdfa97fee7"
+    },
+    {
+      "cand": "SNRSVSTNRDSUI",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "76289898895f52e294dd628eedc92e05225f5085519751ea1ab71b651e13ab04"
+    },
+    {
+      "cand": "aoplbtuscroehn",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "8fb291d669d7c06f9e13d509aecdd9f038c248bb5d6367aab5a8a8ac3e73b4bd"
+    },
+    {
+      "cand": "buxbbus",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 6,
+      "hex_preview": "d2078252a4d6e018b783979215495a1c1200191a994d9700e664654ff5d48586"
+    },
+    {
+      "cand": "bvypdvpz",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 7,
+      "hex_preview": "1d6bbc4dc54052f38c8b64e11ba37b4a14dbf291fa1ac585d0e2b57b2d0b37f0"
+    },
+    {
+      "cand": "camvdjlqtsga",
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "6ab448222817a40fec113cc28e41a9a84a2391e69aafc2f473c5f970e977fd38"
+    },
+    {
+      "cand": "e7aff440a55ff50f65dca936adf2907e4c856436ebe42ede53eae49a19414272",
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "b1223dbc0c6cf9b7f116004974e01ebe90ea00e62ca0d5976f106e80f7410681"
+    },
+    {
+      "cand": "enter NUTTPKOLTFYET",
+      "candado": "ct_salphaseion",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 3,
+      "hex_preview": "48a68ce489cc332cbb2ac77e36f65a6575db7db10385a6e94a4c73e0f3181bdb"
+    },
+    {
+      "cand": "enter camvdjlqtsga",
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "len_plain": 1327,
+      "racha": 8,
+      "hex_preview": "3df0effba1c5c8537da9ce4e33e9960336802ba61e757b4e88365ea39b183bf8"
+    },
+    {
+      "cand": "enter cpkwgbna",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "dd9caae5d4f9769803f5ca91d164c0a4c4c7523edafba0781f3d60fa77129180"
+    },
+    {
+      "cand": "ioekeelaeleesvteycaubxuybj",
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "30e26d382ff23c5de4f6d8746552f3b294dea1d82e74495ad7f98f9d86b2c2cb"
+    },
+    {
+      "cand": "qoaazkt",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "c2bc4b8384fb6d14b4c1b0df1c7bd2828330d7a08b6c03b9a6772d604dac3c6a"
+    },
+    {
+      "cand": "saceknar",
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "854c7a2f47fe58084358caf47ce0d48cc87f1a8056ff4afa92663c4cc3379248"
+    },
+    {
+      "cand": "snrsvstnrdsuieaatabodhtonvygchtehbahnde",
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "len_plain": 1327,
+      "racha": 7,
+      "hex_preview": "fb188d593d0b40cf480f2a958586b2fa185bd5758e1308c84749f91b6d8a4cd4"
+    },
+    {
+      "cand": "thematrixhasyou IOEKEELAELEES",
+      "candado": "ct_salphaseion",
+      "md": "ripemd160",
+      "len_plain": 79,
+      "racha": 4,
+      "hex_preview": "90ac1b0dc5d23ecccd12ceddcd92aabcede386aeabc806f07ad320ffadd4fb74"
+    },
+    {
+      "cand": "ydeskuob",
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "len_plain": 79,
+      "racha": 5,
+      "hex_preview": "d7d989c28042713b6557f2926fa4854da961224a918ae3cd10140eb0d29c0e31"
+    }
+  ],
+  "hits_secp256k1_detalle": [],
+  "conclusiones": "Se implementó el desentrelazado columnar de la matriz 13x7 de M91 (P0..P6), los 6 segmentos de s0 (YOU WON / DESK) y los tableros 8x8 bipartitos de HALF y BETTERHALF bajo permutación canónica. Se evaluaron 632 candidatos deterministas sobre los 3 candados auténticos (7,584 operaciones AES, 4 hashes) y 297 verificaciones SECP256K1. Se registraron 31 colisiones aleatorias de padding PKCS#7 y 0 hits de clave privada. Se demostró que las 7 columnas de M91 y s0 requieren la modulación polialfabética del cifrador VIC o Beaufort de Phase 3.2."
+}

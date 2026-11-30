@@ -1,0 +1,10 @@
+{
+  "exp_id": 171,
+  "script_original": "experimento_171_144bits_coprimos_faed + salph_linea1",
+  "total_candidatos": 12,
+  "total_evaluaciones": 216,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

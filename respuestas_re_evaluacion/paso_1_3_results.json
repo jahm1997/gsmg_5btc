@@ -1,0 +1,79 @@
+{
+  "paso": "1.3",
+  "descripcion": "Modulaci\u00f3n con DESK y Claves Contextuales (Vigen\u00e8re / Beaufort)",
+  "total_decodificaciones": 30,
+  "hits_secp": [],
+  "hits_aes": [],
+  "muestras_alta_coincidencia": [
+    {
+      "key": "FUBCDORALETHI",
+      "mode": "vigenere_sub",
+      "plaintext": "SIOITSKNPTKZBBJTLKHVPPXATXKGZVJVHLOXBPWMJMVVPNSZQVUPXGLTAVUQIONT",
+      "ic": 0.04613,
+      "words_found": []
+    },
+    {
+      "key": "FUBCDORALETHI",
+      "mode": "beaufort",
+      "plaintext": "ISMSHIQNLHQBZZRHPQTFLLDAHDQUBFRFTPMDZLEOROFFLNIBKFGLDUPHAFGKSMNH",
+      "ic": 0.04613,
+      "words_found": []
+    },
+    {
+      "key": "CAUSALITY",
+      "mode": "vigenere_add",
+      "plaintext": "ZCJCWRJGYZDABGOCGLXMJSBEIYNCAREJJTSZWWYJDYFRBGSEMOMFVYOVXBLBBLEC",
+      "ic": 0.04365,
+      "words_found": []
+    },
+    {
+      "key": "MATRIXSUMLIST",
+      "mode": "vigenere_sub",
+      "plaintext": "LCWTOJJTOMVOQUDBWFYUVOQLIMDAHGEMGRNQMELFDUGQGMYYJGJEQATEVMTWHHYI",
+      "ic": 0.04266,
+      "words_found": []
+    },
+    {
+      "key": "MATRIXSUMLIST",
+      "mode": "beaufort",
+      "plaintext": "PYEHMRRHMOFMKGXZEVCGFMKPSOXATUWOUJNKOWPVXGUKUOCCRURWKAHWFOHETTCS",
+      "ic": 0.04266,
+      "words_found": []
+    },
+    {
+      "key": "THEMATRIXHASYOU",
+      "mode": "vigenere_sub",
+      "plaintext": "EVLYWNKFDQDOLSJBGJJMWJTWTFXCMDTCUZZIDOHKDVZKJLLGIOIGUDFVLLXWALCO",
+      "ic": 0.04216,
+      "words_found": []
+    },
+    {
+      "key": "THEMATRIXHASYOU",
+      "mode": "beaufort",
+      "plaintext": "WFPCENQVXKXMPIRZURROERHEHVDYOXHYGBBSXMTQXFBQRPPUSMSUGXVFPPDEAPYM",
+      "ic": 0.04216,
+      "words_found": []
+    },
+    {
+      "key": "DESK",
+      "mode": "vigenere_sub",
+      "plaintext": "UYXATCJDXTLWGCLKKJDCMWJJXBXQXTUZVHHRRSMHAJFOAAAARKJNZWULAFTGQOOQ",
+      "ic": 0.04167,
+      "words_found": []
+    },
+    {
+      "key": "DESK",
+      "mode": "beaufort",
+      "plaintext": "GCDAHYRXDHPEUYPQQRXYOERRDZDKDHGBFTTJJIOTARVMAAAAJQRNBEGPAVHUKMMK",
+      "ic": 0.04167,
+      "words_found": []
+    },
+    {
+      "key": "VIC",
+      "mode": "vigenere_sub",
+      "plaintext": "CUNPOEGFYCVEOYBZFLAENFTRFXNFSVRBWQRZZOCWVLCQBJKIZGZCUYRNBODOYKEF",
+      "ic": 0.04167,
+      "words_found": []
+    }
+  ]
+}

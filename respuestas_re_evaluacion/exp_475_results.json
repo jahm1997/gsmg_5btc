@@ -1,0 +1,11 @@
+{
+  "exp_id": 475,
+  "script": "experimento_475_exp475_faed_dbbi_zero_out_g",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

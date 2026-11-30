@@ -1,0 +1,10 @@
+{
+  "exp_id": 101,
+  "script_original": "experimento_101_cuanto_vale_un_bit + xor_bits_abba1",
+  "total_candidatos": 3372,
+  "total_evaluaciones": 60696,
+  "hits_secp256k1": [],
+  "hits_texto_racha": [],
+  "padding_validos": [],
+  "anomalias": []
+}

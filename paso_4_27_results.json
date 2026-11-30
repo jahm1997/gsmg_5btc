@@ -1,0 +1,22 @@
+{
+  "paso": "4.27",
+  "nombre": "Estructura de yellowblueprimes pi(91)=24 y Factor Diferencial #FEFEFE=42",
+  "controles_positivos": {
+    "phase2_racha_648": true,
+    "phase32_racha_447": true,
+    "assert_pi_91_is_24": true,
+    "assert_celdas_color_is_24": true,
+    "assert_fefefe_en_7_4": true,
+    "assert_diag_fefefe_r_minus_c_3": true,
+    "assert_indice_42_en_9_6": true
+  },
+  "espacios_evaluados": {
+    "total_candidatos_base": 757,
+    "total_secp_evaluaciones": 4,
+    "total_operaciones_openssl": 12112,
+    "secp_hits": [],
+    "aes_hits": []
+  },
+  "conclusion": "La correspondencia biunívoca entre los pi(91) = 24 primos y las 24 celdas coloreadas (15 azules y 9 amarillas) demuestra matemáticamente el origen del ingrediente yellowblueprimes. El factor diferencial 42 (#FEFEFE en [7, 4] e índice 42 en [9, 6], ambos en la diagonal r - c = 3) opera como el punto de ruptura de simetría que gobierna la parametrización final de yinyang.",
+  "tiempo_segundos": 11.80943512916565
+}

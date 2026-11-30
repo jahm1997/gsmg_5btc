@@ -1,0 +1,364 @@
+{
+  "paso": "5.09",
+  "demostracion": 125,
+  "titulo": "La Cuadr\u00edcula G\u00e9nesis de 195 Caracteres (dbbi + abba1 = 91 + 104 = 195 = 14x14 - 1), el Ancla #FEFEFE en (7, 4) y la Intersecci\u00f3n Ortogonal",
+  "fecha": "2026-11-23 11:00:59",
+  "duracion_segundos": 1.018,
+  "compliance": {
+    "control_1_p2_causality": true,
+    "control_2_p32_jacquefresco": true,
+    "control_3_encastre_14x14_195": true,
+    "control_4_ancla_fefefe_102": true,
+    "control_5_sumas_marginales_101": true,
+    "control_6_candados_autenticos": true,
+    "rango_candidatos_valido": true,
+    "candidatos_generados": 765
+  },
+  "analisis_ortogonal": {
+    "len_dbbi": 91,
+    "len_abba1": 104,
+    "len_grid195": 195,
+    "ancla_fefefe": {
+      "fila": 7,
+      "columna": 4,
+      "indice_0based": 102,
+      "char_homologo_abba1": "a"
+    },
+    "celdas_color_dbbi": 11,
+    "celdas_color_abba1": 13,
+    "total_celdas_color": 24,
+    "blue_chars_15": "faeeffebbbabaab",
+    "yellow_chars_9": "bebfbbbaa",
+    "colored_chars_24": "fbaeeffebfebbbbbababaaab",
+    "row_sums_kb_101": [
+      6,
+      10,
+      8,
+      7,
+      6,
+      6,
+      5,
+      4,
+      9,
+      9,
+      7,
+      8,
+      7,
+      9
+    ],
+    "col_sums_kb_101": [
+      8,
+      10,
+      8,
+      10,
+      8,
+      7,
+      3,
+      6,
+      7,
+      5,
+      9,
+      6,
+      6,
+      8
+    ]
+  },
+  "estadisticas": {
+    "total_candidatos": 765,
+    "total_openssl_ops": 9180,
+    "total_secp256k1_checks": 1115,
+    "hits_openssl": [
+      {
+        "candado": "ct_salphaseion",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "01ed633353a3f4f7aeedad8debee1e71ab3515388cdace7586abd0eb72e52178",
+        "racha": 7,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "0b97507765560286981725ef6c4ea900ea2ef3435e395c72238a34dfbfd1e9a6",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "1b76ee88401ead0eb02a7516bc2e90ca7ab39ff0a25848f6ebd51e86b12da77c",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "1b98aa146c0a400fec4ca80fd2d874bef267e3c6b752718a4c56764c01695b07",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "2e9defc1e1a0dba205e6d7c79c64e23973b88183309ea066eff5b8a5d9583a9b",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "4242424243424241424142414142424242424342424142414241414242424242",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "516706f142a0ed8e230813f9add2ff7e334bc0219ecd2f029291c4495c07f8d8",
+        "racha": 9,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "6265686265676161626161626262656862656761616261616262626568626567",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha1",
+        "cand_len": 32,
+        "cand_hex": "6268656266626561616262616161626865626662656161626261616162686562",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "6469676662636262626162626262626865626662656161626261616162616261",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "6567686666656561626261626162656768666665656162626162616265676866",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "6ff20b28a2a3c0cb163d2c095aba0d7bbcbad3051d8a88f8dc3882c36ff7698b",
+        "racha": 2,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "md5",
+        "cand_len": 32,
+        "cand_hex": "7672747974797962767873796174617873727775626361777661617779757475",
+        "racha": 7,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "9159e3e929fe736d6fa3320384bf87fecb941ed892c01dc5dc01d6b3e2434880",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "ripemd160",
+        "cand_len": 32,
+        "cand_hex": "9cc802ad24b2d5bb805bf248e73b9cf94dd8dcc5f4c5a089c46e2b8f699a10d5",
+        "racha": 6,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "md5",
+        "cand_len": 32,
+        "cand_hex": "a703bc5da63fbad71bcdcdf176b1b4c3751d6b4a18e68be47a434ce0d3087126",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha256",
+        "cand_len": 32,
+        "cand_hex": "af961d1d703cb5fba2efe5a9081961d2ee774f137eca6251a275e967d40490cd",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "md5",
+        "cand_len": 32,
+        "cand_hex": "cadbac708c45c7af87dd41d7dadd64f982b5a56eb86f2a2c9d2ed33ef96791f7",
+        "racha": 7,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "md5",
+        "cand_len": 32,
+        "cand_hex": "e3f113ae3c43ae25c56268c802b8fe8a4ad5a2a236ba2f4fc4fc1c3c5aa24455",
+        "racha": 6,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "md5",
+        "cand_len": 32,
+        "cand_hex": "e7c5a75bc8227befba7dd3c9174f6b08d9486350917d7cf27ce69c64c3920d6f",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "3062616339336134356138386138323237393035313365626561626632373331...",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "3166336561623438383434396231373530376532316465373231643038373866...",
+        "racha": 8,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha1",
+        "cand_len": 64,
+        "cand_hex": "3238663162303536663133353234653434666232383065376234353437383961...",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "ripemd160",
+        "cand_len": 64,
+        "cand_hex": "3566353735353163626164633732316431363739643133323232633339306233...",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "md5",
+        "cand_len": 64,
+        "cand_hex": "3635373130343830353732633164306663333265303537346131303934616439...",
+        "racha": 6,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "md5",
+        "cand_len": 64,
+        "cand_hex": "3932386162353138396635323731643638663034323030326364303732326637...",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha1",
+        "cand_len": 64,
+        "cand_hex": "3938613030333162373132666639626365313939646238633935623631313130...",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "5652545954595942565853594154415853525755424341575641415759555455...",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "ripemd160",
+        "cand_len": 64,
+        "cand_hex": "5652545954595942565853594154415853525755424341575641415759555455...",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "md5",
+        "cand_len": 64,
+        "cand_hex": "6136396565316663383230333366323862393263366230366333333730636263...",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "md5",
+        "cand_len": 64,
+        "cand_hex": "6262626462666261616162626261626262646266626161616262626162626264...",
+        "racha": 4,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "6269656163636261616262626161626965616363626161626262616162696561...",
+        "racha": 3,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_cosmic",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "6364633435663830346362643236353337653133666530376532323963363335...",
+        "racha": 8,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "ripemd160",
+        "cand_len": 64,
+        "cand_hex": "6369676463646561626162626261636967646364656162616262626163696764...",
+        "racha": 5,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_p32_trailing",
+        "md": "md5",
+        "cand_len": 64,
+        "cand_hex": "7273737373727272727575757474757574757575747574747374747374747374...",
+        "racha": 9,
+        "valid_pad": true
+      },
+      {
+        "candado": "ct_salphaseion",
+        "md": "sha256",
+        "cand_len": 64,
+        "cand_hex": "78727462767a7764747475777a73776161767761636275777273786161757478...",
+        "racha": 5,
+        "valid_pad": true
+      }
+    ],
+    "hits_secp256k1": [],
+    "max_racha_global": 14,
+    "top_rachas": []
+  }
+}

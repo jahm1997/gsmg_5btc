@@ -1,0 +1,16 @@
+{
+  "paso": "4.73",
+  "descripcion": "Plantilla Estructural [6, 24, 19, 11] de agda.split('o') y Ensamblaje BigInt de Bloques Hom\u00f3logos",
+  "total_candidatos_base": 1133,
+  "total_evaluaciones_openssl": 33990,
+  "total_evaluaciones_secp": 1433,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 5.46
+}

@@ -1,0 +1,16 @@
+{
+  "paso": "4.72",
+  "descripcion": "Ley de Posiciones de Ceros ('First or Zero') en agda y cfob y la Tr\u00edada del Arquitecto (23, 16, 7)",
+  "total_candidatos_base": 1606,
+  "total_evaluaciones_openssl": 48180,
+  "total_evaluaciones_secp": 670,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 2.49
+}

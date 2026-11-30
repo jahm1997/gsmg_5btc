@@ -1,0 +1,51 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACION CONTRAFACTUAL (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2 racha=648 | ct_phase3 racha=4090 (7-partes) | ct_phase32 racha=447 (VIC149->M91) | P0=89727c598b... | P1=5ac4078374...
+  [CTRL 2 PASS] Sopa=1075B: AGDA->'lastwordsbeforearchichoice', CFOB->'thispassword', abba1->'matrixsumlist', abba2->'enter', shabef[3:]->'256', len(P4)=116, H1[:-1]+'z'+H2 == ct_salphaseion.txt (96B)
+  [CTRL 3 PASS] Control sintetico AES OpenSSL (reverse shabef pair): racha=64/64 recuperada exactamente.
+  [ABL 1/2 PASS] 7/7 inversiones sobre Fases 2/3/3.2 fallan; mutacion AGDA[0] rompe 26/26->13/26; MC nulo 200x128hex en ct_salphaseion FP(racha>=24)=0/200.
+
+==============================================================================================
+=== [1] GRAFO DE DEPENDENCIAS EN REVERSA Y AUDITORIA HISTORICA ===
+==============================================================================================
+  Inventario cronologico verificado (Fase 0 -> Cosmic):
+    [F0 ] Texto portada (58c) -> SHA256=89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32 (URL SalPhaseIon)
+    [F0b] Espiral 14x14       -> 'gsmg.io/theseedisplanted' | sumas='6108766549978798108108736759668' (31d)
+    [F1 ] Respuesta (53c)     -> 'theflowerblossomsthroughwhatseemstobeaconcretesurface' -> SHA256=5ac407837447fba24ba2802e4d1e9aecb4580aa29fef1088cc387c180b746f75
+    [F2 ] Respuesta (9c)      -> 'causality' -> SHA256=eb3efb5151e6255994711fe8f2264427ceeebf88109e1d7fad5b0a8b6d07e5bf (ct_phase2=648)
+    [F3 ] 7 partes (227c)     -> causality+Safenet+Luna+HSM+11110+0x736B..+FEN -> SHA256=1a57c572caf3cf722e41f5f9cf99ffacff06728a43032dd44c481c77d2ec30d5
+          Nota F3 parte 6     -> hex ya invertido: 'sknab rof tuoliab dnoces fo knirb no rollecnahC 9002/naJ/30 semiT ehT' <-> 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks'
+    [F32] 3 partes (62c)      -> 'jacquefrescogiveitjustonesecondheisenbergsuncertaintyprinciple' -> SHA256=250f37726d6862939f723edc4f993fde9d33c6004aab4f2203d9ee489d61ce4c (ct_phase32=447)
+          Salida F32          -> Monologo(...'ciaobellao') + VIC149(149d)->M91(91c) + ct_p32_trailing(96B)
+    [SPH] Sopa (1075c)        -> P0(765=dbbi+abba1+faed) | AGDA(63) | CFOB(29) | P3(98) | P4(116)
+          Reversa P4 -> P3    -> shabefanstoo + H2(64B) + enter + H1(64B) + ourfirsthintisyourlastcommand + shabef
+    [COS] Cosmic Duality      -> 479484 | matrixsumlist | lastwordsbeforearchichoice/ciaobellao | yinyang
+
+  Auditoria de las 6 premisas defectuosas previas y Giro en Reversa:
+    1. Exps 1-353: Oraculo por ratio >=0.60-0.80 ciego a planos mixtos (ct_phase32 ratio=0.598, racha=447) y sin KDF exacto.
+    2. Falso split('z'): indice 958 ('z') es char #64 de H1 Base64 de ct_salphaseion.txt, no un separador de bloque.
+    3. Origen de M91: P4 mide 116 chars (no 91); M91 sale de VIC149 (149d en ct_phase32.txt), no de P4.
+    4. shabef != palabra desconocida: b=2, e=5, f=6 => shabef='sha256', shabefanstoo='sha256 ans too'.
+    5. BigInt->ASCII y Hill-Climbing en dbbi: refutados al 100% (EXP 582, EXP 586, EXP 591).
+    6. Orden invertido: AGDA+CFOB apuntan a la clave que ya abrio ct_phase32; P3+P4 apunta a abrir ct_salphaseion PRIMERO en reversa.
+
+==============================================================================================
+=== [2] EJECUCION DE LOS 4 FRENTES 'IR EN REVERSA' ===
+==============================================================================================
+  [2.1 Reverse Phase Chains] Secuencias maestras=18 + subcadenas spine -> +1302 cands
+  [2.2 Reverse Soup Chains] Etiquetas + sustituciones resueltas en orden inverso -> +3864 cands
+  [2.3 String Reversals] 75 tokens (`[::-1]` antes/despues de sha256 + H8) -> +836 cands
+  [2.4 FirstHint<->LastCmd Pairs] Hints(fwd+rev)=52 x Cmds(fwd+rev)=77 (4004 pares) -> +16696 cands
+
+==============================================================================================
+=== [3] EVALUACION EN ORACULO AES (`gsmg_oracle.py`) — ct_salphaseion.txt PRIMERO ===
+==============================================================================================
+  Strings base: 21154 | Byte buffers: 1544
+  Passphrases unicas en oraculo: 23996
+  Evaluaciones AES totales: 143976 (3 CTs [ct_salphaseion PRIMERO] x 2 KDFs sha256/md5)
+  Oraculo completado en 192.26s | Hits Reales (Texto/SECP)=0 | Baja-Entropia=0 | SECP256K1 Directos=0
+
+==============================================================================================
+EXP 592A FINALIZADO en 198.54s | Passphrases=23996 | Evals=143976 (192.26s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

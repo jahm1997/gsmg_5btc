@@ -1,0 +1,123 @@
+==============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACION CONTRAFACTUAL (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2 racha=648 | ct_phase3 racha=4090 | ct_phase32 racha=447 | Genesis_ones=101 | len(P4)=116
+  [CTRL 2a PASS] CFOB_no_o (22->29, k=7 '0's en LSB=[4, 5, 9, 14, 15, 19, 26] / MSB=[2, 9, 13, 14, 19, 23, 24]): DFS(16770 nodos) & Beam(k<=25, 1 sol) -> b'thispassword' (12/12 a..z); subcontrol 27->29 (658 nodos) -> b'thispassword'!
+  [CTRL 2b PASS] AGDA_no_o (60->63, k=3 '0's en LSB=[11, 31, 56] / MSB=[6, 31, 51]): DFS(2299 nodos) & Beam(k<=25, 1 sol) -> b'lastwordsbeforearchichoice' (26/26 a..z)!
+  [ABL 1 PASS] 10 cadenas aleatorias 60d en 1..9: DFS(k<=5) FP=0/10 (max_lsb=8), Beam(k<=25) FP=0/10 (max_lsb=14). Cero sobreajuste.
+
+==============================================================================================
+=== [1] REGLAS DETERMINISTAS ESTRUCTURALES DE INSERCION DE '0' (dbbi / clean70 / faed) ===
+==============================================================================================
+  Total reglas deterministas evaluadas en Seccion [1]: 1036
+  Resumen reglas canonicas clave sobre dbbi (1..9):
+    1:dbbi:b25_before_x1(len=116):1..9                   -> 116d -> 49B ascii= 34.7% lo= 6 run= 3 b'\x01\x054\x1ay4\xd1\xe4\x99=\xb9\x1a \x95\x06\xd6\x172\xde\xb1i\xff\x1e\xff\x1arb\x8d'
+    1:dbbi:b25_after_x1(len=116):1..9                    -> 116d -> 49B ascii= 34.7% lo= 5 run= 3 b'\x01\x11\x03\xf3>\x8e\xe3\xa1\x14\x1fZFA\x82\xc2\x10\xd1\xf6\xce\x8e\x9f\xac\x9bAG#\x12e'
+    1:dbbi:e18_before_x1(len=109):1..9                   -> 109d -> 46B ascii= 34.8% lo= 6 run= 5 b'\x01\xcd\x01o\x14o\xc7\xad\xaa/\xdc*A\xee\xa0\xeeac\xee\xf5\xb8\xa1\xa4]E"v_'
+    1:dbbi:e18_after_x1(len=109):1..9                    -> 109d -> 46B ascii= 28.3% lo= 4 run= 3 b'\x01\xcd\x01o\x14\x84\xd8\xf879\xfa\x07uY\xf4\xa9\xd8\xecM\x18\xd5\x80\xa2A\x94\xb8\xb0q'
+    1:dbbi:bwalls15_before_x1(len=106):1..9              -> 106d -> 44B ascii= 45.5% lo= 6 run= 6 b'v\x02\xc5|\x05j\xe6\xe3\xd7\x1a\xf2*l\xf3\x12\x08z+)\xca\x93\x93\x9e\x8c\x1aUBj'
+    1:dbbi:walls21_c4610_before_x1(len=112):1..9         -> 112d -> 47B ascii= 25.5% lo= 3 run= 4 b'\x07\x08\xb3\xc9\xdf\xa9\xaaq\x9a\x10\xfe\xe9\xa7\xdc\xef\xf5\xe9\xda")\xdd\xc1\xdf\xfe\xaa1=7'
+    1:dbbi:a3_before_x1(len=94):1..9                     ->  94d -> 39B ascii= 48.7% lo= 6 run= 6 b'\x81\xc2\xf4W\x84\xd4lv\xc7\xef\xd2.\\\xf2toMT~K\xa1\xa3\x9e\x96e="*'
+    1:dbbi:agda_cfob_o10_idx_before_x1(len=101):1..9     -> 101d -> 42B ascii= 40.5% lo= 4 run= 2 b'MX\x07">\xaeJ\xc56\x9e\x1b\x85\x8d@&\x8ajx\xd7\xe3\xe7s\xc8\x93U\x8b;!'
+    1:dbbi:agda_cfob_exact101_slots:1..9                 -> 101d -> 42B ascii= 47.6% lo= 6 run= 4 b'MX\x07">\xaeJ\xc56\x9e\x1b\x85\x8c\xfdb\x84\xccu\x00}DV\xd4Dq=^\xfe'
+  Top 10 global Seccion [1]:
+     60.5% lo= 8 run= 5 ( 91d-> 38B) [1:dbbi_rev:pref(a):p+x->x+0:0..8                ] -> b' \x85t3\xe6~n=q\xeeT\x0e7V\x15\xe3sx\xce<\xb4wi(\xdeI6 *t\xd5\x10'
+     60.5% lo= 7 run= 5 ( 96d-> 38B) [1:dbbi:ch_i_before_x1(len=96):b9_08             ] -> b"nf[6\xdd\xe4\xa2kw3}x\xbe\x9dE\xcb\\6I\x14'\x8e\xf8M)Z\xde{\x9f\x87V\xf6"
+     60.0% lo= 6 run= 6 ( 72d-> 30B) [1:clean70_c4610:ch_a_before_x1(len=72):0..8     ] -> b'-/mgCZ\xcb\\\x16\x84\x0e^6on\x9av\x9c\xdcB5\xb8#u\xba\x15\xa54\xde>'
+     60.0% lo= 6 run= 6 ( 72d-> 30B) [1:clean70_c4610:ch_a_after_x1(len=72):0..8      ] -> b'-/mgCZ\xcb\\\x16\x84\x0e^6on\x9av\x9c\xdcB5\xb8#u\xba\x15\xa54\xde>'
+     60.0% lo= 6 run= 6 ( 72d-> 30B) [1:clean70_c4610:rle_run1_a_before:0..8          ] -> b'-/mgCZ\xcb\\\x16\x84\x0e^6on\x9av\x9c\xdcB5\xb8#u\xba\x15\xa54\xde>'
+     60.0% lo= 6 run= 6 ( 72d-> 30B) [1:clean70_c4610:rle_run1_a_after:0..8           ] -> b'-/mgCZ\xcb\\\x16\x84\x0e^6on\x9av\x9c\xdcB5\xb8#u\xba\x15\xa54\xde>'
+     60.0% lo= 6 run= 6 ( 72d-> 30B) [1:clean70_c4610:pref(a):p+x->p0x:0..8           ] -> b'-/mgCZ\xcb\\\x16\x84\x0e^6on\x9av\x9c\xdcB5\xb8#u\xba\x15\xa54\xde>'
+     60.0% lo= 3 run= 6 ( 96d-> 40B) [1:dbbi_col_7x13:ch_i_before_x1(len=96):0..8     ] -> b'%\xe40 \x99SItED-\x0c\xb76\x8eA/\x90\xecW\xc1h\xb6U\x98\xd0Y *FE\xdb'
+     58.6% lo= 6 run= 4 ( 70d-> 29B) [1:clean70_canon:pref(a):p+x->0+x:0..8           ] -> b's\xac\x9d1PF=\x9fv\x93\xcd5"t{\xa86\xe0\xa8\xe1m\xa2\x07qH\xa0u64'
+     57.5% lo= 6 run= 6 ( 99d-> 40B) [1:dbbi:ch_h_after_x1(len=99):b9_08              ] -> b'\x01;b9\xa1\xf06o\xafv q"Z4\xbd\xcbLNq\xeaW\xa87\x1c\xf3,$\xdb%\x94\xdf'
+
+==============================================================================================
+=== [2] BARRIDO EXHAUSTIVO DE INSERCION DE 1, 2 Y 3 CEROS (91->92,93,94 | 70->71,72,73) ===
+==============================================================================================
+  [dbbi(1..9)] (L=91):
+    k=1 (N=    92, 0.06s): max_pr= 56.4% mean=40.6% max_lo= 8 max_run= 9 | best=(4,) (56.4%, lo=6, run=3, b'\x01L+\xc4W>7\xf9mS\x06|ch\xa4\xde\xa6<\xd5\xdc?}')
+    k=2 (N=  4278, 0.09s): max_pr= 64.1% mean=36.0% max_lo=10 max_run=12 | best=(1, 24) (64.1%, lo=6, run=12, b'\x0cW\xd3\xcf7N?=P\xd8pK\x1cm\x08mKq\x83\xd7\xc5\x05')
+    k=3 (N=134044, 1.07s): max_pr= 71.8% mean=36.6% max_lo=14 max_run=16 | best=(1, 64, 72) (71.8%, lo=12, run=11, b'{nF\x18)\x0exe(tv7\x13(\n\xa8\xbf\xbfvS4\xe9')
+  [dbbi(0..8)] (L=91):
+    k=1 (N=    92, 0.05s): max_pr= 44.7% mean=32.1% max_lo= 8 max_run= 6 | best=(31,) (44.7%, lo=6, run=4, b'\xf4\xea\xb1\x8f\xfc|\xe6\x98;/\xcer\xa2>Uz,\x90~\xae\xee\xb2')
+    k=2 (N=  4278, 0.08s): max_pr= 53.8% mean=33.0% max_lo=10 max_run=11 | best=(1, 15) (53.8%, lo=7, run=5, b'\t=\xa5(zc\xa8g\x89#\xe5 \xd7)\xcf\xf0]nXPh\x9a')
+    k=3 (N=134044, 1.02s): max_pr= 61.5% mean=35.9% max_lo=12 max_run=15 | best=(1, 8, 32) (61.5%, lo=5, run=8, b'\\hs\x93\xc1=c%\x00\n\xf1P T\x80MP\\|(\xe6<')
+  [c70canon(1..9)] (L=70):
+    k=1 (N=    71, 0.01s): max_pr= 46.7% mean=29.4% max_lo= 6 max_run= 5 | best=(14,) (46.7%, lo=2, run=5, b'\x06 \xe0r\xd8\xfb*\x81^F\x82>\x05U\x10~\xd3=2F}J')
+    k=2 (N=  2556, 0.02s): max_pr= 60.0% mean=39.0% max_lo= 9 max_run=10 | best=(12, 13) (60.0%, lo=5, run=9, b"=H\xc4|y[L\xe1q\x9bJI-]~Oo'j\x9b\xf8\xfe")
+    k=3 (N= 62196, 0.39s): max_pr= 64.5% mean=33.3% max_lo=11 max_run=11 | best=(8, 31, 43) (64.5%, lo=7, run=8, b'\x02d\xd7\xac_g\x16\tb[EJo\x06XZ9T`Aq,')
+  [c70canon(0..8)] (L=70):
+    k=1 (N=    71, 0.00s): max_pr= 60.0% mean=41.5% max_lo= 7 max_run= 9 | best=(23,) (60.0%, lo=4, run=6, b'\x04\x84\xbe#\xed"\xbeh:\xa1\x80dV\x00\'!D\x96\x86\xfdZ2')
+    k=2 (N=  2556, 0.02s): max_pr= 80.0% mean=55.4% max_lo=11 max_run=11 | best=(42, 47) (80.0%, lo=8, run=8, b'-/mgC[p\x12JQ\xbc(\xc1u\x80M\xb5l-E<\xdc')
+    k=3 (N= 62196, 0.37s): max_pr= 80.0% mean=36.8% max_lo=11 max_run=16 | best=(0, 42, 47) (80.0%, lo=8, run=8, b'-/mgC[p\x12JQ\xbc(\xc1u\x80M\xb5l-E<\xdc')
+  [c70_4610(1..9)] (L=70):
+    k=1 (N=    71, 0.00s): max_pr= 53.3% mean=34.7% max_lo= 6 max_run= 7 | best=(14,) (53.3%, lo=2, run=5, b'\x06 \xe0r\xd8\xfb*\x81^F\x82>\x05U\x10~\xd3=2F}J')
+    k=2 (N=  2556, 0.02s): max_pr= 66.7% mean=43.2% max_lo= 9 max_run=10 | best=(12, 13) (66.7%, lo=5, run=9, b"=H\xc4|y[L\xe1q\x9bJI-]~Oo'j\x9b\xf8\xfe")
+    k=3 (N= 62196, 0.38s): max_pr= 74.2% mean=36.7% max_lo=11 max_run=13 | best=(8, 31, 43) (74.2%, lo=6, run=8, b'\x02d\xd7\xac_g\x16\tb[EJo\x06XZ9T`Aq,')
+  [c70_4610(0..8)] (L=70):
+    k=1 (N=    71, 0.00s): max_pr= 53.3% mean=37.8% max_lo= 6 max_run= 9 | best=(23,) (53.3%, lo=3, run=5, b'\x04\x84\xbe#\xed"\xbeh:\xa1\x80dV\x00\'!D\x96\x86\xfdZ2')
+    k=2 (N=  2556, 0.02s): max_pr= 73.3% mean=52.8% max_lo=11 max_run=11 | best=(46, 61) (73.3%, lo=9, run=8, b'-/mgC[p\x12JQ\xbc(\xc1u\x80M\xb5o\xc1\xe4Q\xa2')
+    k=3 (N= 62196, 0.38s): max_pr= 73.3% mean=35.0% max_lo=11 max_run=12 | best=(0, 46, 61) (73.3%, lo=9, run=8, b'-/mgC[p\x12JQ\xbc(\xc1u\x80M\xb5o\xc1\xe4Q\xa2')
+
+==============================================================================================
+=== [3] BUSQUEDA EN ARBOL HENSEL 2-ADICO CON INSERCION DE CEROS (k<=25, c<=2, LSB->MSB) ===
+==============================================================================================
+  [dbbi_19          | AZ   ] DFS(k<=8):n=292334,lsb=9,sol=0     | Beam(k<=25,bpk=250): max_lsb=18 (k=23) sols=0 dt=4.97s tail=b'aijyddsosiedesriou'
+  [dbbi_19          | ALNUM] DFS(k<=5):n=36007,lsb=8,sol=0      | Beam(k<=25,bpk=160): max_lsb=18 (k=23) sols=0 dt=4.28s tail=b'1bi56olllssuaaaaru'
+  [dbbi_19          | PRINT] DFS(k<=4):n=131752,lsb=17,sol=0    | Beam(k<=25,bpk=100): max_lsb=23 (k=16) sols=0 dt=5.20s tail=b'#wxS},f)ehsdwt\\lsl1u'
+  [dbbi_08          | AZ   ] DFS(k<=8):n=156559,lsb=11,sol=0    | Beam(k<=25,bpk=250): max_lsb=18 (k=23) sols=0 dt=4.94s tail=b'whjopsraihstddeyin'
+  [dbbi_08          | ALNUM] DFS(k<=5):n=11669,lsb=8,sol=0      | Beam(k<=25,bpk=160): max_lsb=19 (k=21) sols=0 dt=4.70s tail=b'mo5v9jshuarhaluliin'
+  [dbbi_08          | PRINT] DFS(k<=4):n=32478,lsb=10,sol=0     | Beam(k<=25,bpk=100): max_lsb=25 (k=24) sols=0 dt=5.13s tail=b'JYf_CZwspatsadlidlin'
+  [c70canon_19      | AZ   ] DFS(k<=8):n=76961,lsb=9,sol=0      | Beam(k<=25,bpk=250): max_lsb=16 (k=21) sols=0 dt=3.37s tail=b'yxmintdaiiusaulw'
+  [c70canon_19      | ALNUM] DFS(k<=5):n=5548,lsb=7,sol=0       | Beam(k<=25,bpk=160): max_lsb=16 (k=14) sols=0 dt=2.57s tail=b'7_b_b8dcrduflilw'
+  [c70canon_19      | PRINT] DFS(k<=4):n=16244,lsb=9,sol=0      | Beam(k<=25,bpk=100): max_lsb=20 (k=24) sols=0 dt=3.14s tail=b'\\h6_8*Z.Utudldiiurua'
+  [c70canon_08      | AZ   ] DFS(k<=8):n=40584,lsb=7,sol=0      | Beam(k<=25,bpk=250): max_lsb=15 (k=24) sols=0 dt=2.94s tail=b'ygzwsirstlrseod'
+  [c70canon_08      | ALNUM] DFS(k<=5):n=66495,lsb=9,sol=0      | Beam(k<=25,bpk=160): max_lsb=16 (k=20) sols=0 dt=2.97s tail=b'2bf53mohsanijuod'
+  [c70canon_08      | PRINT] DFS(k<=4):n=163479,lsb=16,sol=0    | Beam(k<=25,bpk=100): max_lsb=21 (k=25) sols=0 dt=3.25s tail=b' %dv?$O ~arsoirauild'
+  [c70_4610_19      | AZ   ] DFS(k<=8):n=161302,lsb=10,sol=0    | Beam(k<=25,bpk=250): max_lsb=16 (k=25) sols=0 dt=3.56s tail=b'zqnmjheeuterlnae'
+  [c70_4610_19      | ALNUM] DFS(k<=5):n=14799,lsb=6,sol=0      | Beam(k<=25,bpk=160): max_lsb=16 (k=19) sols=0 dt=2.89s tail=b'6pr7eninhaladlae'
+  [c70_4610_19      | PRINT] DFS(k<=4):n=42284,lsb=12,sol=0     | Beam(k<=25,bpk=100): max_lsb=21 (k=22) sols=0 dt=3.18s tail=b'=!oMq@1,Ddnltuerlnae'
+  [c70_4610_08      | AZ   ] DFS(k<=8):n=174684,lsb=9,sol=0     | Beam(k<=25,bpk=250): max_lsb=16 (k=19) sols=0 dt=3.67s tail=b'jtbaioundanzoenl'
+  [c70_4610_08      | ALNUM] DFS(k<=5):n=11394,lsb=6,sol=0      | Beam(k<=25,bpk=160): max_lsb=17 (k=17) sols=0 dt=2.84s tail=b'052kg8kerslanoenl'
+  [c70_4610_08      | PRINT] DFS(k<=4):n=74958,lsb=13,sol=0     | Beam(k<=25,bpk=100): max_lsb=27 (k=11) sols=0 dt=3.25s tail=b'6|8MP)`u[k6xuEut/enl'
+  [dbbi_col7x13_19  | AZ   ] DFS(k<=8):n=78910,lsb=8,sol=0      | Beam(k<=25,bpk=250): max_lsb=18 (k=25) sols=0 dt=4.52s tail=b'kjcyxatothdidnohtm'
+  [dbbi_col7x13_19  | ALNUM] DFS(k<=5):n=4924,lsb=5,sol=0       | Beam(k<=25,bpk=160): max_lsb=19 (k=21) sols=0 dt=3.41s tail=b'lnj_j0ieisnsnaatxtm'
+  [dbbi_col7x13_19  | PRINT] DFS(k<=4):n=30025,lsb=10,sol=0     | Beam(k<=25,bpk=100): max_lsb=23 (k=19) sols=0 dt=4.39s tail=b'0&9pD-Zokhlyproeshsa'
+  [dbbi_col7x13_08  | AZ   ] DFS(k<=8):n=207279,lsb=11,sol=0    | Beam(k<=25,bpk=250): max_lsb=18 (k=24) sols=0 dt=4.68s tail=b'dfoakhhedsosautiin'
+  [dbbi_col7x13_08  | ALNUM] DFS(k<=5):n=22118,lsb=6,sol=0      | Beam(k<=25,bpk=160): max_lsb=19 (k=22) sols=0 dt=3.78s tail=b'mi6tczeirrhtdrriisn'
+  [dbbi_col7x13_08  | PRINT] DFS(k<=4):n=126474,lsb=13,sol=0    | Beam(k<=25,bpk=100): max_lsb=23 (k=13) sols=0 dt=4.64s tail=b'@OY,a0U[ezenqvdutiin'
+  [dbbi_col13x7_19  | AZ   ] DFS(k<=8):n=56847,lsb=8,sol=0      | Beam(k<=25,bpk=250): max_lsb=20 (k=21) sols=0 dt=4.18s tail=b'ggsmejypctdndnhrnhsa'
+  [dbbi_col13x7_19  | ALNUM] DFS(k<=5):n=4368,lsb=6,sol=0       | Beam(k<=25,bpk=160): max_lsb=19 (k=23) sols=0 dt=3.60s tail=b'pi_skmahonreulhehsa'
+  [dbbi_col13x7_19  | PRINT] DFS(k<=4):n=49723,lsb=15,sol=0     | Beam(k<=25,bpk=100): max_lsb=25 (k=10) sols=0 dt=4.32s tail=b'+8JX%UR|ur`7yrvoshD['
+  [dbbi_rev_19      | AZ   ] DFS(k<=8):n=197955,lsb=11,sol=0    | Beam(k<=25,bpk=250): max_lsb=18 (k=23) sols=0 dt=4.92s tail=b'tkfbhuhouhtdlluilh'
+  [dbbi_rev_19      | ALNUM] DFS(k<=5):n=26156,lsb=6,sol=0      | Beam(k<=25,bpk=160): max_lsb=18 (k=21) sols=0 dt=3.90s tail=b'vf33ceiouhtdlluilh'
+  [dbbi_rev_19      | PRINT] DFS(k<=4):n=78521,lsb=17,sol=0     | Beam(k<=25,bpk=100): max_lsb=23 (k=12) sols=0 dt=4.34s tail=b'"owaB*SrQ5uhtdlluilh'
+  [dbbi_rev_08      | AZ   ] DFS(k<=8):n=106214,lsb=9,sol=0     | Beam(k<=25,bpk=250): max_lsb=18 (k=25) sols=0 dt=4.41s tail=b'irncletrstntllihia'
+  [dbbi_rev_08      | ALNUM] DFS(k<=5):n=10087,lsb=6,sol=0      | Beam(k<=25,bpk=160): max_lsb=18 (k=22) sols=0 dt=3.81s tail=b'38t_flrduaustnihia'
+  [dbbi_rev_08      | PRINT] DFS(k<=4):n=66931,lsb=15,sol=0     | Beam(k<=25,bpk=100): max_lsb=24 (k=21) sols=0 dt=4.42s tail=b'NO@.G|-litlaustnihia'
+  [tok63_sum19      | AZ   ] DFS(k<=8):n=53786,lsb=8,sol=0      | Beam(k<=25,bpk=250): max_lsb=14 (k=17) sols=0 dt=2.99s tail=b'mihiahunshuaor'
+  [tok63_sum19      | ALNUM] DFS(k<=5):n=5072,lsb=7,sol=0       | Beam(k<=25,bpk=160): max_lsb=14 (k=18) sols=0 dt=2.27s tail=b'64ygiureredeia'
+  [tok63_sum19      | PRINT] DFS(k<=4):n=29186,lsb=17,sol=0     | Beam(k<=25,bpk=100): max_lsb=22 (k=25) sols=0 dt=2.91s tail=b'"5-5sxX+vPhialsedeia'
+  [faed_19          | AZ   ] DFS:skip(570d)                     | Beam(k<=25,bpk=150): max_lsb=34 (k=25) sols=0 dt=5.53s tail=b'gdidniscldbykemfuoku'
+  [faed_19          | ALNUM] DFS:skip(570d)                     | Beam(k<=25,bpk=100): max_lsb=41 (k=25) sols=0 dt=5.56s tail=b'hsyrolpm105mww8fuoku'
+  [faed_19          | PRINT] DFS:skip(570d)                     | Beam(k<=25,bpk= 50): max_lsb=81 (k=25) sols=0 dt=10.00s tail=b'Ty!Vqj4zsu(\\KMdh[u,u'
+  [faed_08          | AZ   ] DFS:skip(570d)                     | Beam(k<=25,bpk=150): max_lsb=31 (k=25) sols=0 dt=3.85s tail=b'ohfpkggtocoslodfcilz'
+  [faed_08          | ALNUM] DFS:skip(570d)                     | Beam(k<=25,bpk=100): max_lsb=36 (k=25) sols=0 dt=3.53s tail=b'hmd58aw4m22jrapfzilz'
+  [faed_08          | PRINT] DFS:skip(570d)                     | Beam(k<=25,bpk= 50): max_lsb=79 (k=23) sols=0 dt=8.62s tail=b'j2ng$j@PBIt6UfVRnJ7h'
+
+  [Resumen Seccion 3] Soluciones completas encontradas: 0
+  Top-3 LSB streak (AZ): faed_19: 34B (k=25, tail=b'niscldbykemfuoku') ; faed_08: 31B (k=25, tail=b'kggtocoslodfcilz') ; dbbi_col13x7_19: 20B (k=21, tail=b'ejypctdndnhrnhsa')
+  Top-3 LSB streak (ALNUM): faed_19: 41B (k=25, tail=b'olpm105mww8fuoku') ; faed_08: 36B (k=25, tail=b'8aw4m22jrapfzilz') ; dbbi_col7x13_19: 19B (k=21, tail=b'_j0ieisnsnaatxtm')
+  Top-3 LSB streak (PRINT): faed_19: 81B (k=25, tail=b'qj4zsu(\\KMdh[u,u') ; faed_08: 79B (k=23, tail=b'$j@PBIt6UfVRnJ7h') ; c70_4610_08: 27B (k=11, tail=b'P)`u[k6xuEut/enl')
+
+==============================================================================================
+=== [4] VERIFICACION CRIPTOGRAFICA EN ORACULO AES (gsmg_oracle.py) Y SECP256K1 ===
+==============================================================================================
+  Strings unicos: 99 | Bytes unicos: 797 | Primary: 21
+  Passphrases unicas en oraculo: 2594 -> 15564 evals AES (3 CTs x 2 KDFs sha256/md5)
+  Oraculo completado en 17.01s | AES_Hits=0 | SECP256K1_Hits=0
+
+==============================================================================================
+EXP 591 FINALIZADO en 240.73s | Passphrases=2594 | Evals=15564 (17.01s) | AES_Hits=0 | SECP_Hits=0
+==============================================================================================

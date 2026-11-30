@@ -1,0 +1,18 @@
+==============================================================================
+C1 - CONTROL: los 3 candados resueltos
+==============================================================================
+  [OK] fase 2: racha=648
+  [OK] fase 3: racha=4090
+  [OK] fase 3.2 MIXTO: racha=447
+
+  sobreviven: 'gmgitheilnd'   se anulan: 's.o/esedspate'
+  URL con 0: 'g0mg0i00th00e00i00l0n00d'
+  candidatos unicos: 902
+
+==============================================================================
+BARRIDO
+==============================================================================
+  descifrados: 21648 | padding-ok: 96 (esperados ~85)
+  control plantado VISTO: True
+  ACIERTOS REALES: 0
+  0.6s

@@ -1,0 +1,166 @@
+{
+  "paso": "4.43",
+  "descripcion": "Criptoan\u00e1lisis de la Transposici\u00f3n Disrumpida Sovi\u00e9tica (VIC Cipher) sobre los 436 Tokens de FAED",
+  "total_decodificaciones_analizadas": 63058,
+  "mejor_score_quadgramas": -7.3837,
+  "mejor_configuracion_texto": "VIC_triangle_non_first_Width_5_rev + Frequency_ETAOINS",
+  "muestra_mejor_texto": "VSKIESISMAIAKEUOCLLCAEAOSEMONIXINUSASDTINIUMIGMXNAINENXUYHSFASTTWMATWIESSQNABTIVAESFTSNNNOTOIIISOMITOOZDNTQONMETMFNWAOEOIOTOESISPIXRSXVFTOUCEEAIECSXOERNSHAWIOSZMAAEQSAOVAWOONKISTSTIZZSAAHXIANAATTENZSN",
+  "total_candidatos_base": 16488,
+  "total_evaluaciones_openssl": 164880,
+  "total_evaluaciones_secp": 693078,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "top_textos_destacados": [
+    {
+      "score": -7.4583,
+      "palabras_encontradas": 5,
+      "flujo": "ColSnake_Width_13_rev",
+      "alfabeto": "Mnem_SENORIT_noZ",
+      "snippet": "NNESFTIANDAHISLRRAREEFORETUNMSNYNOSRFIROSSIHHKNSTEROVTRWIRIIIJNRHRNBTEYONRWYNERRIETERNWNEJROHRHSYTYCFOSTBEGNINRVPSSNINOG",
+      "palabras": [
+        "AND",
+        "ONE",
+        "HIS",
+        "FOR",
+        "TWO"
+      ]
+    },
+    {
+      "score": -7.4718,
+      "palabras_encontradas": 5,
+      "flujo": "VIC_genesis_mod4_non_first_Phase2_9",
+      "alfabeto": "Mnem_ATONESI_noJ",
+      "snippet": "AZYTANEIAZAKENFENILOENHUITNENNOODISEGETYMLEVWOPHNEIMRKOENSELAKOSGNAXATESECBNEOIMAFOIWEIEETOANXZTINTSNOIFANETIASAKGVEOHBM",
+      "palabras": [
+        "SEE",
+        "GET",
+        "NEO",
+        "LOOK",
+        "TWO"
+      ]
+    },
+    {
+      "score": -7.4747,
+      "palabras_encontradas": 5,
+      "flujo": "VIC_genesis_mod4_mask_first_Phase2_9",
+      "alfabeto": "Mnem_ATONESI_noJ",
+      "snippet": "STSEXKEXEKSIEIKICASSVTNNEBCAEWOTXIWIKAISTGLGTOTINENNTONVSOOOPKIMIOIIZRAQNIIFKTOOOALTEIKSTAKZNEATRAAYTSSITEURIAZYTANEIAZA",
+      "palabras": [
+        "SEE",
+        "GET",
+        "NEO",
+        "LOOK",
+        "TWO"
+      ]
+    },
+    {
+      "score": -7.5046,
+      "palabras_encontradas": 5,
+      "flujo": "VIC_upper_tri_non_first_Phase2_9",
+      "alfabeto": "Mnem_ATONESI_noZ",
+      "snippet": "AIAFENENHREJNNOSEIGETKEUIVOMINEICLQJOSENSSEKAJOUSGNTAWATENSECNBENEOBILACFAOIVEEIEETVOANOWYTINTTSNWOIIFAVNETIIJASAAJGUEOI",
+      "palabras": [
+        "SEE",
+        "GET",
+        "NEO",
+        "NOW",
+        "KEY"
+      ]
+    },
+    {
+      "score": -7.5073,
+      "palabras_encontradas": 5,
+      "flujo": "ColSnake_SadBoard_FUBCDORA_8",
+      "alfabeto": "Mnem_ATONESI_noJ",
+      "snippet": "VTEFGDSSAISBEWZNATCTEKKENAKNISSEITGIKOEKEUASESSAINBGZHTENTIOLWELINAOZIESOQLWETEOYEWBWTTTNEAINAINLMBSKYZATSUOTEHSIAGNHVNI",
+      "palabras": [
+        "ITS",
+        "ONE",
+        "WHO",
+        "TAKE",
+        "NOW"
+      ]
+    },
+    {
+      "score": -7.512,
+      "palabras_encontradas": 7,
+      "flujo": "VIC_upper_tri_mask_first_Chess_Sum8_sala",
+      "alfabeto": "Mnem_ESTONIA_noJ",
+      "snippet": "IVWDGNZOCIBSSIKNAIKOASKNIGONIAEKNEEONGNKAITUNEBEISNAWHZLSOLEATTONIASAZNNQTTWLWBNSSYESWOANOOBEAIMZELNYKSHISIGUTOEOAAEVHPE",
+      "palabras": [
+        "SEE",
+        "NOT",
+        "ITS",
+        "HIS",
+        "NEW",
+        "USE",
+        "ANY"
+      ]
+    },
+    {
+      "score": -7.5124,
+      "palabras_encontradas": 5,
+      "flujo": "VIC_upper_tri_mask_first_Phase2_9",
+      "alfabeto": "Mnem_ATONESI_noZ",
+      "snippet": "SYXTTANESYAJEENWIKOJEWITNESODIEXLJHAAIAFENENHREJNNOSEIGETKEUIVOMINEICLQJOSENSSEKAJOUSGNTAWATENSECNBENEOBILACFAOIVEEIEETV",
+      "palabras": [
+        "SEE",
+        "GET",
+        "NEO",
+        "NOW",
+        "KEY"
+      ]
+    },
+    {
+      "score": -7.5287,
+      "palabras_encontradas": 5,
+      "flujo": "VIC_genesis_mod4_mask_first_Width_24_rev",
+      "alfabeto": "Frequency_ETAOINS",
+      "snippet": "RNOAIEOCANNOUNVEEITVDFMNASTNSMNNZOAOXOSAIITIASRKKBTIWQIEZALHAMSITTBOSOTEHYIYOSSICSWIIEWIASSOQONESNAWGXEXNLENTZISUTSNZPNM",
+      "palabras": [
+        "SEE",
+        "CAN",
+        "ITS",
+        "ONE",
+        "USE"
+      ]
+    },
+    {
+      "score": -7.5328,
+      "palabras_encontradas": 6,
+      "flujo": "VIC_lower_tri_non_first_Width_23_rev",
+      "alfabeto": "Mnem_NOTRIES_noJ",
+      "snippet": "ZAISRTSNNRTEXZITSEGBINEBRIGXXYFFYRITMAITHETRNOGREXUFSRNEZQNFUIFKTIMSOOVTSKLPWIHKNIEHERVEFSNRETLWOETSHATIHETSEESROSBOIDNW",
+      "palabras": [
+        "SEE",
+        "ITS",
+        "THEN",
+        "HER",
+        "HOW",
+        "THE"
+      ]
+    },
+    {
+      "score": -7.5338,
+      "palabras_encontradas": 6,
+      "flujo": "VIC_lower_tri_mask_first_Width_23_rev",
+      "alfabeto": "Mnem_NOTRIES_noJ",
+      "snippet": "OPIOZZPTOERSEEITVOXISOREBVHRNWRTINEISOIOIITHENIRTTURRHOUSIIWOHCHNOSBISRONYTEZNETSTDITHNGTIENTLINPTHGOSSRESNGNSORKSSYNITI",
+      "palabras": [
+        "SEE",
+        "ITS",
+        "THEN",
+        "HER",
+        "HOW",
+        "THE"
+      ]
+    }
+  ],
+  "tiempo_segundos": 422.15
+}

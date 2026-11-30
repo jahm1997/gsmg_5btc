@@ -1,0 +1,11 @@
+{
+  "exp_id": 208,
+  "script": "experimento_208_ataque_humano_amigos_gsmg",
+  "total_candidatos": 28,
+  "total_evaluaciones": 168,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

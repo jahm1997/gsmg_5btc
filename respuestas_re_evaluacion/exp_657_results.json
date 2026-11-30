@@ -1,0 +1,11 @@
+{
+  "exp_id": 657,
+  "script": "exp657_hueco3_poema_roses_white_salphaseion.py",
+  "total_candidatos": 10,
+  "total_evaluaciones": 60,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

@@ -1,0 +1,174 @@
+==============================================================================
+CONTROLES POSITIVOS
+==============================================================================
+  CTRL1 Fase 2                  : OK (racha=648)
+  CTRL1 Fase 3.2 (plano mixto)  : OK (racha=447)
+  CTRL2 criba sin perdida  : OK (la pw correcta pasa la criba)
+  CTRL3 CONTROL_A_iter3   : criba=OK oraculo=OK (racha=133)
+  CTRL3 CONTROL_B_suf2    : criba=OK oraculo=OK (racha=133)
+  CTRL4 camino secp256k1   : OK (detecta una clave plantada por su hash160)
+  ABL1  pw mutada          : OK (no produce texto)
+
+  => Controles: TODOS OK
+
+==============================================================================
+BARRIDO EXP 700
+==============================================================================
+  semillas            : 25
+  familia A (iterado) : n = 1..50,000
+  familia B (contador): i = 0..500,000 (sufijo y prefijo)
+  candidatos          : 26,250,050
+  dianas              : ['ct_salphaseion.txt', 'ct_p32_trailing.txt', 'ct_cosmic.txt', 'CONTROL_A_iter3', 'CONTROL_B_suf2']
+  pruebas de criba    : 131,250,250
+  procesos            : 8
+
+  secp256k1 en        : ['ct_p32_trailing.txt', 'ct_salphaseion.txt'] (coincurve)
+
+  200,000/26,250,050 (  0.8%) 42,275 cand/s | criba-ok 3,871 | hits 0
+  400,000/26,250,050 (  1.5%) 55,904 cand/s | criba-ok 7,698 | hits 0
+  600,000/26,250,050 (  2.3%) 66,872 cand/s | criba-ok 11,570 | hits 0
+  800,000/26,250,050 (  3.0%) 73,302 cand/s | criba-ok 15,478 | hits 0
+  1,000,000/26,250,050 (  3.8%) 70,092 cand/s | criba-ok 19,399 | hits 0
+  [CONTROL PLANTADO VISTO] CONTROL_A_iter3 via A:iter3:shabef -> ASCII_TEXT
+  1,200,000/26,250,050 (  4.6%) 73,314 cand/s | criba-ok 23,311 | hits 0
+  1,400,000/26,250,050 (  5.3%) 72,819 cand/s | criba-ok 27,209 | hits 0
+  1,600,000/26,250,050 (  6.1%) 68,230 cand/s | criba-ok 31,202 | hits 0
+  1,800,000/26,250,050 (  6.9%) 65,523 cand/s | criba-ok 35,094 | hits 0
+  2,000,000/26,250,050 (  7.6%) 65,058 cand/s | criba-ok 38,995 | hits 0
+  2,200,000/26,250,050 (  8.4%) 64,467 cand/s | criba-ok 43,069 | hits 0
+  2,400,000/26,250,050 (  9.1%) 64,376 cand/s | criba-ok 46,961 | hits 0
+  2,600,000/26,250,050 (  9.9%) 64,131 cand/s | criba-ok 50,961 | hits 0
+  2,800,000/26,250,050 ( 10.7%) 64,683 cand/s | criba-ok 54,799 | hits 0
+  3,000,000/26,250,050 ( 11.4%) 66,130 cand/s | criba-ok 58,707 | hits 0
+  3,200,000/26,250,050 ( 12.2%) 67,447 cand/s | criba-ok 62,720 | hits 0
+  3,400,000/26,250,050 ( 13.0%) 68,596 cand/s | criba-ok 66,650 | hits 0
+  3,600,000/26,250,050 ( 13.7%) 69,349 cand/s | criba-ok 70,475 | hits 0
+  3,800,000/26,250,050 ( 14.5%) 70,589 cand/s | criba-ok 74,419 | hits 0
+  4,000,000/26,250,050 ( 15.2%) 71,503 cand/s | criba-ok 78,366 | hits 0
+  4,200,000/26,250,050 ( 16.0%) 72,130 cand/s | criba-ok 82,285 | hits 0
+  [CONTROL PLANTADO VISTO] CONTROL_B_suf2 via B:suf2:enter -> ASCII_TEXT
+  4,400,000/26,250,050 ( 16.8%) 72,743 cand/s | criba-ok 86,236 | hits 0
+  4,600,000/26,250,050 ( 17.5%) 73,768 cand/s | criba-ok 90,092 | hits 0
+  4,800,000/26,250,050 ( 18.3%) 74,550 cand/s | criba-ok 93,919 | hits 0
+  5,000,000/26,250,050 ( 19.0%) 74,981 cand/s | criba-ok 97,813 | hits 0
+  5,200,000/26,250,050 ( 19.8%) 74,496 cand/s | criba-ok 101,778 | hits 0
+  5,400,000/26,250,050 ( 20.6%) 74,481 cand/s | criba-ok 105,744 | hits 0
+  5,600,000/26,250,050 ( 21.3%) 74,550 cand/s | criba-ok 109,550 | hits 0
+  5,800,000/26,250,050 ( 22.1%) 75,095 cand/s | criba-ok 113,404 | hits 0
+  6,000,000/26,250,050 ( 22.9%) 75,347 cand/s | criba-ok 117,449 | hits 0
+  6,200,000/26,250,050 ( 23.6%) 75,634 cand/s | criba-ok 121,364 | hits 0
+  6,400,000/26,250,050 ( 24.4%) 76,322 cand/s | criba-ok 125,325 | hits 0
+  6,600,000/26,250,050 ( 25.1%) 77,180 cand/s | criba-ok 129,232 | hits 0
+  6,800,000/26,250,050 ( 25.9%) 77,291 cand/s | criba-ok 133,194 | hits 0
+  7,000,000/26,250,050 ( 26.7%) 77,964 cand/s | criba-ok 137,130 | hits 0
+  7,200,000/26,250,050 ( 27.4%) 78,057 cand/s | criba-ok 141,075 | hits 0
+  7,400,000/26,250,050 ( 28.2%) 78,214 cand/s | criba-ok 144,939 | hits 0
+  7,600,000/26,250,050 ( 29.0%) 78,079 cand/s | criba-ok 148,799 | hits 0
+  7,800,000/26,250,050 ( 29.7%) 78,635 cand/s | criba-ok 152,701 | hits 0
+  8,000,000/26,250,050 ( 30.5%) 79,019 cand/s | criba-ok 156,540 | hits 0
+  8,200,000/26,250,050 ( 31.2%) 79,541 cand/s | criba-ok 160,522 | hits 0
+  8,400,000/26,250,050 ( 32.0%) 79,384 cand/s | criba-ok 164,462 | hits 0
+  8,600,000/26,250,050 ( 32.8%) 79,334 cand/s | criba-ok 168,325 | hits 0
+  8,800,000/26,250,050 ( 33.5%) 79,088 cand/s | criba-ok 172,255 | hits 0
+  9,000,000/26,250,050 ( 34.3%) 78,815 cand/s | criba-ok 176,152 | hits 0
+  9,200,000/26,250,050 ( 35.0%) 79,050 cand/s | criba-ok 180,189 | hits 0
+  9,400,000/26,250,050 ( 35.8%) 79,429 cand/s | criba-ok 184,112 | hits 0
+  9,600,000/26,250,050 ( 36.6%) 79,680 cand/s | criba-ok 188,050 | hits 0
+  9,800,000/26,250,050 ( 37.3%) 79,762 cand/s | criba-ok 191,994 | hits 0
+  10,000,000/26,250,050 ( 38.1%) 79,918 cand/s | criba-ok 195,971 | hits 0
+  10,200,000/26,250,050 ( 38.9%) 80,025 cand/s | criba-ok 199,915 | hits 0
+  10,400,000/26,250,050 ( 39.6%) 80,024 cand/s | criba-ok 203,709 | hits 0
+  10,600,000/26,250,050 ( 40.4%) 80,121 cand/s | criba-ok 207,685 | hits 0
+  10,800,000/26,250,050 ( 41.1%) 79,940 cand/s | criba-ok 211,625 | hits 0
+  11,000,000/26,250,050 ( 41.9%) 79,969 cand/s | criba-ok 215,606 | hits 0
+  11,200,000/26,250,050 ( 42.7%) 79,840 cand/s | criba-ok 219,639 | hits 0
+  11,400,000/26,250,050 ( 43.4%) 79,726 cand/s | criba-ok 223,612 | hits 0
+  11,600,000/26,250,050 ( 44.2%) 79,225 cand/s | criba-ok 227,484 | hits 0
+  11,800,000/26,250,050 ( 45.0%) 79,297 cand/s | criba-ok 231,403 | hits 0
+  12,000,000/26,250,050 ( 45.7%) 79,270 cand/s | criba-ok 235,357 | hits 0
+  12,200,000/26,250,050 ( 46.5%) 79,546 cand/s | criba-ok 239,297 | hits 0
+  12,400,000/26,250,050 ( 47.2%) 79,317 cand/s | criba-ok 243,224 | hits 0
+  12,600,000/26,250,050 ( 48.0%) 79,395 cand/s | criba-ok 247,134 | hits 0
+  12,800,000/26,250,050 ( 48.8%) 79,486 cand/s | criba-ok 251,036 | hits 0
+  13,000,000/26,250,050 ( 49.5%) 79,692 cand/s | criba-ok 255,066 | hits 0
+  13,200,000/26,250,050 ( 50.3%) 79,645 cand/s | criba-ok 258,862 | hits 0
+  13,400,000/26,250,050 ( 51.0%) 79,860 cand/s | criba-ok 262,738 | hits 0
+  13,600,000/26,250,050 ( 51.8%) 80,026 cand/s | criba-ok 266,682 | hits 0
+  13,800,000/26,250,050 ( 52.6%) 80,274 cand/s | criba-ok 270,631 | hits 0
+  14,000,000/26,250,050 ( 53.3%) 80,129 cand/s | criba-ok 274,540 | hits 0
+  14,200,000/26,250,050 ( 54.1%) 80,408 cand/s | criba-ok 278,548 | hits 0
+  14,400,000/26,250,050 ( 54.9%) 80,237 cand/s | criba-ok 282,315 | hits 0
+  14,600,000/26,250,050 ( 55.6%) 80,502 cand/s | criba-ok 286,224 | hits 0
+  14,800,000/26,250,050 ( 56.4%) 80,513 cand/s | criba-ok 290,113 | hits 0
+  15,000,000/26,250,050 ( 57.1%) 80,790 cand/s | criba-ok 294,008 | hits 0
+  15,200,000/26,250,050 ( 57.9%) 80,779 cand/s | criba-ok 297,994 | hits 0
+  15,400,000/26,250,050 ( 58.7%) 80,904 cand/s | criba-ok 302,035 | hits 0
+  15,600,000/26,250,050 ( 59.4%) 80,866 cand/s | criba-ok 305,832 | hits 0
+  15,800,000/26,250,050 ( 60.2%) 81,066 cand/s | criba-ok 309,642 | hits 0
+  16,000,000/26,250,050 ( 61.0%) 81,342 cand/s | criba-ok 313,708 | hits 0
+  16,200,000/26,250,050 ( 61.7%) 81,619 cand/s | criba-ok 317,599 | hits 0
+  16,400,000/26,250,050 ( 62.5%) 81,639 cand/s | criba-ok 321,498 | hits 0
+  16,600,000/26,250,050 ( 63.2%) 81,634 cand/s | criba-ok 325,507 | hits 0
+  16,800,000/26,250,050 ( 64.0%) 81,640 cand/s | criba-ok 329,447 | hits 0
+  17,000,000/26,250,050 ( 64.8%) 81,731 cand/s | criba-ok 333,396 | hits 0
+  17,200,000/26,250,050 ( 65.5%) 81,905 cand/s | criba-ok 337,320 | hits 0
+  17,400,000/26,250,050 ( 66.3%) 81,821 cand/s | criba-ok 341,309 | hits 0
+  17,600,000/26,250,050 ( 67.0%) 81,842 cand/s | criba-ok 345,215 | hits 0
+  17,800,000/26,250,050 ( 67.8%) 81,931 cand/s | criba-ok 349,124 | hits 0
+  18,000,000/26,250,050 ( 68.6%) 82,039 cand/s | criba-ok 353,054 | hits 0
+  18,200,000/26,250,050 ( 69.3%) 81,903 cand/s | criba-ok 356,982 | hits 0
+  18,400,000/26,250,050 ( 70.1%) 82,044 cand/s | criba-ok 360,897 | hits 0
+  18,600,000/26,250,050 ( 70.9%) 82,100 cand/s | criba-ok 364,855 | hits 0
+  18,800,000/26,250,050 ( 71.6%) 82,012 cand/s | criba-ok 368,700 | hits 0
+  19,000,000/26,250,050 ( 72.4%) 81,838 cand/s | criba-ok 372,626 | hits 0
+  19,200,000/26,250,050 ( 73.1%) 81,930 cand/s | criba-ok 376,573 | hits 0
+  19,400,000/26,250,050 ( 73.9%) 81,907 cand/s | criba-ok 380,512 | hits 0
+  19,600,000/26,250,050 ( 74.7%) 81,870 cand/s | criba-ok 384,473 | hits 0
+  19,800,000/26,250,050 ( 75.4%) 81,848 cand/s | criba-ok 388,371 | hits 0
+  20,000,000/26,250,050 ( 76.2%) 81,939 cand/s | criba-ok 392,227 | hits 0
+  20,200,000/26,250,050 ( 77.0%) 81,958 cand/s | criba-ok 396,029 | hits 0
+  20,400,000/26,250,050 ( 77.7%) 81,617 cand/s | criba-ok 400,094 | hits 0
+  20,600,000/26,250,050 ( 78.5%) 81,528 cand/s | criba-ok 403,972 | hits 0
+  20,800,000/26,250,050 ( 79.2%) 81,578 cand/s | criba-ok 407,941 | hits 0
+  21,000,000/26,250,050 ( 80.0%) 81,733 cand/s | criba-ok 411,811 | hits 0
+  21,200,000/26,250,050 ( 80.8%) 81,556 cand/s | criba-ok 415,793 | hits 0
+  21,400,000/26,250,050 ( 81.5%) 81,612 cand/s | criba-ok 419,739 | hits 0
+  21,600,000/26,250,050 ( 82.3%) 81,653 cand/s | criba-ok 423,567 | hits 0
+  21,800,000/26,250,050 ( 83.0%) 81,607 cand/s | criba-ok 427,469 | hits 0
+  22,000,000/26,250,050 ( 83.8%) 81,285 cand/s | criba-ok 431,274 | hits 0
+  22,200,000/26,250,050 ( 84.6%) 81,355 cand/s | criba-ok 435,115 | hits 0
+  22,400,000/26,250,050 ( 85.3%) 81,434 cand/s | criba-ok 439,072 | hits 0
+  22,600,000/26,250,050 ( 86.1%) 81,493 cand/s | criba-ok 443,024 | hits 0
+  22,800,000/26,250,050 ( 86.9%) 81,255 cand/s | criba-ok 446,900 | hits 0
+  23,000,000/26,250,050 ( 87.6%) 81,186 cand/s | criba-ok 450,829 | hits 0
+  23,200,000/26,250,050 ( 88.4%) 81,237 cand/s | criba-ok 454,647 | hits 0
+  23,400,000/26,250,050 ( 89.1%) 81,280 cand/s | criba-ok 458,554 | hits 0
+  23,600,000/26,250,050 ( 89.9%) 81,054 cand/s | criba-ok 462,346 | hits 0
+  23,800,000/26,250,050 ( 90.7%) 81,051 cand/s | criba-ok 466,315 | hits 0
+  24,000,000/26,250,050 ( 91.4%) 81,029 cand/s | criba-ok 470,214 | hits 0
+  24,200,000/26,250,050 ( 92.2%) 81,026 cand/s | criba-ok 474,133 | hits 0
+  24,400,000/26,250,050 ( 93.0%) 80,917 cand/s | criba-ok 478,039 | hits 0
+  24,600,000/26,250,050 ( 93.7%) 80,962 cand/s | criba-ok 481,975 | hits 0
+  24,800,000/26,250,050 ( 94.5%) 81,041 cand/s | criba-ok 485,732 | hits 0
+  25,000,000/26,250,050 ( 95.2%) 81,003 cand/s | criba-ok 489,782 | hits 0
+  25,200,000/26,250,050 ( 96.0%) 80,731 cand/s | criba-ok 493,701 | hits 0
+  25,400,000/26,250,050 ( 96.8%) 80,623 cand/s | criba-ok 497,594 | hits 0
+  25,600,000/26,250,050 ( 97.5%) 80,571 cand/s | criba-ok 501,573 | hits 0
+  25,800,000/26,250,050 ( 98.3%) 80,630 cand/s | criba-ok 505,451 | hits 0
+  26,000,000/26,250,050 ( 99.0%) 80,621 cand/s | criba-ok 509,367 | hits 0
+  26,210,050/26,250,050 ( 99.8%) 80,653 cand/s | criba-ok 513,481 | hits 0
+
+==============================================================================
+RESULTADO EXP 700
+==============================================================================
+  candidatos evaluados : 26,250,050
+  pruebas AES (criba)  : 131,250,250 en 325.1s (403,701/s)
+  criba PKCS#7 ok      : 514,280 (esperado por azar ~512,696)
+  controles plantados  : 2/2 vistos OK
+  HITS REALES          : 0
+
+  0 aciertos. Alcance exacto de este cero:
+   - cubre sha256 iterado hasta n=50000 y contador hasta i=500000
+     sobre las 25 semillas canonicas listadas, con la ley hex(sha256())+EVP(sha256).
+   - NO cubre: otras semillas, md5 como -md, ni contadores con relleno
+     (01, 001), hex o romanos.

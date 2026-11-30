@@ -1,0 +1,11 @@
+{
+  "exp_id": 193,
+  "script": "experimento_193_neo_passport_date",
+  "total_candidatos": 96,
+  "total_evaluaciones": 576,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

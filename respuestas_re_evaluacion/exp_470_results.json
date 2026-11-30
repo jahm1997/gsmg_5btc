@@ -1,0 +1,11 @@
+{
+  "exp_id": 470,
+  "script": "experimento_470_exp470a_s0_cardano_primos",
+  "total_candidatos": 12,
+  "total_evaluaciones": 72,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

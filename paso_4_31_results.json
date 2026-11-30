@@ -1,0 +1,17 @@
+{
+  "paso": "4.31",
+  "descripcion": "Criptoanálisis de Sustitución del Straddling Checkerboard de FAED (436 Tokens, IC = 0.07429)",
+  "total_candidatos_base": 2854,
+  "total_alfabetos_evaluados": 382,
+  "total_evaluaciones_secp": 3169,
+  "total_evaluaciones_openssl": 85620,
+  "secp_hits_directos": 0,
+  "hits_salphaseion": 0,
+  "hits_p32": 0,
+  "hits_cosmic": 0,
+  "detalle_secp_hits": [],
+  "detalle_hits_salphaseion": [],
+  "detalle_hits_p32": [],
+  "detalle_hits_cosmic": [],
+  "tiempo_segundos": 125.61
+}

@@ -1,0 +1,100 @@
+==============================================================================================
+EXP 597 — VIA 1: 7x23 = 161 OF #8446, 'ZEROED OUT', & POEM #1710 (WHITE <-> RED)
+==============================================================================================
+==============================================================================================
+=== [0] POSITIVE & ABLATION CONTROLS (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648B (racha=648) | ct_phase3=4090B (racha=4090) | ct_phase32=2422B (racha=447)
+  [CTRL 2 PASS] #8446 H8 exact 161B = 7 x 23 | 8 tokens=[('yellowblueprimes', 16), ('matrixsumlist', 13), ('lastwordsbeforearchichoice', 26), ('yinyang', 7), ('wewontgiveawaythepassword', 25), ('itsinfrontofyoureyesbutyourenotseeingit', 39), ('verylaststepisatruegiveaway', 27), ('promised', 8)]
+  #8446 full string: yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised
+
+  [#8446 Grid A (7 x 23 = 161)]
+    R00: yellowblueprimesmatrixs | a1z26=316 ord=2524
+    R01: umlistlastwordsbeforear | a1z26=295 ord=2503
+    R02: chichoiceyinyangwewontg | a1z26=265 ord=2473
+    R03: iveawaythepassworditsin | a1z26=305 ord=2513
+    R04: frontofyoureyesbutyoure | a1z26=354 ord=2562
+    R05: notseeingitverylaststep | a1z26=319 ord=2527
+    R06: isatruegiveawaypromised | a1z26=285 ord=2493
+    ColSums(A1Z26): [87, 100, 74, 78, 108, 100, 68, 82, 84, 107, 107, 76, 124, 61, 130, 73, 99, 70, 125, 114, 107, 82, 83]
+    ColSums(ord)  : [759, 772, 746, 750, 780, 772, 740, 754, 756, 779, 779, 748, 796, 733, 802, 745, 771, 742, 797, 786, 779, 754, 755]
+
+  [#8446 Grid B (23 x 7 = 161)]
+    R00: yellowb | a1z26= 94 ord=766
+    R01: lueprim | a1z26= 94 ord=766
+    R02: esmatri | a1z26= 85 ord=757
+    R03: xsumlis | a1z26=117 ord=789
+    R04: tlastwo | a1z26=110 ord=782
+    R05: rdsbefo | a1z26= 69 ord=741
+    R06: rearchi | a1z26= 62 ord=734
+    R07: choicey | a1z26= 68 ord=740
+    R08: inyangw | a1z26= 93 ord=765
+    R09: ewontgi | a1z26= 93 ord=765
+    R10: veawayt | a1z26= 97 ord=769
+    R11: hepassw | a1z26= 91 ord=763
+    R12: orditsi | a1z26= 94 ord=766
+    R13: nfronto | a1z26=102 ord=774
+    R14: fyourey | a1z26=115 ord=787
+    R15: esbutyo | a1z26=107 ord=779
+    R16: urenots | a1z26=112 ord=784
+    R17: eeingit | a1z26= 69 ord=741
+    R18: verylas | a1z26=102 ord=774
+    R19: tstepis | a1z26=108 ord=780
+    R20: atruegi | a1z26= 81 ord=753
+    R21: veawayp | a1z26= 93 ord=765
+    R22: romised | a1z26= 83 ord=755
+    ColSums(A1Z26): [318, 295, 267, 306, 297, 304, 352]
+    ColSums(ord)  : [2526, 2503, 2475, 2514, 2505, 2512, 2560]
+  [CTRL 3 PASS] Planted zeroed-out OpenSSL sha256 roundtrip OK (48B recovered)
+  [ABL 1 PASS] 1-char mutation, unzeroed base, trailing '\n', and null-scalar ablations all fail cleanly
+
+==============================================================================================
+=== [1] PART A — 7x23 = 161 GRID OF #8446, ASSEMBLED LENGTHS & 'ZEROED OUT' ===
+==============================================================================================
+  [1A] #8446 7x23 wrapped diag (+1,+1) head: ymiateelsypeeaebwdyssxrcvosrwlchutaidnousmretn
+       #8446 7x23 A1Z26 row+col msl      : 31629526530535431928587100747810810068828410710776124611307399701251141078283
+       #8446 23x7 A1Z26 row+col msl      : 949485117110696268939397919410211510711269102108819383318295267306297304352
+       Top 3 #8446 grid readings by IC   : [(0.09881, '23x7_row_tails', 'bmisooiywitwioyostssipd'), (0.05916, '7x23_wrapdiag_p', 'ymiateelsypeeaebwdyssxrcvosr'), (0.05916, '7x23_wrapdiag_m', 'yrtsotombnsyveescyoetlmcnrti')]
+  [1B] Assembled exact len=161 matches: 50 | special 7xN/16xN/23xN matches: 49
+    len=161 -> 8s:479484+msl_dec+ciaobellao+thetwowhoareone | 4794846108766549978798108108736759668ciaobellaothetwowh...
+    len=161 -> 8s:479484+msl_dec+ciaobellao+ardhanarishvara | 4794846108766549978798108108736759668ciaobellaoardhanar...
+    len=161 -> 8s:479484+msl_lit+lw_lit+halfandbetterhalf | 479484matrixsumlistlastwordsbeforearchichoicehalfandbet...
+  [1C-1D] Added zeroed-out rules across #8446, assembled Cosmic passphrases, MSL (31d/28vec), and 479484.
+
+==============================================================================================
+=== [2] PART B — POEM #1710 ('ROSES ARE WHITE BUT OFTEN RED') & WHITE <-> RED SWAP ===
+==============================================================================================
+  Poem #1710: Roses are White but often Red. Yellow has a number and so does Blue. Go back to the first puzzle piece without further ado.
+  Piece 1 (8 cards): Black=1, Blue=3, Red=4 | words=['war', 'ca', 'digi+', 'lo', 'gic', 'nyou', 'ning', 't-']
+  Piece 2 (Genesis 14x14): Black=86, White=85, FEFEFE=1 (W+F=86), Blue=15, Yellow=9
+  196-prime sums (spiral_ccw): K=43590 W=48898 F=971 (W+F=49869) B=6757 Y=6517 (Y+B=13274)
+  196-prime sums (row_major ): K=48032 W=45080 F=563 (W+F=45643) B=8111 Y=4947 (Y+B=13058)
+  196-prime sums (col_major ): K=45688 W=47718 F=311 (W+F=48029) B=5999 Y=7017 (Y+B=13016)
+  Center 4 White cells (spiral 193..196): primes=[1171, 1181, 1187, 1193] sum=4732
+  25-colored (Y+B+F) primes: Y=497, B=490, F=73 | Y+B=987
+  24-colored prime shifts: [('ybf25', 497, 490, 987), ('red4', 641, 713, 1354), ('fefefe1', 523, 535, 1058), ('blue3', 599, 655, 1254), ('cards8', 801, 973, 1774)]
+  14x14 binary (K_only         ): det=  23 tr= 7 msl=5876564378776778597535657667
+  14x14 binary (W_plus_Y_plus_F): det=  92 tr= 7 msl=846788910557675646467118795886
+  14x14 binary (W_only         ): det= -57 tr= 7 msl=7467768854666564645797774775
+  14x14 binary (W_plus_F       ): det= -38 tr= 7 msl=7467768954666564646797774775
+  14x14 binary (W_plus_B       ): det= -92 tr= 7 msl=8678869975677776956998876776
+  14x14 binary (W_plus_F_plus_B): det= -16 tr= 7 msl=86788691075677776957998876776
+  14x14 binary (K_plus_Y       ): det=  24 tr= 7 msl=6876685479877778597556678778
+  14x14 binary (K_plus_B_plus_F): det= -76 tr= 7 msl=6108766559978798108109736759668
+  14x14 binary (B_plus_Y       ): det=   0 tr= 0 msl=2211222222112212311222123112
+  14x14 weighted (Res_WtoR(K0,W2,F2,B6,Y4)    ): total=298 msl=2420182024202628221816182222182030141826...
+  14x14 weighted (Res_F_to_R(K0,W9,F2,B6,Y4)  ): total=893 msl=7348606973628284574658606457604872425375...
+  14x14 weighted (Res_canon(K0,W9,F9,B6,Y4)   ): total=900 msl=7348606973628291574658606457604872426075...
+  14x14 weighted (Cards_WtoR(K1,W4,F4,B3,Y0)  ): total=475 msl=3630343736303942332731343333343038283439...
+  14x14 weighted (Cards_F_only(K1,W0,F4,B3,Y0)): total=135 msl=8141098671013117109131014141214113895136...
+
+==============================================================================================
+=== [3] FAST CRYPTOGRAPHIC ORACLE (`gsmg_oracle.py`, <= 4,000 PASSPHRASES) ===
+==============================================================================================
+  Pool stats: {'tier1_raw': 619, 'tier2_raw': 484, 'total_raw': 1103, 'oracle_unique': 2206, 'dropped_raw': 0, 'pbkdf2_top': 24, 'secp_32b': 1103} | workers=16 | Planned gsmg_oracle AES evals = 2206 x 3 x 2 = 13236
+  Oracle finished in 15.05s | Unique PWs=2206 | AES_Evals=13236 + PBKDF2=72 | SECP_Checks=2206
+  Results: Real_AES_Hits=0 | LowEnt_Stochastic=0 | PBKDF2_Hits=0 | SECP_Direct_Hits=0
+
+==============================================================================================
+EXP 597 FINISHED in 21.77s | Oracle=15.05s | Unique_PWs=2206 | AES_Evals=13236 | Real_Hits=0 | LowEnt=0 | PBKDF2_Hits=0 | SECP_Hits=0
+==============================================================================================

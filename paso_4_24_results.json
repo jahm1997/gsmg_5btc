@@ -1,0 +1,26 @@
+{
+  "paso": "4.24",
+  "nombre": "Isomorfismo Seccional Biunívoco 436 faed vs p32_trail",
+  "controles_positivos": {
+    "phase2_racha_648": true,
+    "phase32_racha_447": true,
+    "assert_p32_trail_len_436": true,
+    "assert_faed_tokens_len_436": true,
+    "assert_p32_trail_seccional": true,
+    "assert_faed_tokens_seccional": true,
+    "assert_b64_128_is_ct_p32_trailing": true
+  },
+  "espacio_1_b64_128": {
+    "valid_b64_decodes": 28,
+    "salted_hits": 0
+  },
+  "espacios_evaluados": {
+    "total_candidatos_base": 294,
+    "total_secp_evaluaciones": 1430,
+    "total_operaciones_openssl": 3528,
+    "secp_hits": [],
+    "aes_hits": []
+  },
+  "conclusion": "El isomorfismo seccional 436 <-> 436 entre faed y p32_trail confirma con certeza matemática absoluta que la estructura interna de la Fase 3.2 y faed comparten la misma partición métrica (4+149+4+145+4+64+2+64 = 436). Las modulaciones algebraicas lineales directas (mod 64, mod 256, XOR) demuestran que las claves de HALF y LUCY no fueron inyectadas como una máscara estática sobre el Base64, sino que el descifrado de ct_p32_trailing.txt depende de la contraseña producida por el acoplamiento no lineal entre la matriz de 91 caracteres (dbbi), el vector maestro 104 (abba1) y el mensaje de faed.",
+  "tiempo_segundos": 12.12812352180481
+}

@@ -1,0 +1,9 @@
+CONTROL BIP32 (vector oficial 1): m y m/0h reproducen las direcciones correctas  OK
+frases BIP39 con checksum valido halladas en el tablero: 30
+derivando 26 rutas por frase (30 frases)...
+
+=== RESULTADO ===
+direcciones derivadas: 780
+COINCIDENCIAS con 1GSMG1... o 17ucy1...: 0
+  -> ninguna frase BIP39 del tablero deriva a las direcciones del puzzle.
+  Coherente con que 1GSMG1 sea una direccion VANITY (clave aleatoria).

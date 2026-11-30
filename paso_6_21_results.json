@@ -1,0 +1,241 @@
+{
+  "paso": "6.21",
+  "demostracion": 152,
+  "fase": "Fase 6: La Resolución Final de YinYang y el Baúl de Claves Privadas",
+  "fecha": "2026-11-23 17:59:14",
+  "num_candidatos": 650,
+  "total_openssl_ops": 7800,
+  "total_secp_ops": 753,
+  "duracion_segundos": 1.5597538948059082,
+  "ops_por_segundo": 5000.788923159324,
+  "hits_openssl_count": 25,
+  "hits_secp_count": 0,
+  "hits_openssl": [
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "wake up, you",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\u0019F�\t��\u0015��]�jR$�U\u0015��WN\u0015�\u0005keunU��\u0013i\u0011\u0011)\u0002Ј�/�i��bP�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "hundred forty",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\\܋�*�\tvq���X)!�\u001d��*\u001e�-�\u0013\u0012��;���}_Wd�q�Ϻ���$��-%"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "returntothesourcecodes",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�.��\u0003gr�\u0007s[Z\u0007u%�����\u0014\u001c\u0011(W\u0001\u0000��W\u001c��D>^��T\u0006\u001c\u001e�\u000fv\u000b����"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "follow the white rabbit",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "~�a�A��l) z\u0006xϢ|�Q%����\u0010H��݊I�Ԧ㇣I'�o\\p�l�r���"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "\u001e=W�Ӗ���' 8\u0012~\u0001���?����@\u0013��h?O5",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "+@�\u0001��ԓ;�!hZ�mo\r_Cj�g!�\u0014�n��r\u0005X�tŴ\u00168���0��t)��8�"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "md5",
+      "candidato": "'\u001f2&�+q&EE�S_�\u000eW���\u0011V��-ߩ\\D�&�Z",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "��G��`�6��x6|\b�Y45\b���`L�n�Ǌy\u000f�a^l�\u001c�\u0015\u0013}���f�Vu("
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "'\u001f2&�+q&EE�S_�\u000eW���\u0011V��-ߩ\\D�&�Z",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�\u0005�j\u0012���5\u001eo�0\u0019։k:�\nǯ�/)^(�s��L�\u0017߫�L�@�tK5�\u00052O"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "*)�V\u0014PC�q��!�7?���)T�Z\u0010M� a�AK�\u0011",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�WQ��\u0005�,-J;����!�\u001c\u0005Rp},�\t*�C8\u0012'��<���p�V��P�Bz�[hA"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha256",
+      "candidato": ",_\u0016W�1Mo\u0013>H�\u0018�d�{�\u001d[5R!\u001b\fDà�W\r�",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "t\u0004T�E����N�\u0019��-C\u0003w7��|���a����\u0017:��\u001c���r�3���\n~q\u0005��"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "[�n\u0007͈\u0014\u001c���\u001d��ꈐq\b�hL�TG-\u001b�\u001d%��",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "~F\b���H�f��J�>�\u0018�\u001e�P�|��Ŗ������]\r�X�\u0007�\u00069�O\u0017�\u0010��>"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "c7^$��?�e��\u0019\u0018�xM��}\u0003M\u0010\u0006d�8I�����",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "X�6�,���\u0001�\u0018\u000f9�G_�\u0012��<�Y��EK���i�|Lj�L���DU(�&\u0001\u0011\u0014�$"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "t��Y-�O����^6�����jN�3͌Ϗ>���",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "1)\t$ �GM��\u0011�\u000b������'���?�ʁ����\f�\u0015���*�@y�)�Zr��/"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "�\u0007�\u0019Y\u0000���$x��\u0019��w�\u0016\n!C\u0013R{5\u001dU\u00007C4",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "\n\u001b�\"�S���\ts��\u0002\u0019&_}\n�6�`dF�cpj.��]���V���̵�s�ڮ�PF"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "����2^`���B\u0003PHR)�&�v�@�&�C��a\u001dXD",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���۽��T�K��\u0014~պ\u0013H��k�5��跄a����vT���\u0015dv\u0017Ne\n�9>6�"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "md5",
+      "candidato": "halfandbetterhalfandtheyalsoneedfundstolive",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�f�m^I���D\u0011�\u0006r\u0017/ ��(K\\���\u001d���;a��=/֥�>�[Y\u0005 �Dou�z"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "09f2177cb5adac05c2f3f200484cf5957eee030da9af7954ef6ef938700a85e9",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�P'�<�+c�\u0013�'���\u0019�\u0019�7'��m�dz�=�H�\u0000���\u0003�\u0000�4k�6\u0012��"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "sha1",
+      "candidato": "29e3e74da37960b3f3e0d5a4112dbb1e9494c88c3ff93fa75eb4ee3c589af5d9",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "ep\u0004\\5-\u0012\u001a)_� �g\b\u001b��*_&\u0012�\n�J7l�.�@���\u0004UPh\u000fCe�]R\u0005���"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "31cddb8659112581e9747975d8d8d4d024c283206920eed47e97c7232207adad",
+      "racha": 7,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "���\u001e�%(\u001eL\nL\u0012�\u0010��S'\u00114���F�xJ(d\r�\u001a��J��\u0016���_�B��\u00068¯"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "6811456c1f64d3d0bf4f1638cbe7ce95a63cfcedeae5cb0de179f481f91f26a2",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�_\u0013����\u001a�\\\u0004)�yw�X+�EY������\u0011\u0005\u0006�\u001c�&�ĕR�f�&�\u0000�\u000e�9"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "sha256",
+      "candidato": "794f775037edae67f32f1e08cb7cbab81ce25c39d25fa10afd824cf89e1db53c",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�hQ?\tky����e�FN��1�*�?#i�=\u000f��\u001cc\u0012OD%3�H�>�*��\u0016�`g�}"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "sha1",
+      "candidato": "a66b6cea941b4ceda5c591d62eb3b6a249b2779f14ce151d99d92a465f066f02",
+      "racha": 5,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "n�����b�o>\u0002�\fT�j��5�<V`�ĥ�X�&�2��\b:��#M\u000bPƶQ�&��\u0011"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "b22c60f5ee7816b01b8009fd9338e53f483e5b7bbc82edd8535a06cf24fa6571",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": ">\"��7W��,k����f�$�\u0016��?X\r�����p��E�J�W\u0003\u001a\u001c1\u0004�A��s\u001e\u0006I"
+    },
+    {
+      "candado": "ct_salphaseion",
+      "md": "md5",
+      "candidato": "e0058e47da8c0ae9152febe44ddc7e5b5284fbd3069f1b21ce90797d9050e48a",
+      "racha": 3,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "�f��pm���UR`����\u0006|�g\u0002D~\u0011�zl�]��gG��\u001f�<��\u0004�ǖ�v��\u001c"
+    },
+    {
+      "candado": "ct_p32_trailing",
+      "md": "ripemd160",
+      "candidato": "ee6d42e66feea8b3e15b36a08ed05b8887f043973dc29523e33b89c87d4e6d6b",
+      "racha": 4,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "t��M�%~]\b�L�\u0017㴽��]q��&�.l����h9\u000e\u001a�؇�h�&%0�L�\u000eM��"
+    },
+    {
+      "candado": "ct_cosmic",
+      "md": "ripemd160",
+      "candidato": "INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE",
+      "racha": 6,
+      "valid_pad": true,
+      "pad_len": 1,
+      "preview": "j�\u0013\u0001=R%����_�\t�Ǎfd��0�EL��s���M��β����!7Y�sբB��"
+    }
+  ],
+  "hits_secp": []
+}

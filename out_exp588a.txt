@@ -1,0 +1,110 @@
+============================================================================================
+=== [0] CONTROLES POSITIVOS Y ABLACIONES (/strict-compliance) ===
+============================================================================================
+  [CTRL 1 PASS] ct_phase2 racha=648 | ct_phase32 racha=447 | ct_phase3 racha=4090
+  [CTRL 2 PASS] Sopa 1075B -> dbbi(91) + abba1(104->'matrixsumlist') + faed(570) -> S661(661, a..i sin 'o') | H1(64)+abba2(40->'enter')+H2(64) == ct_salphaseion(96B)
+  [ABL 1 PASS] Mutacion abba1[0] rompe 'matrixsumlist'->b'\xedatrixsumlist' | MC 200x S661: IC13=0.1167+/-0.0022, max_match=19.95+/-1.30 (max=24), max_LCS=4.49 (max=7), max_cdiff9=5.54 (max=8)
+
+============================================================================================
+=== [1] CONTINUIDAD EN FRONTERA 91 Y TOKENIZACION DE S661 (dbbi + faed) ===
+============================================================================================
+  Empalme S661[86:96] = dbbi[-5:] ('eeabe') + faed[:5] ('faedg') = 'eeabefaedg'
+  Observacion critica en indice 90..91: dbbi[90]='e', faed[0]='f' -> par de frontera 'ef'
+  Frecuencias S661 (N=661): a:57, b:74, c:60, d:53, e:87, f:67, g:117, h:66, i:80
+
+  [1.1] Pares clave entre las 36 combinaciones (c1, c2) de escapes sobre S661:
+    (b,e): dbbi=63 + faed=469 -> S661=532 (delta=+0, uniq=25, cruce=be|f->'be', divs=[7,14])
+    (b,g): dbbi=64 + faed=451 -> S661=515 (delta=+0, uniq=25, cruce=be|f->'be', divs=[-])
+    (b,i): dbbi=67 + faed=468 -> S661=535 (delta=+0, uniq=25, cruce=be|f->'be', divs=[-])
+    (d,g): dbbi=79 + faed=448 -> S661=527 (delta=+0, uniq=25, cruce=e|f->'e', divs=[-])
+    (e,g): dbbi=72 + faed=440 -> S661=511 (delta=+1, uniq=25, cruce=e|f->'ef', divs=[7])
+    (e,h): dbbi=71 + faed=469 -> S661=539 (delta=+1, uniq=25, cruce=e|f->'ef', divs=[7,11])
+    (e,i): dbbi=72 + faed=455 -> S661=526 (delta=+1, uniq=25, cruce=e|f->'ef', divs=[-])
+    (f,g): dbbi=75 + faed=448 -> S661=523 (delta=+0, uniq=25, cruce=e|fa->'e', divs=[-])
+    (g,i): dbbi=79 + faed=436 -> S661=515 (delta=+0, uniq=25, cruce=e|f->'e', divs=[-])
+    Hibrido dbbi(b,e) + faed(g,i): 63 + 436 = 499 tokens (sin cruce en frontera 90..91 porque dbbi termina en 'be', dejando 'f' de faed libre).
+    2-esc(b,e)      : dbbi=63, faed=469, S661=532 (delta=+0, uniq=25) | dbbi_end=['a', 'be'] + faed_ini=['f', 'a'] | top=[('g', 99), ('i', 65), ('f', 53), ('h', 52), ('a', 47), ('c', 46)]
+      -> Top IC periodico sobre flujo de tokens 2-esc(b,e): p=19 (IC=0.1005, global_tokIC=0.0923)
+    2-esc(g,i)      : dbbi=79, faed=436, S661=515 (delta=+0, uniq=25) | dbbi_end=['b', 'e'] + faed_ini=['f', 'a'] | top=[('e', 70), ('b', 58), ('c', 53), ('h', 51), ('f', 48), ('a', 45)]
+      -> Top IC periodico sobre flujo de tokens 2-esc(g,i): p=43 (IC=0.0893, global_tokIC=0.0792)
+    3-esc(b,e,g)    : dbbi=60, faed=409, S661=469 (delta=+0, uniq=33) | dbbi_end=['ea', 'be'] + faed_ini=['f', 'a'] | top=[('i', 57), ('f', 48), ('c', 47), ('h', 47), ('a', 40), ('d', 38)]
+      -> Top IC periodico sobre flujo de tokens 3-esc(b,e,g): p=22 (IC=0.0740, global_tokIC=0.0655)
+    3-esc(b,e,i)    : dbbi=61, faed=423, S661=484 (delta=+0, uniq=33) | dbbi_end=['a', 'be'] + faed_ini=['f', 'a'] | top=[('g', 90), ('f', 47), ('h', 47), ('a', 44), ('c', 40), ('d', 39)]
+      -> Top IC periodico sobre flujo de tokens 3-esc(b,e,i): p=27 (IC=0.0833, global_tokIC=0.0788)
+    3-esc(e,g,i)    : dbbi=69, faed=398, S661=466 (delta=+1, uniq=33) | dbbi_end=['b', 'e'] + faed_ini=['f', 'a'] | top=[('b', 55), ('h', 46), ('c', 46), ('f', 45), ('a', 42), ('d', 37)]
+      -> Top IC periodico sobre flujo de tokens 3-esc(e,g,i): p=43 (IC=0.0741, global_tokIC=0.0631)
+    4-esc(b,e,g,i)  : dbbi=58, faed=371, S661=429 (delta=+0, uniq=41) | dbbi_end=['ea', 'be'] + faed_ini=['f', 'a'] | top=[('f', 43), ('c', 41), ('h', 41), ('d', 36), ('a', 36), ('gg', 20)]
+      -> Top IC periodico sobre flujo de tokens 4-esc(b,e,g,i): p=32 (IC=0.0577, global_tokIC=0.0506)
+
+  [1.2] Straddling Checkerboard VIC (FUBCDORA.LETHINGKYMVPS.JQZXW) sobre S661 y S661_rev:
+    Evaluadas 216 decodificaciones VIC en S661 | Top 6 Quadgrams:
+      QG= -7.715 [S661_08:vic10(3,9)        ] -> 'LUAUDURBBUCOUARFUCUCARUCOOCOCUCUUOCRRCURRDUFUDGUCDDBLUDBBBOUDUCCOO'
+      QG= -7.731 [S661_19:vic10(6,8)        ] -> 'DBBABESCBORBAVBOBOAPORROROBOBBROXOBXEUBHPONCDBBTCCRBEOORROCBODCABE'
+      QG= -7.781 [S661_08:vic10(5,9)        ] -> 'CUUAULRBBUDOUARFUDUDARUDOODODUDUUODRRDURRLFUTRUDIBCUUEBBOULDDOODBU'
+      QG= -7.809 [S661_19:vic10(2,6)        ] -> 'CEANKBBIOYRUIIARIOODODIEODRRDKRPUNCRIQBCESBBONIDOODBICBANNZAOIDDUI'
+      QG= -7.821 [S661_08:vic10(4,9)        ] -> 'CUUAUDURBBUNUARFULKRUNONLLUOGRLRRDUFUDCRUIDBCUUDBBBOUDUHOOEUTBAUDU'
+      QG= -7.846 [S661_19:vic10(2,3)        ] -> 'BEANKSIOYRUIIARIOOCOCIEOCRRCKRDLNBRIDD.EDSZNICOOCPCBWNNDOAOICCUIDU'
+
+============================================================================================
+=== [2] REDUCCIONES DIMENSIONALES (640 / 658 / 660) Y ALINEAMIENTO dbbi <-> faed ===
+============================================================================================
+
+  [2.1] Reduccion S661 - 21 muros = S640 (640 = 64x10 = 80x8 = 32x20 = 16x40):
+    S640_c4610: len=640 | tok(b,e)=519 | tok(g,i)=496 | tok(b,e,g,i)=416
+    S640_canon: len=640 | tok(b,e)=522 | tok(g,i)=494 | tok(b,e,g,i)=417
+    Top 4 Sumas (matrixsumlist mod 26) en S640:
+      QG= -7.433 [S640_canon:10x64:d19:rsum:m26       ] -> 'kercseebfk'
+      QG= -7.502 [S640_c4610:8x80:par:csum:m26_1      ] -> 'ccededeefeededfddedfeedfffgeefdfechefcdfdddcfeffedcgdddf'
+      QG= -7.539 [S640_canon:20x32:prime:rsum:m26     ] -> 'upspotspwrpmkrsporpl'
+      QG= -7.646 [S640_c4610:20x32:prime:rsum:m26     ] -> 'vrtpotspwrpmkrsporpl'
+    Top 4 Diferencias en S640:
+      QG= -8.733 [S640_canon:40x16:d19:dcol:m26       ] -> 'yahxcvaccvhzteazxcaycyacydaxxgyvfyexbaxbyexaewdacawczzgx'
+      QG= -8.733 [S640_canon:40x16:d08:dcol:m26       ] -> 'yahxcvaccvhzteazxcaycyacydaxxgyvfyexbaxbyexaewdacawczzgx'
+      QG= -8.733 [S640_c4610:40x16:d19:dcol:m26       ] -> 'yahxcvaccvhzteazxcaycyaxfydxxgyvfyexbaxbyexaewdacawczzze'
+      QG= -8.733 [S640_c4610:40x16:d08:dcol:m26       ] -> 'yahxcvaccvhzteazxcaycyaxfydxxgyvfyexbaxbyexaewdacawczzze'
+    Top 5 Flujos Binarios 80-bytes (640 bits -> 80B & XOR vs 80B CT):
+       56.2% run= 6 ent=6.022 [S640_canon:10x64:par:col:inv:msb^p32t80:sub ] -> b'\x9f\xb9\xac\xd7_\xb7[{\xcf\xb7\x1dBJ\xc5\xa2!zH1\xe9\xe48z\xf2\xb4^t\xfejSj1'
+       56.2% run= 6 ent=6.072 [S640_c4610:10x64:par:col:inv:msb^p32t80:sub ] -> b'\x9f\xb9\xac\xd7_w[{\xcf\xb7\x1dBJ\xc5\xa2!zH1\xe9\xe48z\xf2\xb4^t\xfejSj\x11'
+       55.0% run= 4 ent=6.028 [S640_canon:20x32:par:col:pos:lsb^p32t80:xor ] -> b'\\\x98VYY\x11\xc2\xf4&i\xc1-B\xd6\xd9>Q\x18/*3\xb6\xf1m\xe6~a;\xad:jJ'
+       55.0% run= 4 ent=6.062 [S640_c4610:20x32:par:col:pos:lsb^p32t80:xor ] -> b'\\\x98VYY\x11\xc2\xf4&i\xc5-B\xd6\xd9>Q\x18/*3\xb6\xf1m\xe6~a;\xad:jJ'
+       51.2% run= 5 ent=6.012 [S640_c4610:80x8:par:col:pos:lsb^p32t80:xor  ] -> b'&I%\xe6A\xa0$A\xb3\xd5\x8fk\xfb\xc3\xe1_sF\xae`R\x02#\xdb/k\x7fSC\x15\xc1T'
+    Top 3 Menor Entropia Shannon en 80-bytes:
+      ent=5.750 ascii= 38.8% run= 4 [S640_canon:64x10:par:col:inv:lsb            ] -> b'\xdb\xe0<i.3\x95\xc1IG\x00\x10[#\x97\x94\x1b\xb1\xb5\x0c&\x04\x18\xe2\x98\n=\x80\xb7\x13iz'
+      ent=5.750 ascii= 36.2% run= 4 [S640_canon:64x10:par:col:pos:msb            ] -> b"$\xf8\xc3i\x8b3V|m\x1d\xff\xf7%;\x16\xd6'rR\xcf\x9b\xdf\xe7\xb8\xe6\xafC\xfe\x127i\xa1"
+      ent=5.750 ascii= 31.2% run= 3 [S640_canon:64x10:par:col:inv:msb            ] -> b'\xdb\x07<\x96t\xcc\xa9\x83\x92\xe2\x00\x08\xda\xc4\xe9)\xd8\x8d\xad0d \x18G\x19P\xbc\x01\xed\xc8\x96^'
+
+  [2.2] Reduccion S661 - 3 'a's de dbbi = S658 (14 x 47 = 658, espejo 14 filas Genesis):
+    Indices 'a' en dbbi (0-idx): [16, 44, 88] (1-idx: [17, 45, 89]) | total 'a' en S661: 57
+    S658_drop_dbbi3a  : tok(b,e)=530 | IC14=0.1221 IC47=0.1115 | max |r| vs Genesis14=-0.5450 (14x47:d19 vs G_csum)
+    S658_drop_first3  : tok(b,e)=530 | IC14=0.1203 IC47=0.1113 | max |r| vs Genesis14=-0.5463 (14x47:d19 vs G_csum)
+    S658_drop_last3   : tok(b,e)=529 | IC14=0.1202 IC47=0.1113 | max |r| vs Genesis14=-0.5467 (14x47:d19 vs G_csum)
+    S658_drop_seam3   : tok(b,e)=530 | IC14=0.1194 IC47=0.1139 | max |r| vs Genesis14=-0.5407 (14x47:d19 vs G_csum)
+
+  [2.3] Reduccion S661 - 1 char = S660 (66x10, 60x11, 12x55, 15x44, 20x33, 22x30) + Barrido IC:
+    S660_drop0(d)       : tok(b,e)=531 | top_IC=[p=66:0.1259, p=33:0.1223, p=22:0.1219]
+    S660_drop90(e_seam) : tok(b,e)=531 | top_IC=[p=66:0.1316, p=22:0.1226, p=33:0.1219]
+    S660_drop91(f_seam) : tok(b,e)=531 | top_IC=[p=66:0.1320, p=22:0.1226, p=33:0.1215]
+    S660_dropLast(c)    : tok(b,e)=531 | top_IC=[p=66:0.1266, p=33:0.1230, p=22:0.1220]
+    Barrido exhaustivo 661 deleciones x 12 divisores 660: max IC=0.1327 al eliminar idx=112 ('d') en periodo p=66
+    Top 5 IC periodico (p=2..80) en S661      : [p=66:0.1262, p=53:0.1238, p=77:0.1232, p=48:0.1231, p=33:0.1228]
+    Top 5 IC periodico (p=2..80) en faed      : [p=37:0.1274, p=64:0.1266, p=52:0.1261, p=66:0.1259, p=74:0.1253]
+    Top 5 IC periodico (p=2..80) en S640_c4610: [p=73:0.1286, p=35:0.1269, p=49:0.1253, p=57:0.1252, p=37:0.1241]
+
+  [2.4] Autocorrelacion y Alineamiento Deslizante dbbi (91) <-> faed (570) / S661:
+    Top 5 Autocorrelacion S661 (lag 1..330): lag=128:0.1595, lag=266:0.1544, lag=253:0.1520, lag=62:0.1519, lag=22:0.1518
+    Max match dbbi vs faed: 19/91 (rev @ off=35, z=-0.72 vs MC mean=19.95 max=24)
+    LCS dbbi vs faed: len=5 ('ibfbf' dbbi[75]==faed[501], z=+0.84 vs MC mean=4.49 max=7) | rev LCS=4 ('bgig')
+    Max diff constante mod 9: len=5 (@ off=195, delta=5, 'beihb->gaedg', z=-0.77 vs MC mean=5.54 max=8)
+    Max suma constante mod 9: len=5 (@ off=33, sum=1, 'eegge+ggeeg')
+    5-gramas exactos compartidos entre dbbi (<91) y faed (>=91): 1 | Muestra: [('ibfbf', [75, 592])]
+
+============================================================================================
+=== [3] ORACULO CRIPTOGRAFICO (gsmg_oracle.py) Y VERIFICACION SECP256K1 ===
+============================================================================================
+  Pool strings=693 | bytes=401 | notables=87
+  Passphrases unicas evaluadas: 2100 -> 12600 evals AES (3 CTs x 2 KDFs)
+  Oraculo finalizado en 14.45s | AES Hits=0 | SECP256K1 Hits=0
+
+============================================================================================
+EXP 588A FINALIZADO en 40.42s | Passphrases=2100 | Evals=12600 (14.45s) | AES_Hits=0 | SECP_Hits=0
+============================================================================================

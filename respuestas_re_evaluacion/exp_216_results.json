@@ -1,0 +1,11 @@
+{
+  "exp_id": 216,
+  "script": "experimento_216_poema_rosas_yellowblue_ycul",
+  "total_candidatos": 22,
+  "total_evaluaciones": 132,
+  "secp256k1_hits_count": 0,
+  "ascii_hits_count": 0,
+  "secp256k1_hits": [],
+  "ascii_hits_sample": [],
+  "status": "COMPLETED_RE_EVALUATION"
+}

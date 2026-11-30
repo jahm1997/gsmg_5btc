@@ -1,0 +1,5 @@
+FEFEFE (7, 4) -> 4 de 4 recorridos diagonales
+reparto de las 86 blancas: {0: 46, 1: 18, 2: 19, 3: 2, 4: 1}
+blancas con 4 de 4: 1  [(7, 4)]
+-> el FEFEFE esta entre ellas: True | p empirica en el tablero real = 1/86 = 0.012
+control (5000 tableros aleatorios, marca en blanca al azar): P(4 de 4) = 0.0052 (1 entre 192)

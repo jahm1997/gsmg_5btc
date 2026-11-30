@@ -1,0 +1,70 @@
+==============================================================================================
+EXP 595C — COSMIC DUALITY #8446: TERMINAL PIPE GLUE, PBKDF2, XOR-FOLD & YINYANG ISOLATION
+==============================================================================================
+==============================================================================================
+=== [0] POSITIVE & ABLATION CONTROLS (/strict-compliance) ===
+==============================================================================================
+  [CTRL 1 PASS] ct_phase2=648 | ct_phase3=4090 | ct_phase32=447
+  [CTRL 2 PASS] #8446 H8 decode exact (161B, 0 spaces, 0 periods) | CTs={'ct_cosmic.txt': 1344, 'ct_salphaseion.txt': 96, 'ct_p32_trailing.txt': 96} | det=-86 tr=7 1s/0s=101/95
+  [CTRL 3 PASS] PBKDF2-10000/1, EVP, raw -K, XOR-fold, sha256sum, WIF & EBCDIC roundtrips OK
+  [ABL 1-3 PASS] KDF mismatch, echo '\n' quirk, XOR 1-bit flip, and reversal all fail cleanly
+
+==============================================================================================
+=== [1] AUDIT OF `#8446` SLOTS & EXISTING COSMIC SCRIPTS (`exp362`, `exp408`, `exp418`) ===
+==============================================================================================
+  #8446 exact 161B H8 plaintext: yellowblueprimesmatrixsumlistlastwordsbeforearchichoiceyinyangwewontgiveawaythepassworditsinfrontofyoureyesbutyourenotseeingitverylaststepisatruegiveawaypromised
+  #8446 8 slots (sum=161): [('yellowblueprimes', 16), ('matrixsumlist', 13), ('lastwordsbeforearchichoice', 26), ('yinyang', 7), ('wewontgiveawaythepassword', 25), ('itsinfrontofyoureyesbutyourenotseeingit', 39), ('verylaststepisatruegiveaway', 27), ('promised', 8)]
+  #8446 7-slot view: 4 ingredients (16+13+26+7 = 62B) + 3 taunt phrases (25 + 39 + 35 = 99B when 'verylaststepisatruegiveawaypromised' combined)
+  Audit experimento_362_receta_cosmica_maestra.py           : lines=167 | pbkdf2=False xor32=False whole_sha=True per_ing_sha=False period_in_8446=True
+  Audit experimento_408_punto2_receta_cosmica_integrada.py  : lines=128 | pbkdf2=False xor32=False whole_sha=True per_ing_sha=False period_in_8446=False
+  Audit experimento_418_log8446_literal_cosmic.py           : lines= 85 | pbkdf2=False xor32=False whole_sha=True per_ing_sha=False period_in_8446=True
+
+==============================================================================================
+=== [2] GENERATING `#8446` TERMINAL PIPE, PBKDF2, XOR-FOLD & `yinyang` CANDIDATE POOLS ===
+==============================================================================================
+  ultra_unique: 295
+  tier1_unique: 6267
+  all_unique: 95446
+  secp_32b_buffers: 23154
+  [SECP256K1 Direct] Checked 46308 32B scalar variants across 16 workers in 13.67s -> Hits=0
+
+==============================================================================================
+=== [3] MULTI-KDF CRYPTOGRAPHIC ORACLE (`EVP_BytesToKey`, `PBKDF2`, `raw -K`) + SECP256K1 ===
+==============================================================================================
+  ct_cosmic.txt        | evp_sha256           | n= 95446 | hits=0
+  ct_cosmic.txt        | evp_md5              | n= 95446 | hits=0
+  ct_cosmic.txt        | evp_sha512           | n= 95446 | hits=0
+  ct_cosmic.txt        | pbkdf2_1_sha256      | n= 95446 | hits=0
+  ct_cosmic.txt        | pbkdf2_1_md5         | n= 95446 | hits=0
+  ct_cosmic.txt        | raw_sha256_saltsalt  | n=  6267 | hits=0
+  ct_cosmic.txt        | raw_sha256_md5       | n=  6267 | hits=0
+  ct_cosmic.txt        | pbkdf2_10000_sha256  | n=  6267 | hits=0
+  ct_cosmic.txt        | pbkdf2_10000_md5     | n=  6267 | hits=0
+  ct_cosmic.txt        | pbkdf2_10000_sha512  | n=   295 | hits=0
+  ct_cosmic.txt        | pbkdf2_2048_sha256   | n=   295 | hits=0
+  ct_salphaseion.txt   | evp_sha256           | n= 95446 | hits=0
+  ct_salphaseion.txt   | evp_md5              | n= 95446 | hits=0
+  ct_salphaseion.txt   | evp_sha512           | n= 95446 | hits=0
+  ct_salphaseion.txt   | pbkdf2_1_sha256      | n= 95446 | hits=0
+  ct_salphaseion.txt   | pbkdf2_1_md5         | n= 95446 | hits=0
+  ct_salphaseion.txt   | raw_sha256_saltsalt  | n=  6267 | hits=0
+  ct_salphaseion.txt   | raw_sha256_md5       | n=  6267 | hits=0
+  ct_salphaseion.txt   | pbkdf2_10000_sha256  | n=  6267 | hits=0
+  ct_salphaseion.txt   | pbkdf2_10000_md5     | n=  6267 | hits=0
+  ct_salphaseion.txt   | pbkdf2_10000_sha512  | n=   295 | hits=0
+  ct_salphaseion.txt   | pbkdf2_2048_sha256   | n=   295 | hits=0
+  ct_p32_trailing.txt  | evp_sha256           | n= 95446 | hits=0
+  ct_p32_trailing.txt  | evp_md5              | n= 95446 | hits=0
+  ct_p32_trailing.txt  | evp_sha512           | n= 95446 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_1_sha256      | n= 95446 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_1_md5         | n= 95446 | hits=0
+  ct_p32_trailing.txt  | raw_sha256_saltsalt  | n=  6267 | hits=0
+  ct_p32_trailing.txt  | raw_sha256_md5       | n=  6267 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_10000_sha256  | n=  6267 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_10000_md5     | n=  6267 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_10000_sha512  | n=   295 | hits=0
+  ct_p32_trailing.txt  | pbkdf2_2048_sha256   | n=   295 | hits=0
+
+==============================================================================================
+EXP 595C FINISHED in 296.04s (Oracle=268.52s, workers=16) | Ultra=295 | Tier1=6267 | AllPWs=95446 | Total_AES_Evals=1508664 | SECP_Direct_Hits=0 | AES_Real_Hits=0 | LowEnt=0
+==============================================================================================
